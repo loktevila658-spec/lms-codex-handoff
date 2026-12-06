@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-12-05",
+  "release": "1.0",
+  "source_s12_sha256": "2564995aa22a8715d77658c1b3f92f09aec99bf72072f464e882f4ea1d12b6b2",
+  "chapters_1_through_26": "PASS",
+  "target_tables_unique": 63,
+  "baseline_tables_subset": 26,
+  "design_only_tables": 37,
+  "schema_counts": {
+    "identity": 8,
+    "academic": 8,
+    "content": 7,
+    "delivery": 4,
+    "learning": 4,
+    "scheduling": 3,
+    "assessment": 12,
+    "grading": 7,
+    "certification": 2,
+    "automation": 4,
+    "system": 4
+  },
+  "workload_arithmetic": 5652000,
+  "source_bytes_preserved": "PASS",
+  "original_sql_candidates_runners_and_execution_evidence_unchanged": "PASS",
+  "runtime_rerun": false,
+  "full_supabase_auth_integration": "NOT_RUN",
+  "new_sql_application_implementation": false,
+  "product_decisions": "C/P/Q explicitly separated; P defaults not owner acceptance"
+}

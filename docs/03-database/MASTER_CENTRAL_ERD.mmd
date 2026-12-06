@@ -1,0 +1,33 @@
+%% S12 section15, exact central logical slice; design only, not full physical63-table ERD.
+erDiagram
+ PROFILE ||--o| STUDENT : has
+ PROFILE ||--o| TEACHER : has
+ PROGRAM ||--o{ GROUP : organizes
+ STUDENT ||--o{ ENROLLMENT : enrolls
+ GROUP ||--o{ ENROLLMENT : includes
+ COURSE ||--o{ COURSE_VERSION : versions
+ COURSE_VERSION ||--o{ MODULE : contains
+ MODULE ||--o{ MODULE_LESSON : includes
+ LESSON ||--o{ LESSON_VERSION : versions
+ LESSON_VERSION ||--o{ MODULE_LESSON : placed
+ LESSON_VERSION ||--o{ LESSON_BLOCK : contains
+ GROUP ||--o{ COURSE_RUN : launches
+ COURSE_VERSION ||--o{ COURSE_RUN : delivered
+ ENROLLMENT ||--o{ ENROLLMENT_COURSE : receives
+ COURSE_RUN ||--o{ ENROLLMENT_COURSE : grants
+ ENROLLMENT_COURSE ||--o{ LESSON_PROGRESS : tracks
+ MODULE_LESSON ||--o{ LESSON_PROGRESS : completed
+ COURSE_RUN ||--o{ SESSION : schedules
+ SESSION ||--o{ ATTENDANCE : records
+ ENROLLMENT_COURSE ||--o{ ATTENDANCE : attends
+ ASSESSMENT ||--o{ ASSESSMENT_VERSION : versions
+ ASSESSMENT_VERSION ||--o{ RUN_ASSESSMENT : assigned
+ COURSE_RUN ||--o{ RUN_ASSESSMENT : includes
+ RUN_ASSESSMENT ||--o{ PARTICIPATION : receives
+ ENROLLMENT_COURSE ||--o{ PARTICIPATION : performs
+ PARTICIPATION ||--o{ ATTEMPT : starts
+ ATTEMPT ||--o{ SUBMISSION : submits
+ SUBMISSION ||--o{ RESULT : evaluated
+ RESULT ||--o{ FEEDBACK : explains
+ PARTICIPATION ||--o| GRADEBOOK_ENTRY : summarizes
+ ENROLLMENT ||--o{ CERTIFICATE : earns

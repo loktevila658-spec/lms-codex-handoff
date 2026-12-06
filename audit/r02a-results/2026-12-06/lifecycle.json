@@ -1,0 +1,11 @@
+{
+  "project_id": "lms-r02a-local-20261206",
+  "started_utc": "2026-12-06T11:10:33.628968+00:00",
+  "status": "BLOCKED_DISK_CAPACITY_AND_DOCKER_METADATA_READ_ONLY",
+  "start_exit_code": null,
+  "health_exit_code": null,
+  "stop_exit_code": 0,
+  "started_provider_containers": false,
+  "cleanup": "scoped supabase stop exit0; image removal failed read-only metadata; network removal logged separately",
+  "finished_utc": "2026-12-06T11:20:59.864080+00:00"
+}

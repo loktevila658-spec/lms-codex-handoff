@@ -1,0 +1,65 @@
+[
+  {
+    "service": "postgres",
+    "expected_id": "sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749",
+    "current_id": "sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749",
+    "same_id": true,
+    "repo_tags": [
+      "supabase/postgres:17.12.0.006"
+    ],
+    "repo_digests": [
+      "supabase/postgres@sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749"
+    ],
+    "bytes": 2475177782,
+    "container_users": [],
+    "candidate": "DELETE_ONLY_IF_SAME_ID_NO_USERS_NO_UNEXPECTED_TAGS"
+  },
+  {
+    "service": "auth",
+    "expected_id": "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+    "current_id": "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+    "same_id": true,
+    "repo_tags": [
+      "supabase/gotrue:v2.199.0",
+      "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"
+    ],
+    "repo_digests": [
+      "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"
+    ],
+    "bytes": 92185417,
+    "container_users": [],
+    "candidate": "DELETE_ONLY_IF_SAME_ID_NO_USERS_NO_UNEXPECTED_TAGS"
+  },
+  {
+    "service": "postgrest",
+    "expected_id": "sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7",
+    "current_id": "sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7",
+    "same_id": true,
+    "repo_tags": [
+      "postgrest/postgrest:v16.6",
+      "postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7"
+    ],
+    "repo_digests": [
+      "postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7"
+    ],
+    "bytes": 40989580,
+    "container_users": [],
+    "candidate": "DELETE_ONLY_IF_SAME_ID_NO_USERS_NO_UNEXPECTED_TAGS"
+  },
+  {
+    "service": "gateway",
+    "expected_id": "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+    "current_id": "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+    "same_id": true,
+    "repo_tags": [
+      "kong:2.8.1",
+      "kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d"
+    ],
+    "repo_digests": [
+      "kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d"
+    ],
+    "bytes": 212298163,
+    "container_users": [],
+    "candidate": "DELETE_ONLY_IF_SAME_ID_NO_USERS_NO_UNEXPECTED_TAGS"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "containers": {
+    "removed": [],
+    "added": []
+  },
+  "networks": {
+    "removed": [],
+    "added": []
+  },
+  "volumes": {
+    "removed": [],
+    "added": []
+  },
+  "foreign_container_state_equal": true,
+  "task_resources_remaining": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "ports_after": {
+    "55420": "FREE",
+    "55421": "FREE",
+    "55422": "FREE",
+    "55423": "FREE",
+    "55424": "FREE"
+  },
+  "pass": true
+}

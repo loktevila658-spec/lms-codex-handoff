@@ -1,0 +1,362 @@
+{
+  "cycle": "R02-a",
+  "date": "2026-12-06",
+  "status": "BLOCKED",
+  "R01_a": "LIMITED_OWNER_APPROVAL_ADR011",
+  "baseline": "R01-a prepared project at beginning of this turn",
+  "changed_files": [
+    {
+      "path": ".gitignore",
+      "change": "MODIFIED",
+      "baseline_sha256": "f7e0845b6dadbd3dd63af56efddc4a228537dff9f0de442a883c855a6aa4259e",
+      "current_sha256": "5ab4cd4640f5a02c7e969b57ce865f57d8905376552657e0d6607116adba9aaf"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/cli-__version.stdout.txt",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "76120c1f2c4311c2154c22a6b58e00e411e0ebe76afae0daf608d9196c61f114"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/cli-config_convert.stdout.txt",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "156e9214dba5b312bb39c8551eb1359f861072002e201e5ad9bf717479e17eae"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/cli-config_validate.stdout.txt",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "4d3a8374e5b0b630c276980068435394cf72be52e312b21bc427fbcdc7543dc0"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/cli-lock.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "d2df644940288c3bc0e46838f543f7d37bbb952573c1eb18016ba428093c9e53"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/cli-stop___project_id.stdout.txt",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "a357c2665e8225aeff497c0dd3e31a85613e37c905495c233127a76e5120478c"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/command-inventory.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "e9f078e6bf05ebc78b377f36e8c2fbcbc7c58d611f1467a3b39b1145805b49e4"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/commands.jsonl",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "cc0577bfeaf75c46f9ad5726b077489aa1ea27c1d2549d96b62ca6ef466aae4d"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/disk-after-cleanup.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "74e6024c14d350cb5cb5b702fd179f2b953426587ab651791cd37a33ff16ef6f"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/docker-proxy.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "83e0ae41d65ffa38803641eaa6bc8822e4e3642b9cdf7c9f1067a6616095991c"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/docker-resources.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "d2d38dd52869ba8e3c34349589a200bbebc38536950614afd5ed0d33a8bdf712"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/docker-version.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "f882f9009d8a7865c409aa97710cf888077abe2d3ad9d00c6994a3ca6e0260e1"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/host-import-postgres.log",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "2a17bd943cc999211e2a6db2602a4025c63ad4b80e92c20034e0941eb57df8bc"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/host-import-subscription-cancel.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "f68a4eb3b07a006340301e81a0955908a85a6fede5b2e324e35153dad014e976"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/host-preflight.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "08b6847771377f71711172160f9a0c1e8329a81911272e3fa4d3f34e2c091f95"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/host-ram-confirmed.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "e601986b7c6b79db67da0f4a7e1f255a4ccd2a0c886e4f111358337f3d64ac2c"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/image-registry-lock.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "b89eb4f2375ab5eec82b8b36e2c79f17e78ab892da31edfb697e4f32e08f208d"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/installed-images-after.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "9a2105581aae4f5c11098688d62f51113c1c4fc6ca206118aecb1bdfac0a46ea"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/isolation-after.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "12ea58eee46c109adafe4d6ee93ed4bb81b491dceedea8d2991299d79497f8f2"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/lifecycle.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "95d1d943d62e8c39338724880dd8a425bb0233d591484855d0c7998e89bac7d1"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/local-only-boundary.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "3816c0c706e7cbafeaa00c2ef08b77e05c814d9e04f80241c97699c843158cdf"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/low-disk-stop.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "255b755726b84a10d5ff336752d84fb900ca68362d11be8d490425003017a640"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/network-prestart.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "b84e30ded116f009599e4c2156d9706967f043ea0dd10c64ab2a02051e220e90"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/own-network-remove.log",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "5dd33e0eb03f76b06283a005e21f798cf5c3476582bd5dd3ad2176744645cf79"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/own-postgres-image-remove.log",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "34760f3d4f657b2a299f306fde8e430f1856a4fd31b7342e6ea78fda393334b2"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/postgres-import-observation.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "5032ffa870a413e4823c4ba2190dfde5de479fddd76f62435abf1832e9ad3a83"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/protected-payloads.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "b71fd49381c0f478a4c10c619d2fc08e081d52876fe4fcadb57c1834634283e6"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/release-api-blocker.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "e2e8fc9a39c19bd862d6a00a36b601a8385cc013744af04e8fbad1bde8f3c336"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/resources-after.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "935123900590f0d70d6bd6ebea978fdf4b46e82df0185be0bd32e0e4de288a40"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/resources-before.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "9cd4528a574b92744962409a5334f7c1c12e2291820e57049b3295fc2c383656"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/summary.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "df78eb239a9874c88e1055329d415cb04e615a729465d22848b5511295a8c8e2"
+    },
+    {
+      "path": "audit/r02a-results/2026-12-06/verified-local-image-lock.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "dff376f05986ae6ba97f51d1cec688cf0281541c191d9e26c15bdf35aebec1d6"
+    },
+    {
+      "path": "audit/r02a-tools/README.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "e0b9a063ee08145210edee730d652d817604ca2fe7e08a77f8191f91959c7901"
+    },
+    {
+      "path": "audit/r02a-tools/check_after.py",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "8ea8210e60efcba247a25d9252c7ff352377d0c362bfe9d5de96444d455a584f"
+    },
+    {
+      "path": "audit/r02a-tools/cli.py",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "969f2e47d5847cfc8d8b19bfdefc3aa83eac6462e9745fb08199941f2869b5cf"
+    },
+    {
+      "path": "audit/r02a-tools/health.py",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "91ae20a02e4200aefd9b1fe9eaead3412577384533a5fc3e070cc880b067d41d"
+    },
+    {
+      "path": "audit/r02a-tools/host_image_import.py",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "fe7ca499986c13e29eacecba8dacc831ef211940fb4fa93b9d5fa275bc943659"
+    },
+    {
+      "path": "audit/r02a-tools/lifecycle.py",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "976ad694e2646de10f9c8a368d9048e7515f3db955f92cdb592044d1e7505333"
+    },
+    {
+      "path": "audit/r02a-tools/range_pg.py",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "0f206fa0009b4318f1fc6367dc4eb476a12057a1fa6d4f866f1e8a2758d00c06"
+    },
+    {
+      "path": "audit/r02a-tools/resolve_images.py",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "d0b6dc600ccef47e1a2999f687fb836b121020acefff6341874444371edce0d2"
+    },
+    {
+      "path": "docs/00-governance/CHANGELOG.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "cd360f2ea9f0d6056d8cda386ca1605bcaaae24c82f1294577c891b6671eb938",
+      "current_sha256": "576f9068571225cbc6fd5e635891d1d09f900785b5db384963be701915d17188"
+    },
+    {
+      "path": "docs/00-governance/DECISIONS_AND_QUESTIONS.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "b07978031b2fc4a1b7c69235f4af4e219efb9f8b3372a48463e6b565aecd2acd",
+      "current_sha256": "ea0caa2e5e4b27ed15cbb107024d3f1b14e1696f2b41dac0456f5614ca349148"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "5f7b224926a03199868cb495d96bde3347e80838b97be4c2cf0e37910a98f802",
+      "current_sha256": "b5364e9b5311f33c7fbea61e0c529f86abd186d5e720c233a3a96c0206373556"
+    },
+    {
+      "path": "docs/00-governance/MASTER_DECISION_MATRIX.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "a00b64a33263cbacfa74da41ee3be320e7323258ad96f6351f2a6ffd06398ea3",
+      "current_sha256": "316514e961795015b1e191eb64c697e81e85aceb9d6ea534ce1c0c6a73453f03"
+    },
+    {
+      "path": "docs/00-governance/R01_A_COMPATIBILITY_PROPOSAL.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "0154ec4ee32bb2478b17a8a2c6dd2bcb5f9ce6b5f6f2229f97ef773baddbcd3f",
+      "current_sha256": "72bf3519cfe07dc86027ffb8586ba96e9437091ef0fdb9bce61ca66c31b33e6f"
+    },
+    {
+      "path": "docs/00-governance/SOURCE_REGISTER.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "ac289218d4cd7be9f3e2ab58dc93a4bf0f9a87a05211c422e16a84cd16cd7981",
+      "current_sha256": "1fbe253f26a16feb5c05363d77cdbd5465aa62d616df66ea260fac5055c30b2f"
+    },
+    {
+      "path": "docs/02-architecture/adr/ADR-002.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "199c16d0edd907763855f14550db05874b7c30b48245cd48bd5cc082fb567286",
+      "current_sha256": "59078cd9f735a4ab2b082a5c257aa49fb2c47b62a87e40a1a562ed1cd08f8881"
+    },
+    {
+      "path": "docs/02-architecture/adr/ADR-003.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "c36ea7c25d004549f862676022735b7fb6a2a7ba6ff4e46a4fb69ed0f70de86d",
+      "current_sha256": "94aee960726093531ab6c67f85b876cd6c9d1fb45b691779da381c85d66bb821"
+    },
+    {
+      "path": "docs/02-architecture/adr/ADR-007.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "a35f68e684dc42b01ae1a376e43d77408aaa1467bc787a1cff7953a277b31ea6",
+      "current_sha256": "844bd627a8be36c916a64f74a22e2f388206925edd45d1d2e561ac16c231b041"
+    },
+    {
+      "path": "docs/02-architecture/adr/ADR-008.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "86cba104625cbd90a9d892fcb07eb11c2218b0eae187767c6e4056cee5712d73",
+      "current_sha256": "0feb8011cf691a083328e7ab45a079fb8848e6cb1fe1e7a0890cc1be1aa38156"
+    },
+    {
+      "path": "docs/02-architecture/adr/ADR-011.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "b31c1fa85f8cb32cd78b807d8933961b405e10864b6e6a3bd29c0c7941561b94"
+    },
+    {
+      "path": "docs/07-operations/TOOLCHAIN_LOCK.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "751204b00b4bcb0826c42836e6947912ab46e81fa3e8dd8acae8de0a58609059",
+      "current_sha256": "bbfdcc361ea8577b6333f74e1665c99f5ae74cbb1e1b32937f4eeef2721f842d"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "cc9276ecff321118cd1e3b7d2ba9bf7afbd66a064882ed61beae403172f44008",
+      "current_sha256": "a85b179fc6f7a3cce2c159ff12c062acf74a60a856c3747870244fce859ced56"
+    },
+    {
+      "path": "docs/09-delivery/R02_A_EXECUTION_REPORT.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "970623e6bda4ef260487750e0672ae9bb9bf37b0d1e4790879575db8bb19dbed"
+    },
+    {
+      "path": "docs/09-delivery/R02_A_LOCAL_SUPABASE_TASK.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "aa9712727ae697d784462ef3655ff21a5f26fefc863d6f4cdf57ffa116f679c3",
+      "current_sha256": "17ef11a7d69cbef529725f0ea6c3ae1df8bf6acde68046d81fa7b763b2160021"
+    },
+    {
+      "path": "docs/09-delivery/R02_B_HANDOFF.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "512fa76c4ee17687a71440e391514b8064e755e54a49054154ca486609608557"
+    },
+    {
+      "path": "supabase/config.toml",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "ac46c0e21d280b07243d264c0ff35e33230f2fb5ed24710e5990bb5180f80c65"
+    }
+  ],
+  "self_hash": "Excluded recursive hash; external delivery ZIP SHA covers register",
+  "local_ignored_secrets": "supabase/.env excluded; CLI state/tools/binaries under enclosing work/r02a excluded",
+  "original_manifests": "UNCHANGED baseline references",
+  "not_run": [
+    "Original LMS001–005 migrations/SQL/seed/structure/RLS/RPC tests",
+    "Candidates006/007 and auth shim (excluded)",
+    "Provider PostgreSQL/Auth/PostgREST/Kong runtime health",
+    "Auth Admin synthetic identities/sign-in and real JWT authorization",
+    "MFA/AAL/session/revocation/invitation controls",
+    "Application/UI/production; remote DB/reset/migrations; git push/merge/deploy/publish"
+  ]
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256_v09": "f7e0845b6dadbd3dd63af56efddc4a228537dff9f0de442a883c855a6aa4259e"
+  },
+  {
+    "path": "AGENTS.md",
+    "sha256_v09": "85f7d0d6161c674a3d0f333d0dbf83a607a7030d6260d8b611babc4f25fee18b"
+  },
+  {
+    "path": "CODEX_START.md",
+    "sha256_v09": "3832594a3a152e9732fcf2820a4f6da3cb82c1d95956a0afaf3be751b8e68851"
+  },
+  {
+    "path": "FILE_REGISTER.md",
+    "sha256_v09": "245843efad6cf9ff572afbebae6dcd3d1b3d0a51c64929e28d2604e5efec585a"
+  },
+  {
+    "path": "MANIFEST.sha256",
+    "sha256_v09": "602665c8ce90b087335c5baadede4af477123bb1da1c3e86a4aabf2240e05d6b"
+  },
+  {
+    "path": "PACK_VALIDATION.md",
+    "sha256_v09": "53af8a9680841431f077c2b9999731d07ed13c691c3832dd3b4a7beb6af3312f"
+  },
+  {
+    "path": "README.md",
+    "sha256_v09": "48a737cc4108f93f5ac20ccc1eb0bc3bea35b7f57ed5495d10cd83bffd0ce9cb"
+  },
+  {
+    "path": "docs/00-governance/CHANGELOG.md",
+    "sha256_v09": "713788fc01cf2dda2d30ffc3a46e8a6af1c2b92a4505acf1307c6583fd5e0eb0"
+  },
+  {
+    "path": "docs/00-governance/DECISIONS_AND_QUESTIONS.md",
+    "sha256_v09": "1df9a2ff1d1d5abb20cc742454e996c02a098eda656b40ae76e2f48643d73a48"
+  },
+  {
+    "path": "docs/00-governance/SOURCE_REGISTER.md",
+    "sha256_v09": "6dc07a7672df6f8fb77210d88c61404e1b8b62174958246207013af46fb4bc43"
+  },
+  {
+    "path": "docs/01-product/BUSINESS_RULES.md",
+    "sha256_v09": "1cc2184a26cbcff321f6df2ea74c00553264c800e5b9e6d1184028db3d07ca24"
+  },
+  {
+    "path": "docs/01-product/MVP_SCOPE.md",
+    "sha256_v09": "d14fd01982802b81939a6473f59da316a634d601993f520193f2cc595cdf9526"
+  },
+  {
+    "path": "docs/01-product/PRD.md",
+    "sha256_v09": "8052d961720e7991db860d9befeda05d2677ceecc14bd8c0eb671ec02b8ab77d"
+  },
+  {
+    "path": "docs/01-product/USER_STORIES.md",
+    "sha256_v09": "b04160b6c43b05acdb3560632be8ad8351e2f15a87c2a6ec182f6329d39f05a4"
+  },
+  {
+    "path": "docs/02-architecture/DOMAIN_MODEL.md",
+    "sha256_v09": "1a0972522bd5960122746ee67e97ff4a8f9e70ac3590344f03c0e0beabd0c0d3"
+  },
+  {
+    "path": "docs/02-architecture/MASTER_ARCHITECTURE.md",
+    "sha256_v09": "4f614dfa4603d973547d7638bcd0d5deec0339fc4909aca3aad39fd9b8daee0a"
+  },
+  {
+    "path": "docs/02-architecture/adr/ADR-001.md",
+    "sha256_v09": "d0783a647ac18757416c78a291f25155f44dbc98e939970294e27d6259d40281"
+  },
+  {
+    "path": "docs/02-architecture/adr/ADR-002.md",
+    "sha256_v09": "2162b15a0a4ebe2028fe5dc50b21c2c36204101b2802854036c823aac8853c88"
+  },
+  {
+    "path": "docs/02-architecture/adr/ADR-003.md",
+    "sha256_v09": "1a72bdaf83c7b219246c2f4e54dd8b217e4ba3f939b4cd648d945da344ddd0d9"
+  },
+  {
+    "path": "docs/02-architecture/adr/ADR-004.md",
+    "sha256_v09": "d0d98c7bb0aee33f4c653660a9eb0f0228fd76d878b56a760f15a6409b602d31"
+  },
+  {
+    "path": "docs/02-architecture/adr/ADR-005.md",
+    "sha256_v09": "76881b13be13be5bd7f52d3c7e006685af0602322bbc7efd7cf9a59a29967e7f"
+  },
+  {
+    "path": "docs/02-architecture/adr/ADR-006.md",
+    "sha256_v09": "91cd245dbc8a4c28c08f809e1fc1941f45604ea0f9528dc3221a0b1b9e48ff1f"
+  },
+  {
+    "path": "docs/02-architecture/adr/ADR-007.md",
+    "sha256_v09": "de69d134bd3f6811e81d02e06eb8664da5248dc4b53101d8fcc765494768e4d7"
+  },
+  {
+    "path": "docs/03-database/DATA_DICTIONARY.md",
+    "sha256_v09": "3e97972c555b10deb9426a0176a7a6651ce08006dfee8658f9973bc29258c897"
+  },
+  {
+    "path": "docs/03-database/ERD.mmd",
+    "sha256_v09": "075c1cd61ca2ab422fb496d8ae54457f60ccbcd311b1bcf73681f6b664477fa0"
+  },
+  {
+    "path": "docs/03-database/LEGACY_TARGET_CROSSWALK.md",
+    "sha256_v09": "be8993b258e318f1ce6a205dbce26fee99fe64daf91067fe473523e312c2c066"
+  },
+  {
+    "path": "docs/03-database/MIGRATION_PLAN.md",
+    "sha256_v09": "fb0218bd74f3f3e785731f8ce264db0b80a466e67322c4e7ae52db7d6e3d1b35"
+  },
+  {
+    "path": "docs/03-database/SQL_AUDIT.md",
+    "sha256_v09": "edbfb92d71dbc3e86519097e46624c72a30ff204bcbeab56597a77949db6f83c"
+  },
+  {
+    "path": "docs/04-security/IDENTITY_AUTH_SECURITY.md",
+    "sha256_v09": "ef451379e616beefb9d2ab08c051c6ba110a9219b7f67a1d5d56678b5291a3f1"
+  },
+  {
+    "path": "docs/04-security/RBAC_RLS.md",
+    "sha256_v09": "f4078b8edd7c63f1c592ae58f5664a67d3b8bd44e608c27078d474c3d4b97d55"
+  },
+  {
+    "path": "docs/04-security/THREAT_MODEL.md",
+    "sha256_v09": "2876ef381e6350de6c2ad435d75687702c236b705cc8f3c1e3f5f69b55e12b2b"
+  },
+  {
+    "path": "docs/05-backend/BACKEND_API_CONTRACTS.md",
+    "sha256_v09": "b17e36f2be430dc9e63701d88afb00863ed91fe7c7b2d3d8f17717cfcbe610cf"
+  },
+  {
+    "path": "docs/05-backend/openapi-m1.json",
+    "sha256_v09": "acb9c787e577cbb7ea9b78d077910c8b4e351a0bc71767b4e76f332b75e38683"
+  },
+  {
+    "path": "docs/06-frontend/DESIGN_SYSTEM.md",
+    "sha256_v09": "63b0ad42a91f45832ea2f7cf6715bea926e7972bf5b9333bd5656192f8a4aa73"
+  },
+  {
+    "path": "docs/06-frontend/FRONTEND_UI_UX.md",
+    "sha256_v09": "059d749572d2a9710eaa035e28cb3d4b1c08e25a935be3bb73fea6062fe83418"
+  },
+  {
+    "path": "docs/07-operations/DEVOPS_BACKUP_RECOVERY.md",
+    "sha256_v09": "3d3c9a56bca4bb3dc6a0ae371553f5f90ceb821202d728193421e7282d5cebcc"
+  },
+  {
+    "path": "docs/07-operations/STORAGE_AUTOMATION.md",
+    "sha256_v09": "f6a2a822f64dd299c210a8936c4242adff7339daa08402850d44f44a5a7fc1cb"
+  },
+  {
+    "path": "docs/08-quality/TEST_STRATEGY.md",
+    "sha256_v09": "4e062cc07ab2bea200d3d049d9351631288420aa64b6c6af5f459f20038045af"
+  },
+  {
+    "path": "docs/09-delivery/AI_WORKFLOW.md",
+    "sha256_v09": "640e1c3791f6fdd29e4cb7ae9ecf824424449809e21846ec918ad36b563ee08c"
+  },
+  {
+    "path": "docs/09-delivery/BACKLOG.md",
+    "sha256_v09": "6396d8917cb99d7866b36b06a5e84bfb127253eaea013cb9071f1511019856c4"
+  },
+  {
+    "path": "docs/09-delivery/ROADMAP.md",
+    "sha256_v09": "e35ec4dd1b59f39ccd536864baa2782841793a9914404b5f1875d61c0f8e36c7"
+  },
+  {
+    "path": "docs/10-references/ANUBIS.md",
+    "sha256_v09": "9e0cc957cf3c440ceb007001d445e8191e8e0e413560b6859a8e837963df4c95"
+  },
+  {
+    "path": "docs/10-references/ARTEMIS.md",
+    "sha256_v09": "70ea2d8e3c314a0dc5eed06e92c49b4d82ab1559e8311c615efc1e632cefcf84"
+  },
+  {
+    "path": "docs/10-references/ILIAS.md",
+    "sha256_v09": "291c73d5a7cf13ba62228ca1845623684d9e6a5185bb0aaa154b78e6c55291d2"
+  },
+  {
+    "path": "docs/10-references/REFERENCES.md",
+    "sha256_v09": "880fbc240a708fcbd72df8ba1baa4d78f15f33a433d31344c4c42d09e58b9f2b"
+  },
+  {
+    "path": "docs/10-references/SENSEI.md",
+    "sha256_v09": "ed7e5994b6115152df815a2c1335e7059185e58da201a8d4d5aae7a11a715714"
+  },
+  {
+    "path": "docs/10-references/SUBMITTY.md",
+    "sha256_v09": "e4a026edf1cfe73ba2f65cccb02eafd47211fc71efdaf08d1093b61005b7223a"
+  },
+  {
+    "path": "sources/conversation/54a81506-5ba7-4384-8015-58099da52386.md",
+    "sha256_v09": "2f331ce1901e39b3dd6ebb5a999b0aa708a0601e71563a012d9b76c704787e67"
+  },
+  {
+    "path": "sources/conversation/9c17f4c6-643e-4945-942a-b82f84d93c0d.md",
+    "sha256_v09": "16204cbf9e3d4cb476bf5a0d66c959b162a17f077c4dfafa3f814d05ec9d99f7"
+  },
+  {
+    "path": "sources/conversation/c836737a-aac6-4c28-a194-6b3f0b365f4e.md",
+    "sha256_v09": "1525783d6948ff3ce384476349fb6a22f41402f9c10f72f75db601047aac76db"
+  },
+  {
+    "path": "sources/conversation/d95ab7cd-45ca-412c-ba63-f74faf5f7001.md",
+    "sha256_v09": "7e05a208f54e1b099c1d2983bf46297c9b580689266af8ed21ae79cf7c4e7137"
+  },
+  {
+    "path": "sources/conversation/faf84081-50f0-4b35-b0fb-52c3ec05269a.md",
+    "sha256_v09": "a65c703fd8c675f3a70f76cfa061d51a753ec053e9b1bdabbc710ec4db2e0ade"
+  },
+  {
+    "path": "sources/conversation/retrieved.json",
+    "sha256_v09": "2e1e66d9f9cca0313a5b9d0ede008e4383d5ba8b96e912601d758a012b6ab0a6"
+  },
+  {
+    "path": "sources/legacy-foundation/README.md",
+    "sha256_v09": "85a608d7910c382e0548a51d8f9a04d9fe025cc1ced27af1987f157e36a4284b"
+  },
+  {
+    "path": "sources/reference-versions.json",
+    "sha256_v09": "a2f737040420ed510ec35f98c4ddbdc97c3e57ff30d8b11cc563f23ef6aad04b"
+  },
+  {
+    "path": "supabase/migrations/README.md",
+    "sha256_v09": "f272bdf9a535142581e7f05d706576650f9fc6bc15b18da010fa004775fcf4df"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "Name": "lms-r02a-local-20261206",
+  "Id": "f752702cc96c419cbd1837d89405274a018b3021634ed54d8d24018e9f949bcf",
+  "Driver": "bridge",
+  "Internal": true,
+  "Options": {
+    "com.docker.network.bridge.host_binding_ipv4": "127.0.0.1",
+    "com.docker.network.enable_ipv4": "true",
+    "com.docker.network.enable_ipv6": "false"
+  },
+  "IPAM": {
+    "Driver": "default",
+    "Options": {},
+    "Config": [
+      {
+        "Subnet": "172.18.0.0/16",
+        "Gateway": "172.18.0.1"
+      }
+    ]
+  },
+  "Labels": {
+    "lms.project": "lms-r02a-local-20261206",
+    "lms.task": "R02-a"
+  },
+  "Containers": {}
+}

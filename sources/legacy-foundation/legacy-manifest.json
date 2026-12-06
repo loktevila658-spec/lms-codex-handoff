@@ -1,0 +1,93 @@
+[
+  {
+    "path": "AGENTS.md",
+    "bytes": 609,
+    "sha256": "a4e8e4b9760ad78f252a1b22cdb405a4defa3f4a7cc6a01b1e0471a3cbe27f51",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": null
+  },
+  {
+    "path": "README.md",
+    "bytes": 2689,
+    "sha256": "dd205b9c46805c3a5f04f143b40a27f77edb1584c31c9e2a7d561b6fb38c6a1d",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": null
+  },
+  {
+    "path": "docs/DATA_DICTIONARY.md",
+    "bytes": 11171,
+    "sha256": "fcf61dc3e6a2c8707793cef27c4fcafea8d7f3be54d3ceef6b66fd47b189ed79",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": null
+  },
+  {
+    "path": "docs/ERD.mmd",
+    "bytes": 683,
+    "sha256": "bacbde80331cf8ae0454b08be8d657a45eb165ed9baaf70e7f2161d0e26f57fa",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": null
+  },
+  {
+    "path": "docs/MASTER_SCHEMA_V2.md",
+    "bytes": 2584,
+    "sha256": "3c684bb0c18f709958fc3f87bac229152ad88e82d6d4a47938e0404ef65f2d46",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": null
+  },
+  {
+    "path": "docs/SECURITY.md",
+    "bytes": 1307,
+    "sha256": "5e2c66a554fc49c2105b1a6d0e3449475f28d6af6e28e3e27438e9871904a3a9",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": null
+  },
+  {
+    "path": "supabase/migrations/20261205000100_foundation.sql",
+    "bytes": 600,
+    "sha256": "75bdbbb4653d185beee95cbe54952761276c3df61422497155111855ff95fbd9",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": "EXECUTED_LOCAL_PG17_AUTH_SHIM"
+  },
+  {
+    "path": "supabase/migrations/20261205000200_identity.sql",
+    "bytes": 2868,
+    "sha256": "19eeac4282ede13a51731f372d42ced90d86ac3952f61783f484f5aca7315125",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": "EXECUTED_LOCAL_PG17_AUTH_SHIM"
+  },
+  {
+    "path": "supabase/migrations/20261205000300_academic_content.sql",
+    "bytes": 9573,
+    "sha256": "7725ccd9361bdc5b060b8f7e439aafab0adf28bd110426326a27404daf7d6c47",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": "EXECUTED_LOCAL_PG17_AUTH_SHIM"
+  },
+  {
+    "path": "supabase/migrations/20261205000400_delivery.sql",
+    "bytes": 2834,
+    "sha256": "6f14fd48f4639880b46e830198a301930ebb65f956f2ababb8201604b116dd10",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": "EXECUTED_LOCAL_PG17_AUTH_SHIM"
+  },
+  {
+    "path": "supabase/migrations/20261205000500_security_api.sql",
+    "bytes": 5459,
+    "sha256": "fa9c5dc649e5e16d3c99e47b9dab13154fe0bf6fb06fc4b789563636ee6f4a85",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": "EXECUTED_LOCAL_PG17_AUTH_SHIM"
+  },
+  {
+    "path": "supabase/seed.sql",
+    "bytes": 431,
+    "sha256": "720a01f4a0ef1b0cbd9cb0806edcc78bdc8d63d6e350116d6abdcffa008ffd65",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": null
+  },
+  {
+    "path": "supabase/tests/structure.sql",
+    "bytes": 1208,
+    "sha256": "efff8baa5ce3c3a0bd7310428b809d8623735e71e27163be4c2da87d485ebf21",
+    "status": "ORIGINAL_UNMODIFIED",
+    "sql_status": null
+  }
+]

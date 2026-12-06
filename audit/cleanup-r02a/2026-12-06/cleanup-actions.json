@@ -1,0 +1,90 @@
+{
+  "utc": "2026-12-06T11:34:03.706860+00:00",
+  "filesystem": [
+    {
+      "path": "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools",
+      "files": 1,
+      "logical_bytes": 116955280,
+      "result": "REMOVED"
+    },
+    {
+      "path": "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/state",
+      "files": 2,
+      "logical_bytes": 8192,
+      "result": "REMOVED"
+    },
+    {
+      "path": "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/config.generated.jsonc.bak",
+      "files": 1,
+      "logical_bytes": 1789,
+      "result": "REMOVED"
+    },
+    {
+      "path": "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/ready-v1.0/lms-codex-handoff-v1.0/supabase/.env",
+      "files": 1,
+      "logical_bytes": 220,
+      "result": "REMOVED"
+    },
+    {
+      "path": "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/ready-v1.0/lms-codex-handoff-v1.0/supabase/.temp",
+      "files": 1,
+      "logical_bytes": 6,
+      "result": "REMOVED"
+    }
+  ],
+  "docker_images": [
+    {
+      "service": "postgres",
+      "image_id": "sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749",
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error response from daemon: write /var/lib/desktop-containerd/daemon/io.containerd.metadata.v1.bolt/meta.db: read-only file system\n"
+    },
+    {
+      "service": "auth",
+      "image_id": "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error response from daemon: write /var/lib/desktop-containerd/daemon/io.containerd.metadata.v1.bolt/meta.db: read-only file system\n"
+    },
+    {
+      "service": "postgrest",
+      "image_id": "sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7",
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error response from daemon: write /var/lib/desktop-containerd/daemon/io.containerd.metadata.v1.bolt/meta.db: read-only file system\n"
+    },
+    {
+      "service": "gateway",
+      "image_id": "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Error response from daemon: write /var/lib/desktop-containerd/daemon/io.containerd.metadata.v1.bolt/meta.db: read-only file system\n"
+    }
+  ],
+  "config_preserved_sha256": "ac46c0e21d280b07243d264c0ff35e33230f2fb5ed24710e5990bb5180f80c65"
+}

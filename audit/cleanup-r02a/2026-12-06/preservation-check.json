@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-06T11:36:17.102877+00:00",
+  "original_project_paths": 114,
+  "original_paths_missing": [],
+  "precleanup_project_files": 163,
+  "missing_current_paths": [
+    "supabase/.env",
+    "supabase/.temp/cli-latest"
+  ],
+  "modified_current_paths": [],
+  "archives_sha256": {
+    "/Users/ilia/Documents/Codex/2026-12-05/referenced-chatgpt-conversation-this-is-an-2/outputs/LMS_Codex_Ready_v1.0.zip": "4f635ad9513335de14558251db4889b2f8ab93d90bd5e2db2a900438a92d5d4f",
+    "work/ready-v1.0/original-archive/LMS_Codex_Handoff_v1.0.zip": "75b9d8f50cc8a268bf207cdafd6475571fc6573f376d0f5831c535ebbc0c2825",
+    "work/ready-v1.0/lms-codex-handoff-v1.0/sources/legacy-foundation/LMS_Database_Implementation_v2_foundation.zip": "7d7c3493d42d087541028d8d8ba232bbcbafc06910a9b5b5e559a5ddaa08d123"
+  },
+  "git_paths_in_project": [],
+  "disk": {
+    "total": 245107195904,
+    "used": 244734050304,
+    "free": 373145600
+  }
+}

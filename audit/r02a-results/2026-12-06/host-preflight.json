@@ -1,0 +1,21 @@
+{
+  "sw_vers": "ProductName:\t\tmacOS\nProductVersion:\t\t27.0.1\nBuildVersion:\t\t26A434\n",
+  "arch": "arm64",
+  "disk": {
+    "total": 245107195904,
+    "used": 239086075904,
+    "free": 6021120000
+  },
+  "ports": {
+    "55420": "FREE",
+    "55421": "FREE",
+    "55422": "FREE",
+    "55423": "FREE",
+    "55424": "FREE"
+  },
+  "host_ram_sysctl": {
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "sysctl: sysctl fmt -1 1024 1: Operation not permitted\n"
+  }
+}

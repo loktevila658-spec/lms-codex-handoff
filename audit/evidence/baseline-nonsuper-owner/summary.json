@@ -1,0 +1,24 @@
+{
+  "database": "lms_audit_1796470727",
+  "migration_owner": "lms_audit_owner",
+  "environment": "PostgreSQL container + auth.uid test shim; NOT full Supabase/PostgREST/Auth integration",
+  "postgres": "PostgreSQL 17.12 on aarch64-unknown-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "image_id": "sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73",
+  "repo_digests": [
+    "postgres@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73"
+  ],
+  "network": "none",
+  "ports": {},
+  "memory_limit": 536870912,
+  "source_migrations": {
+    "20261205000100_foundation.sql": "75bdbbb4653d185beee95cbe54952761276c3df61422497155111855ff95fbd9",
+    "20261205000200_identity.sql": "19eeac4282ede13a51731f372d42ced90d86ac3952f61783f484f5aca7315125",
+    "20261205000300_academic_content.sql": "7725ccd9361bdc5b060b8f7e439aafab0adf28bd110426326a27404daf7d6c47",
+    "20261205000400_delivery.sql": "6f14fd48f4639880b46e830198a301930ebb65f956f2ababb8201604b116dd10",
+    "20261205000500_security_api.sql": "fa9c5dc649e5e16d3c99e47b9dab13154fe0bf6fb06fc4b789563636ee6f4a85"
+  },
+  "results_count": 65,
+  "pass": 56,
+  "observed_gaps": 9,
+  "unexpected_failures": 0
+}

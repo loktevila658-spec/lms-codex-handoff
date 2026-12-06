@@ -1,0 +1,2 @@
+Error response from daemon: error while removing network: error marking network lms-r02a-local-20261206 (f752702cc96c419cbd1837d89405274a018b3021634ed54d8d24018e9f949bcf) for deletion: failed to update store for object type *libnetwork.Network: write /var/lib/docker/network/files/local-kv.db: read-only file system
+exit status 1

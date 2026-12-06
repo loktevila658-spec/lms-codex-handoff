@@ -1,0 +1,72 @@
+[
+  {
+    "repository": "ILIAS-eLearning/ILIAS",
+    "branch": "release_11",
+    "commit": "c346da9176fc2bcee633dc20911a5926a4b4d330",
+    "commit_date": "2026-12-04T12:48:26Z",
+    "license_metadata": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "spdx_id": "GPL-3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0",
+      "node_id": "MDc6TGljZW5zZTk="
+    },
+    "checked_on": "2026-12-05"
+  },
+  {
+    "repository": "Automattic/sensei",
+    "branch": "trunk",
+    "commit": "fd6e7911d1ca07d7b807fe2f0d0c8f322a396e21",
+    "commit_date": "2026-12-03T21:04:06Z",
+    "license_metadata": {
+      "key": "gpl-2.0",
+      "name": "GNU General Public License v2.0",
+      "spdx_id": "GPL-2.0",
+      "url": "https://api.github.com/licenses/gpl-2.0",
+      "node_id": "MDc6TGljZW5zZTg="
+    },
+    "checked_on": "2026-12-05"
+  },
+  {
+    "repository": "ls1intum/Artemis",
+    "branch": "develop",
+    "commit": "84a4241346be1f4de2a43c2305b015f0d86ed087",
+    "commit_date": "2026-12-05T08:46:43Z",
+    "license_metadata": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "checked_on": "2026-12-05"
+  },
+  {
+    "repository": "Submitty/Submitty",
+    "branch": "main",
+    "commit": "a3a983ddfcc3f301d3e2791e39ab07596de8ed4d",
+    "commit_date": "2026-12-05T06:39:27Z",
+    "license_metadata": {
+      "key": "bsd-3-clause",
+      "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "spdx_id": "BSD-3-Clause",
+      "url": "https://api.github.com/licenses/bsd-3-clause",
+      "node_id": "MDc6TGljZW5zZTU="
+    },
+    "checked_on": "2026-12-05"
+  },
+  {
+    "repository": "AnubisLMS/Anubis",
+    "branch": "main",
+    "commit": "7924fe7179d6496d5072c8194cfb395c47cb6125",
+    "commit_date": "2026-11-23T22:46:16Z",
+    "license_metadata": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "checked_on": "2026-12-05"
+  }
+]

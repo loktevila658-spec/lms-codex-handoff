@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06",
+  "status": "PASS",
+  "confirmed_owned_images_removed": 4,
+  "cli_removed": true,
+  "task_network_removed": true,
+  "task_containers_created": 0,
+  "task_volumes_created": 0,
+  "foreign_images_preserved": true,
+  "foreign_containers_preserved": true,
+  "foreign_volumes_preserved": true,
+  "default_bridge_id_changed_during_authorized_restart": true,
+  "original114paths_preserved": true,
+  "disk_free_before": 552960000,
+  "disk_free_after": 2031616000,
+  "net_delta_bytes": 1478656000,
+  "runtime_security_tests": "NOT_RUN"
+}

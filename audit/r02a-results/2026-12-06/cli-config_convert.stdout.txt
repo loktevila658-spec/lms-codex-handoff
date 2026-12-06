@@ -1,0 +1,8 @@
+✓ Converted supabase/config.jsonc to supabase/config.toml
+
+  Changes
+    + Created  supabase/config.toml
+    > Moved    supabase/config.jsonc to supabase/config.jsonc.bak
+
+  To undo:
+    mv -- supabase/config.jsonc.bak supabase/config.jsonc && rm -- supabase/config.toml

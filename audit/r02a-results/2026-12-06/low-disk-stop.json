@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-06T11:19:39.718942+00:00",
+  "reason": "Free disk fell to230MiB during verified official PostgreSQL image import; stop only task-owned acquisition/lifecycle processes",
+  "signal": "SIGTERM",
+  "pids": [
+    8346,
+    8348,
+    8520,
+    8808
+  ]
+}

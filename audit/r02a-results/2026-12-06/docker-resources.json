@@ -1,0 +1,8 @@
+{
+  "NCPU": 10,
+  "MemTotal": 8319504384,
+  "Architecture": "aarch64",
+  "OperatingSystem": "Docker Desktop",
+  "ServerVersion": "29.8.0",
+  "Driver": "overlayfs"
+}

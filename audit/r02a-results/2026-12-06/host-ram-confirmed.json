@@ -1,0 +1,12 @@
+{
+  "command": [
+    "sysctl",
+    "-n",
+    "hw.memsize",
+    "hw.ncpu"
+  ],
+  "execution": "read-only escalated outside filesystem sandbox",
+  "exit_code": 0,
+  "physical_memory_bytes": 17179869184,
+  "physical_cpus": 10
+}

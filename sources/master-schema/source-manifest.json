@@ -1,0 +1,157 @@
+{
+  "path": "sources/master-schema/LMS_MASTER_SCHEMA_V2_consolidated.md",
+  "sha256": "2564995aa22a8715d77658c1b3f92f09aec99bf72072f464e882f4ea1d12b6b2",
+  "bytes": 31516,
+  "lines": 232,
+  "received_on": "2026-12-05",
+  "provenance": "user-supplied consolidated reproduction, not certified verbatim conversation export",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Паспорт",
+      "line": 5
+    },
+    {
+      "number": 2,
+      "title": "Схемы",
+      "line": 8
+    },
+    {
+      "number": 3,
+      "title": "Стандарты",
+      "line": 11
+    },
+    {
+      "number": 4,
+      "title": "Identity",
+      "line": 14
+    },
+    {
+      "number": 5,
+      "title": "Academic",
+      "line": 25
+    },
+    {
+      "number": 6,
+      "title": "Content",
+      "line": 35
+    },
+    {
+      "number": 7,
+      "title": "Delivery",
+      "line": 44
+    },
+    {
+      "number": 8,
+      "title": "Learning",
+      "line": 51
+    },
+    {
+      "number": 9,
+      "title": "Scheduling",
+      "line": 58
+    },
+    {
+      "number": 10,
+      "title": "Assessment Engine",
+      "line": 63
+    },
+    {
+      "number": 11,
+      "title": "Grading Engine",
+      "line": 89
+    },
+    {
+      "number": 12,
+      "title": "Certification",
+      "line": 105
+    },
+    {
+      "number": 13,
+      "title": "Automation",
+      "line": 111
+    },
+    {
+      "number": 14,
+      "title": "System",
+      "line": 122
+    },
+    {
+      "number": 15,
+      "title": "Центральная ER-модель",
+      "line": 128
+    },
+    {
+      "number": 16,
+      "title": "Индексы",
+      "line": 164
+    },
+    {
+      "number": 17,
+      "title": "Целостность",
+      "line": 167
+    },
+    {
+      "number": 18,
+      "title": "RLS",
+      "line": 171
+    },
+    {
+      "number": 19,
+      "title": "Порядок миграций (целевой, не имена существующих файлов)",
+      "line": 184
+    },
+    {
+      "number": 20,
+      "title": "Начальный SQL (исторический пример, не замена Foundation)",
+      "line": 187
+    },
+    {
+      "number": 21,
+      "title": "Файлы",
+      "line": 213
+    },
+    {
+      "number": 22,
+      "title": "Обязательные тесты",
+      "line": 216
+    },
+    {
+      "number": 23,
+      "title": "Масштаб",
+      "line": 219
+    },
+    {
+      "number": 24,
+      "title": "Реестр",
+      "line": 222
+    },
+    {
+      "number": 25,
+      "title": "Открытые решения",
+      "line": 225
+    },
+    {
+      "number": 26,
+      "title": "План перехода",
+      "line": 228
+    }
+  ],
+  "tables_by_schema": {
+    "identity": 8,
+    "academic": 8,
+    "content": 7,
+    "delivery": 4,
+    "learning": 4,
+    "scheduling": 3,
+    "assessment": 12,
+    "grading": 7,
+    "certification": 2,
+    "automation": 4,
+    "system": 4
+  },
+  "tables_total": 63,
+  "baseline_tables": 26,
+  "design_only_tables": 37,
+  "accepted_product_decisions": false
+}

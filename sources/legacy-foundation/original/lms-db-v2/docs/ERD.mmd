@@ -1,0 +1,18 @@
+erDiagram
+ PROFILE ||--o| STUDENT : links
+ PROFILE ||--o| TEACHER : links
+ PROGRAM ||--o{ GROUP : organizes
+ STUDENT ||--o{ ENROLLMENT : joins
+ GROUP ||--o{ ENROLLMENT : contains
+ COURSE ||--o{ COURSE_VERSION : versions
+ COURSE_VERSION ||--o{ MODULE : contains
+ LESSON ||--o{ LESSON_VERSION : versions
+ LESSON_VERSION ||--o{ LESSON_BLOCK : contains
+ MODULE ||--o{ MODULE_LESSON : places
+ LESSON_VERSION ||--o{ MODULE_LESSON : uses
+ GROUP ||--o{ COURSE_RUN : launches
+ COURSE_VERSION ||--o{ COURSE_RUN : pins
+ ENROLLMENT ||--o{ ENROLLMENT_COURSE : receives
+ COURSE_RUN ||--o{ ENROLLMENT_COURSE : grants
+ COURSE_RUN ||--o{ RUN_MODULE : schedules
+ MODULE ||--o{ RUN_MODULE : configures

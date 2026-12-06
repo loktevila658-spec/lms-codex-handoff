@@ -1,0 +1,24 @@
+# История комплекта
+
+Версия комплекта: 1.0 · 2026-12-05 · Полный документационный handoff; actual SQL, P решения и технические gates разделены.
+
+
+## 1.0 — 2026-12-05
+
+Все 101 пути rc1 сохранены. Получен supplied consolidated S12 §§1–26 + security appendix, original bytes/hash. Source coverage закрыта:63 unique target table names,26 actual subset,37 design-only, workload arithmetic checked. F01 CLOSED_SOURCE_RECEIVED. Дословная историческая идентичность/acceptance всех P не заявляются.
+
+Сверены все разделы, добавлены полный source registry/decision matrix, canonical Assessment/Grading contracts и Automation/System naming. Устранена simplified rc1 схема official submissions/grades из current target. Добавлены Q14–17, F16/F17 и ADR-008/009/010 proposed. Обновлены docs/product/UI/security/backlog/AGENTS/CODEX_START; R00 source задачи закрыты, next R01/R02.
+
+Original001–005/candidates/audit scripts/evidence не менялись; SQL заново не исполнялся. Runtime readiness/полная Supabase integration не повышены. Выпущена полная документация 1.0; утверждение всех P и production readiness не заявляются, приложение/production не создавались.
+
+## 1.0-rc1 — 2026-12-05
+
+Получен ZIP с 13 оригиналами; все 5 миграций static reviewed/locally executed PG17.12 с auth shim в двух owner models. Native ACL/RLS/FK/trigger/rollback/concurrency evidence,9 repeated gaps. Два candidate SQL отдельно проверены. Full source тогда отсутствовал — исторический blocker теперь закрыт S12.
+
+## 0.9 — 2026-12-05
+
+56-file documentation pack без ZIP; source excerpts truncated. Исторический ZIP и hash ledger сохранены. Ни один прежний путь не удалён, новая версия продолжает существующую работу.
+
+## 2026-12-06 — R01-a limited approval / R02-a attempted
+
+ADR-011 ACCEPTED в11явных пунктах; related ADR частично accepted, прочие P/Q остаются. R02-a BLOCKED после CLI/config/image acquisition: low peak disk и Docker metadata read-only, provider health NOT_RUN. [Report](../09-delivery/R02_A_EXECUTION_REPORT.md), evidence отдельно от rc1. Original SQL/security statuses не повышены, R02-b NOT_READY.

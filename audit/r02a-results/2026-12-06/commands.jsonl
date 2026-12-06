@@ -1,0 +1,121 @@
+{"utc": "2026-12-06T10:40:24.193141+00:00", "argv": ["docker", "version", "--format", "{{json .}}"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:25.509601+00:00", "argv": ["docker", "info", "--format", "{{json .}}"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:25.540888+00:00", "argv": ["docker", "ps", "-aq", "--no-trunc"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:25.574582+00:00", "argv": ["docker", "inspect", "770cea383b3ee5ec2314a20ab1c53893ca948967ad3bdb00a377be2fcf4ed25d", "78f269a0f7954ab743a659041e3de1e83f3002cee7a8b59f8d43ce088886e197"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:25.639103+00:00", "argv": ["docker", "network", "ls", "-q", "--no-trunc"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:25.709349+00:00", "argv": ["docker", "volume", "ls", "-q"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:25.770670+00:00", "argv": ["sw_vers"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:25.776654+00:00", "argv": ["uname", "-m"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:25.781411+00:00", "argv": ["sysctl", "-n", "hw.memsize"], "exit_code": 1}
+{"utc": "2026-12-06T10:40:56.505677+00:00", "argv": ["docker", "version", "--format", "{{json .}}"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:56.795671+00:00", "argv": ["docker", "info", "--format", "{{json .}}"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:56.834449+00:00", "argv": ["docker", "ps", "-aq", "--no-trunc"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:56.872964+00:00", "argv": ["docker", "inspect", "770cea383b3ee5ec2314a20ab1c53893ca948967ad3bdb00a377be2fcf4ed25d", "78f269a0f7954ab743a659041e3de1e83f3002cee7a8b59f8d43ce088886e197"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:56.908386+00:00", "argv": ["docker", "network", "ls", "-q", "--no-trunc"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:56.945415+00:00", "argv": ["docker", "volume", "ls", "-q"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:56.988020+00:00", "argv": ["sw_vers"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:56.993249+00:00", "argv": ["uname", "-m"], "exit_code": 0}
+{"utc": "2026-12-06T10:40:56.997922+00:00", "argv": ["sysctl", "-n", "hw.memsize"], "exit_code": 1}
+{"utc": "2026-12-06T10:49:17.683746+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "--version"], "exit_code": 1}
+{"utc": "2026-12-06T10:49:38.423608+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "--version"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:49:38.738140+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "init", "--help"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:49:57.270219+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "init"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:49:57.550438+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "start", "--help"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:51:04.071154+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "config", "--help"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:51:14.713753+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "config", "validate"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:51:15.178125+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "config", "convert", "--to", "toml"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:51:15.685536+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "config", "validate"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:52:58.465739+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "config", "validate"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:53:14.691625+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "config", "validate", "--resolve-env"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T10:55:52.385567+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "stop", "--help"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}
+{"utc": "2026-12-06T11:10:33.660639+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:10:33.689419+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:10:33.730720+00:00", "argv": ["docker", "image", "inspect", "postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7"], "exit_code": 0}
+{"utc": "2026-12-06T11:10:33.773986+00:00", "argv": ["docker", "tag", "postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7", "postgrest/postgrest:v16.6"], "exit_code": 0}
+{"utc": "2026-12-06T11:10:33.877204+00:00", "argv": ["docker", "image", "inspect", "library/kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d"], "exit_code": 0}
+{"utc": "2026-12-06T11:10:33.991031+00:00", "argv": ["docker", "tag", "library/kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d", "library/kong:2.8.1"], "exit_code": 0}
+{"utc": "2026-12-06T11:10:44.029452+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:10:44.056188+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:10:54.100660+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:10:54.128964+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:04.159621+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:04.185179+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:14.218618+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:14.249389+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:24.285008+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:24.313166+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:34.348257+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:34.376163+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:44.418711+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:44.447722+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:54.492706+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:11:54.523003+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:04.566614+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:04.601369+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:14.633579+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:14.659106+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:24.700572+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:24.732214+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:34.765118+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:34.792468+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:44.825181+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:44.852502+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:54.892858+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:12:54.920113+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:04.950595+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:04.975682+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:15.014111+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:15.045141+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:25.077956+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:25.105426+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:35.136661+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:35.162018+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:45.199793+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:45.229855+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:55.262987+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:13:55.288764+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:05.322100+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:05.350860+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:15.390589+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:15.422311+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:25.451553+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:25.477026+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:35.517231+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:35.546734+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:45.583157+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:45.611226+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:55.641355+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:14:55.666852+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:15:05.800784+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:15:05.847527+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:15:15.881403+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:15:15.909231+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 1}
+{"utc": "2026-12-06T11:15:25.942032+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:15:25.985260+00:00", "argv": ["docker", "image", "inspect", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"], "exit_code": 0}
+{"utc": "2026-12-06T11:15:26.031116+00:00", "argv": ["docker", "tag", "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f", "supabase/gotrue:v2.199.0"], "exit_code": 0}
+{"utc": "2026-12-06T11:15:36.063063+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:15:46.102530+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:15:56.132722+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:16:06.164157+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:16:16.197296+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:16:26.231457+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:16:36.263654+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:16:46.301331+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:16:56.336484+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:17:06.367307+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:17:16.405059+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:17:26.435240+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:17:36.470649+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:17:46.505084+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:17:56.540037+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:18:06.579507+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:18:16.614216+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:18:26.647426+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:18:36.687018+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:18:46.743949+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:18:56.800982+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:19:06.847965+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:19:16.885837+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:19:26.919736+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:19:36.980656+00:00", "argv": ["docker", "image", "inspect", "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"], "exit_code": 1}
+{"utc": "2026-12-06T11:20:17.773205+00:00", "argv": ["/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase", "stop", "--project-id", "lms-r02a-local-20261206", "--no-backup", "--network-id", "lms-r02a-local-20261206"], "exit_code": 0, "env_names": ["SUPABASE_HOME", "DO_NOT_TRACK", "SUPABASE_TELEMETRY_DISABLED", "NO_COLOR"]}

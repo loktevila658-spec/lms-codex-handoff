@@ -1,0 +1,14 @@
+{
+  "image": "supabase/postgres:17.12.0.006",
+  "local_image_id": "sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749",
+  "architecture": "arm64",
+  "size": 2475177782,
+  "repo_digests": [
+    "supabase/postgres@sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749"
+  ],
+  "rootfs_diff_ids_match_official_config": true,
+  "official_config_digest": "sha256:bf18a6f7b82e93f77276e07d0d69954df615d00da0297c1583f3699a422a432c",
+  "load_exit": "0 per loader before post-load ID assertion",
+  "postload_index_id_assertion": "FAILED; Docker archive import created a different image/index descriptor; not promoted to verified runtime lock",
+  "cleanup_reason": "disk120MiB, no task containers running"
+}

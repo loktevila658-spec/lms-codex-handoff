@@ -1,0 +1,364 @@
+{
+  "recorded_commands": [
+    {
+      "argv": [
+        "docker",
+        "version",
+        "--format",
+        "{{json .}}"
+      ],
+      "count": 2,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "info",
+        "--format",
+        "{{json .}}"
+      ],
+      "count": 2,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--no-trunc"
+      ],
+      "count": 2,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "inspect",
+        "770cea383b3ee5ec2314a20ab1c53893ca948967ad3bdb00a377be2fcf4ed25d",
+        "78f269a0f7954ab743a659041e3de1e83f3002cee7a8b59f8d43ce088886e197"
+      ],
+      "count": 2,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--no-trunc"
+      ],
+      "count": 2,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q"
+      ],
+      "count": 2,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "sw_vers"
+      ],
+      "count": 2,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "uname",
+        "-m"
+      ],
+      "count": 2,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "sysctl",
+        "-n",
+        "hw.memsize"
+      ],
+      "count": 2,
+      "exit_codes": [
+        1
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "--version"
+      ],
+      "count": 2,
+      "exit_codes": [
+        0,
+        1
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "init",
+        "--help"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "init"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "start",
+        "--help"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "config",
+        "--help"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "config",
+        "validate"
+      ],
+      "count": 3,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "config",
+        "convert",
+        "--to",
+        "toml"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "config",
+        "validate",
+        "--resolve-env"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "stop",
+        "--help"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "supabase/postgres@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7"
+      ],
+      "count": 55,
+      "exit_codes": [
+        1
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"
+      ],
+      "count": 30,
+      "exit_codes": [
+        0,
+        1
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "tag",
+        "postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7",
+        "postgrest/postgrest:v16.6"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "library/kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "tag",
+        "library/kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+        "library/kong:2.8.1"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "docker",
+        "tag",
+        "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+        "supabase/gotrue:v2.199.0"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "argv": [
+        "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+        "stop",
+        "--project-id",
+        "lms-r02a-local-20261206",
+        "--no-backup",
+        "--network-id",
+        "lms-r02a-local-20261206"
+      ],
+      "count": 1,
+      "exit_codes": [
+        0
+      ]
+    }
+  ],
+  "additional_actual_commands_or_operations": [
+    {
+      "command": "sw_vers / uname -m / sysctl -n hw.memsize hw.ncpu / df -h .",
+      "result": "Executed, sysctl sandbox denial resolved by read-only escalation"
+    },
+    {
+      "command": "docker version / info / system df / ps -a / network ls / volume ls / context inspect",
+      "result": "Read-only inventory executed"
+    },
+    {
+      "command": "python3 work/r02a/resolve_images.py",
+      "result": "Anonymous official registry manifests/index and arm64 config digests captured"
+    },
+    {
+      "command": "docker pull --platform linux/arm64 <four official image@index-digest>",
+      "result": "Auth/PostgREST/Kong completed; PostgreSQL clients terminated on low disk"
+    },
+    {
+      "command": "docker tag <verified digest-cached image> <same bundled tag>",
+      "result": "Auth/PostgREST/Kong tags set for CLI cache reuse"
+    },
+    {
+      "command": "python3 work/r02a/range_pg.py / host_image_import.py postgres / docker load",
+      "result": "Original blobs+diff_ids verified; load exit0, helper post-load descriptor assertion failed; image not accepted into runtime lock"
+    },
+    {
+      "command": "docker network create --driver bridge --internal --opt com.docker.network.bridge.host_binding_ipv4=127.0.0.1 --label lms.task=R02-a --label lms.project=lms-r02a-local-20261206 lms-r02a-local-20261206",
+      "result": "Created and inspected before provider startup"
+    },
+    {
+      "command": "ps diagnostics; SIGTERM only exact task-owned script/pull PIDs; diagnostic subscriber Ctrl-C",
+      "result": "Stopped own acquisitions; exact PIDs in low-disk-stop.json"
+    },
+    {
+      "command": "docker image rm supabase/postgres:17.12.0.006",
+      "result": "Exit1, metadata DB read-only; image remains"
+    },
+    {
+      "command": "docker network rm lms-r02a-local-20261206",
+      "result": "Exit1, network metadata DB read-only; current inventory no longer lists it, persistence uncertain"
+    },
+    {
+      "command": "python3 work/r02a/check_after.py",
+      "result": "Same foreign inventory/state, ports free, no task containers/volumes;46 protected bytes unchanged"
+    },
+    {
+      "command": "Task-owned source/download/blob/chunk scratch removal via Python shutil",
+      "result": "Completed; final disk free recorded; installed CLI retained"
+    }
+  ],
+  "not_executed_commands": [
+    "supabase start",
+    "provider runtime SQL queries",
+    "Auth/REST/gateway HTTP health requests"
+  ],
+  "notes": "Read-only cat/rg/ls/du and file-authoring calls omitted; inspect poll repetitions aggregated. No secret values."
+}

@@ -1,0 +1,125 @@
+erDiagram
+    ACADEMIC_BRANCHES {
+        string _see_data_dictionary
+    }
+    ACADEMIC_ENROLLMENTS {
+        string _see_data_dictionary
+    }
+    ACADEMIC_GROUPS {
+        string _see_data_dictionary
+    }
+    ACADEMIC_ORGANIZATIONS {
+        string _see_data_dictionary
+    }
+    ACADEMIC_PROGRAM_COURSES {
+        string _see_data_dictionary
+    }
+    ACADEMIC_PROGRAMS {
+        string _see_data_dictionary
+    }
+    ACADEMIC_STUDENTS {
+        string _see_data_dictionary
+    }
+    ACADEMIC_TEACHERS {
+        string _see_data_dictionary
+    }
+    CONTENT_COURSE_VERSIONS {
+        string _see_data_dictionary
+    }
+    CONTENT_COURSES {
+        string _see_data_dictionary
+    }
+    CONTENT_LESSON_BLOCKS {
+        string _see_data_dictionary
+    }
+    CONTENT_LESSON_VERSIONS {
+        string _see_data_dictionary
+    }
+    CONTENT_LESSONS {
+        string _see_data_dictionary
+    }
+    CONTENT_MODULE_LESSONS {
+        string _see_data_dictionary
+    }
+    CONTENT_MODULES {
+        string _see_data_dictionary
+    }
+    DELIVERY_COURSE_RUNS {
+        string _see_data_dictionary
+    }
+    DELIVERY_ENROLLMENT_COURSES {
+        string _see_data_dictionary
+    }
+    DELIVERY_RUN_MODULES {
+        string _see_data_dictionary
+    }
+    IDENTITY_COURSE_ROLES {
+        string _see_data_dictionary
+    }
+    IDENTITY_GLOBAL_ROLES {
+        string _see_data_dictionary
+    }
+    IDENTITY_GROUP_ROLES {
+        string _see_data_dictionary
+    }
+    IDENTITY_PERMISSIONS {
+        string _see_data_dictionary
+    }
+    IDENTITY_PROFILES {
+        string _see_data_dictionary
+    }
+    IDENTITY_ROLE_PERMISSIONS {
+        string _see_data_dictionary
+    }
+    IDENTITY_ROLES {
+        string _see_data_dictionary
+    }
+    IDENTITY_USER_PREFERENCES {
+        string _see_data_dictionary
+    }
+    AUTH_USERS {
+        uuid id PK
+    }
+    ACADEMIC_ORGANIZATIONS ||--o{ ACADEMIC_BRANCHES : "organization_id"
+    IDENTITY_PROFILES ||--o{ ACADEMIC_ENROLLMENTS : "enrolled_by"
+    ACADEMIC_GROUPS ||--o{ ACADEMIC_ENROLLMENTS : "group_id"
+    ACADEMIC_STUDENTS ||--o{ ACADEMIC_ENROLLMENTS : "student_id"
+    ACADEMIC_BRANCHES |o--o{ ACADEMIC_GROUPS : "branch_id"
+    ACADEMIC_PROGRAMS ||--o{ ACADEMIC_GROUPS : "program_id"
+    CONTENT_COURSES ||--o{ ACADEMIC_PROGRAM_COURSES : "course_id"
+    ACADEMIC_PROGRAMS ||--o{ ACADEMIC_PROGRAM_COURSES : "program_id"
+    IDENTITY_PROFILES |o--o| ACADEMIC_STUDENTS : "profile_id"
+    IDENTITY_PROFILES ||--o| ACADEMIC_TEACHERS : "profile_id"
+    CONTENT_COURSES ||--o{ CONTENT_COURSE_VERSIONS : "course_id"
+    IDENTITY_PROFILES ||--o{ CONTENT_COURSE_VERSIONS : "created_by"
+    IDENTITY_PROFILES |o--o{ CONTENT_COURSE_VERSIONS : "published_by"
+    IDENTITY_PROFILES ||--o{ CONTENT_COURSES : "created_by"
+    CONTENT_LESSON_VERSIONS ||--o{ CONTENT_LESSON_BLOCKS : "lesson_version_id"
+    IDENTITY_PROFILES ||--o{ CONTENT_LESSON_VERSIONS : "created_by"
+    CONTENT_LESSONS ||--o{ CONTENT_LESSON_VERSIONS : "lesson_id"
+    IDENTITY_PROFILES |o--o{ CONTENT_LESSON_VERSIONS : "published_by"
+    IDENTITY_PROFILES ||--o{ CONTENT_LESSONS : "created_by"
+    CONTENT_LESSON_VERSIONS ||--o{ CONTENT_MODULE_LESSONS : "lesson_version_id"
+    CONTENT_MODULES ||--o{ CONTENT_MODULE_LESSONS : "module_id, course_version_id"
+    CONTENT_COURSE_VERSIONS ||--o{ CONTENT_MODULES : "course_version_id"
+    CONTENT_COURSE_VERSIONS ||--o{ DELIVERY_COURSE_RUNS : "course_version_id"
+    ACADEMIC_GROUPS ||--o{ DELIVERY_COURSE_RUNS : "group_id"
+    DELIVERY_COURSE_RUNS ||--o{ DELIVERY_ENROLLMENT_COURSES : "course_run_id, group_id"
+    ACADEMIC_ENROLLMENTS ||--o{ DELIVERY_ENROLLMENT_COURSES : "enrollment_id, group_id"
+    DELIVERY_COURSE_RUNS ||--o{ DELIVERY_RUN_MODULES : "course_run_id, course_version_id"
+    CONTENT_MODULES ||--o{ DELIVERY_RUN_MODULES : "module_id, course_version_id"
+    IDENTITY_PROFILES |o--o{ IDENTITY_COURSE_ROLES : "assigned_by"
+    CONTENT_COURSES ||--o{ IDENTITY_COURSE_ROLES : "course_id"
+    IDENTITY_ROLES |o--o{ IDENTITY_COURSE_ROLES : "role_code, scope"
+    IDENTITY_PROFILES ||--o{ IDENTITY_COURSE_ROLES : "user_id"
+    IDENTITY_PROFILES |o--o{ IDENTITY_GLOBAL_ROLES : "assigned_by"
+    IDENTITY_ROLES |o--o{ IDENTITY_GLOBAL_ROLES : "role_code, scope"
+    IDENTITY_PROFILES ||--o{ IDENTITY_GLOBAL_ROLES : "user_id"
+    IDENTITY_PROFILES |o--o{ IDENTITY_GROUP_ROLES : "assigned_by"
+    ACADEMIC_GROUPS ||--o{ IDENTITY_GROUP_ROLES : "group_id"
+    IDENTITY_ROLES |o--o{ IDENTITY_GROUP_ROLES : "role_code, scope"
+    IDENTITY_PROFILES ||--o{ IDENTITY_GROUP_ROLES : "user_id"
+    AUTH_USERS ||--o| IDENTITY_PROFILES : "id"
+    IDENTITY_PERMISSIONS ||--o{ IDENTITY_ROLE_PERMISSIONS : "permission_code"
+    IDENTITY_ROLES ||--o{ IDENTITY_ROLE_PERMISSIONS : "role_code"
+    IDENTITY_PROFILES ||--o| IDENTITY_USER_PREFERENCES : "user_id"

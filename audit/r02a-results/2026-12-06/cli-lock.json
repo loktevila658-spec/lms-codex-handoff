@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "cb2a3640d496c20ad376b4a7bae709c228ef22d95bd6860c9c250f0dd35ba282",
+  "official_checksum": "cb2a3640d496c20ad376b4a7bae709c228ef22d95bd6860c9c250f0dd35ba282",
+  "checksum_match": true,
+  "binary_sha256": "124d96159873a5f64d060cee3bb0bce054af513e0ef568a37fe717b1a6ec7232",
+  "local_path": "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+  "initial_default_home_probe": {
+    "exit_code": 1,
+    "error": "PermissionDenied creating ~/.supabase; resolved by task-local SUPABASE_HOME"
+  },
+  "version": "3.5.0",
+  "isolated_home_version_probe_exit_code": 0,
+  "source": "https://github.com/supabase/cli/releases/tag/v3.5.0",
+  "checksums_url": "https://github.com/supabase/cli/releases/download/v3.5.0/checksums.txt"
+}

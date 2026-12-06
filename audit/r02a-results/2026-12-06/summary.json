@@ -1,0 +1,245 @@
+{
+  "cycle": "R02-a",
+  "date": "2026-12-06",
+  "status": "BLOCKED",
+  "primary_blocker": "Insufficient peak free disk and Docker metadata writes reported read-only",
+  "R01_a_approval": "OWNER_APPROVED_LIMITED_ARCHITECTURAL_SCOPE_ADR011",
+  "checks": [
+    {
+      "check": "Mac/Docker inventory",
+      "status": "PASS",
+      "observation": "macOS27.0.1 arm64,16GiB/10CPU; Docker Desktop4.92.0(240144), Engine/client29.8.0; VM10CPU/8319504384bytes RAM"
+    },
+    {
+      "check": "Ports before/after",
+      "status": "PASS",
+      "observation": "55420–55424 free before and after; no provider listeners started"
+    },
+    {
+      "check": "CLI release checksum/install",
+      "status": "PASS",
+      "observation": "CLI3.5.0 official archive SHA256 match; standalone binary retained in task-local tools/; --version exit0 using isolated SUPABASE_HOME"
+    },
+    {
+      "check": "Config validation",
+      "status": "PASS",
+      "observation": "supabase init; generated JSONC converted to config.toml by pinned CLI; validate --resolve-env exit0; migrations/seed disabled"
+    },
+    {
+      "check": "Local-only prestart boundary",
+      "status": "PASS",
+      "observation": "Docker Unix context; no remote project ref; allowlist env, telemetry opt-out; internal task network with loopback default bind inspected before any provider start"
+    },
+    {
+      "check": "Auth/PostgREST/Kong images",
+      "status": "PASS",
+      "observation": "Official Docker Hub index digests cached and arm64 selected; no containers started"
+    },
+    {
+      "check": "PostgreSQL compressed layers / diff_ids",
+      "status": "PASS",
+      "observation": "Official compressed SHA256s verified; imported image RootFS diff_ids matched supplied official config"
+    },
+    {
+      "check": "PostgreSQL import descriptor identity check",
+      "status": "FAIL",
+      "observation": "docker load exit0; subsequent helper assertion expected source/config/index identity but Docker archive import produced another descriptor. Content diff_ids matched; runtime lock not promoted"
+    },
+    {
+      "check": "Peak disk budget",
+      "status": "FAIL",
+      "observation": "Initial free6062080000bytes insufficient for concurrent ordinary pull plus Docker archive import/decompression. Detected230MiB, minimum observed120MiB. Planning compressed size underestimated peak footprint"
+    },
+    {
+      "check": "Complete verified four-image runtime lock",
+      "status": "BLOCKED",
+      "observation": "Only three images accepted by official registry digest; PostgreSQL imported image not promoted"
+    },
+    {
+      "check": "Provider stack PostgreSQL/Auth/PostgREST/Kong startup",
+      "status": "NOT_RUN",
+      "observation": "Lifecycle stopped while waiting for verified images; no supabase start invocation occurred"
+    },
+    {
+      "check": "Provider health / HTTP availability / real port bindings",
+      "status": "NOT_RUN",
+      "observation": "No provider containers ran; no DB/Auth/REST/gateway health requests executed"
+    },
+    {
+      "check": "Task acquisition shutdown",
+      "status": "PASS",
+      "observation": "Only task-owned acquisition/lifecycle processes terminated; redundant diagnostic client stopped; no unrelated process targeted"
+    },
+    {
+      "check": "Scoped supabase stop",
+      "status": "PASS",
+      "observation": "stop --project-id lms-r02a-local-20261206 --no-backup --network-id lms-r02a-local-20261206 exit0; no provider containers had been created"
+    },
+    {
+      "check": "Foreign Docker inventory comparison",
+      "status": "PASS",
+      "observation": "Same containers/networks/volumes IDs and unchanged state/mounts/network metadata for existing two stopped containers"
+    },
+    {
+      "check": "Task downloaded source/blob scratch cleanup",
+      "status": "PASS",
+      "observation": "Removed only new downloads/source copies/compressed blobs/range chunks, retained installed verified CLI and config"
+    },
+    {
+      "check": "Imported PostgreSQL image deletion",
+      "status": "BLOCKED",
+      "observation": "Docker write meta.db: read-only file system; imported2.475GB image remains"
+    },
+    {
+      "check": "Task network deletion persistence",
+      "status": "BLOCKED",
+      "observation": "Docker network removal returned read-only local-kv.db. Current network inventory omits task network; durable deletion across daemon restart not confirmed"
+    },
+    {
+      "check": "Protected baseline bytes",
+      "status": "PASS",
+      "observation": "46 payloads unchanged including sources/original SQL/candidates/archives/old audit evidence/MANIFEST/FILE_REGISTER/R01 register"
+    },
+    {
+      "check": "R02-b readiness",
+      "status": "BLOCKED",
+      "observation": "R02-a provider health not executed; do not apply original SQL or advance"
+    }
+  ],
+  "lifecycle": {
+    "project_id": "lms-r02a-local-20261206",
+    "started_utc": "2026-12-06T11:10:33.628968+00:00",
+    "status": "BLOCKED_DISK_CAPACITY_AND_DOCKER_METADATA_READ_ONLY",
+    "start_exit_code": null,
+    "health_exit_code": null,
+    "stop_exit_code": 0,
+    "started_provider_containers": false,
+    "cleanup": "scoped supabase stop exit0; image removal failed read-only metadata; network removal logged separately",
+    "finished_utc": "2026-12-06T11:20:59.864080+00:00"
+  },
+  "installed_images": [
+    {
+      "service": "postgres",
+      "image": "supabase/postgres:17.12.0.006",
+      "local_image_id": "sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749",
+      "architecture": "arm64",
+      "size": 2475177782,
+      "repo_digests": [
+        "supabase/postgres@sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749"
+      ],
+      "official_index_digest": "sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7",
+      "official_arm64_manifest_digest": "sha256:de987065f34307181940b22b66379f2bb90484d2115bd8a37204f55407420868",
+      "verification": "IMPORTED_OFFICIAL_LAYERS_DIFFIDS_MATCH_BUT_DESCRIPTOR_ID_CHECK_FAILED_NOT_RUNTIME_VERIFIED",
+      "container_started": false
+    },
+    {
+      "service": "auth",
+      "image": "supabase/gotrue:v2.199.0",
+      "local_image_id": "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+      "architecture": "arm64",
+      "size": 92185417,
+      "repo_digests": [
+        "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"
+      ],
+      "official_index_digest": "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+      "official_arm64_manifest_digest": "sha256:e72357fdea3ab37a7e4889ad945bb2df8b183d8d2efcd805a954d881ce667d97",
+      "verification": "CACHED_OFFICIAL_INDEX_DIGEST_VERIFIED",
+      "container_started": false
+    },
+    {
+      "service": "postgrest",
+      "image": "postgrest/postgrest:v16.6",
+      "local_image_id": "sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7",
+      "architecture": "arm64",
+      "size": 40989580,
+      "repo_digests": [
+        "postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7"
+      ],
+      "official_index_digest": "sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7",
+      "official_arm64_manifest_digest": "sha256:c20c387ea5e89134f987c833ffa66459dd506e2e9102c8c5fb688d881a8acd45",
+      "verification": "CACHED_OFFICIAL_INDEX_DIGEST_VERIFIED",
+      "container_started": false
+    },
+    {
+      "service": "gateway",
+      "image": "library/kong:2.8.1",
+      "local_image_id": "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+      "architecture": "arm64",
+      "size": 212298163,
+      "repo_digests": [
+        "kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d"
+      ],
+      "official_index_digest": "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+      "official_arm64_manifest_digest": "sha256:8a5a7357d6cbda1840574130d109fc37b8088750d32c87b50f3b7909b7975425",
+      "verification": "CACHED_OFFICIAL_INDEX_DIGEST_VERIFIED",
+      "container_started": false
+    }
+  ],
+  "cli_lock": {
+    "archive_sha256": "cb2a3640d496c20ad376b4a7bae709c228ef22d95bd6860c9c250f0dd35ba282",
+    "official_checksum": "cb2a3640d496c20ad376b4a7bae709c228ef22d95bd6860c9c250f0dd35ba282",
+    "checksum_match": true,
+    "binary_sha256": "124d96159873a5f64d060cee3bb0bce054af513e0ef568a37fe717b1a6ec7232",
+    "local_path": "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/r02a/tools/supabase",
+    "initial_default_home_probe": {
+      "exit_code": 1,
+      "error": "PermissionDenied creating ~/.supabase; resolved by task-local SUPABASE_HOME"
+    },
+    "version": "3.5.0",
+    "isolated_home_version_probe_exit_code": 0,
+    "source": "https://github.com/supabase/cli/releases/tag/v3.5.0",
+    "checksums_url": "https://github.com/supabase/cli/releases/download/v3.5.0/checksums.txt"
+  },
+  "disk_after_cleanup": {
+    "utc": "2026-12-06T11:21:34.224089+00:00",
+    "disk": {
+      "total": 245107195904,
+      "used": 244550139904,
+      "free": 557056000
+    },
+    "low_watermark_observed": "120MiB via df;230MiB first detection",
+    "extra_task_downloads_and_image_blobs_removed": true,
+    "docker_image_remove_error": "write /var/lib/desktop-containerd/daemon/io.containerd.metadata.v1.bolt/meta.db: read-only file system",
+    "docker_desktop_restart": "NOT_RUN; user-managed daemon and foreign resources not modified"
+  },
+  "isolation_comparison": {
+    "containers": {
+      "removed": [],
+      "added": []
+    },
+    "networks": {
+      "removed": [],
+      "added": []
+    },
+    "volumes": {
+      "removed": [],
+      "added": []
+    },
+    "foreign_container_state_equal": true,
+    "task_resources_remaining": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "ports_after": {
+      "55420": "FREE",
+      "55421": "FREE",
+      "55422": "FREE",
+      "55423": "FREE",
+      "55424": "FREE"
+    },
+    "pass": true
+  },
+  "cleanup_persistence": "NOT_CONFIRMED_READ_ONLY_DOCKER_METADATA",
+  "not_run": [
+    "Original LMS001–005 migrations/SQL/seed/structure/RLS/RPC tests",
+    "Candidates006/007 and auth shim (excluded)",
+    "Provider PostgreSQL/Auth/PostgREST/Kong runtime health",
+    "Auth Admin synthetic identities/sign-in and real JWT authorization",
+    "MFA/AAL/session/revocation/invitation controls",
+    "Application/UI/production; remote DB/reset/migrations; git push/merge/deploy/publish"
+  ],
+  "Q14_Q17": "OPEN",
+  "G1_F11": "OPEN",
+  "R02_b": "BLOCKED_NOT_STARTED"
+}

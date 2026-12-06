@@ -1,0 +1,9 @@
+{
+  "database": "lms_candidates_1796471347",
+  "environment": "PostgreSQL 17.12 + test-only auth shim; same image as baseline",
+  "results_count": 24,
+  "pass": 24,
+  "fail": 0,
+  "patches_promoted": false,
+  "baseline_findings_resolved_in_originals": false
+}

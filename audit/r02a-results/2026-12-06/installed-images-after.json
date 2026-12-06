@@ -1,0 +1,58 @@
+[
+  {
+    "service": "postgres",
+    "image": "supabase/postgres:17.12.0.006",
+    "local_image_id": "sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749",
+    "architecture": "arm64",
+    "size": 2475177782,
+    "repo_digests": [
+      "supabase/postgres@sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749"
+    ],
+    "official_index_digest": "sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7",
+    "official_arm64_manifest_digest": "sha256:de987065f34307181940b22b66379f2bb90484d2115bd8a37204f55407420868",
+    "verification": "IMPORTED_OFFICIAL_LAYERS_DIFFIDS_MATCH_BUT_DESCRIPTOR_ID_CHECK_FAILED_NOT_RUNTIME_VERIFIED",
+    "container_started": false
+  },
+  {
+    "service": "auth",
+    "image": "supabase/gotrue:v2.199.0",
+    "local_image_id": "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+    "architecture": "arm64",
+    "size": 92185417,
+    "repo_digests": [
+      "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"
+    ],
+    "official_index_digest": "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+    "official_arm64_manifest_digest": "sha256:e72357fdea3ab37a7e4889ad945bb2df8b183d8d2efcd805a954d881ce667d97",
+    "verification": "CACHED_OFFICIAL_INDEX_DIGEST_VERIFIED",
+    "container_started": false
+  },
+  {
+    "service": "postgrest",
+    "image": "postgrest/postgrest:v16.6",
+    "local_image_id": "sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7",
+    "architecture": "arm64",
+    "size": 40989580,
+    "repo_digests": [
+      "postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7"
+    ],
+    "official_index_digest": "sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7",
+    "official_arm64_manifest_digest": "sha256:c20c387ea5e89134f987c833ffa66459dd506e2e9102c8c5fb688d881a8acd45",
+    "verification": "CACHED_OFFICIAL_INDEX_DIGEST_VERIFIED",
+    "container_started": false
+  },
+  {
+    "service": "gateway",
+    "image": "library/kong:2.8.1",
+    "local_image_id": "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+    "architecture": "arm64",
+    "size": 212298163,
+    "repo_digests": [
+      "kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d"
+    ],
+    "official_index_digest": "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+    "official_arm64_manifest_digest": "sha256:8a5a7357d6cbda1840574130d109fc37b8088750d32c87b50f3b7909b7975425",
+    "verification": "CACHED_OFFICIAL_INDEX_DIGEST_VERIFIED",
+    "container_started": false
+  }
+]

@@ -1,0 +1,96 @@
+#:schema https://supabase.com/schemas/config/v1.json
+
+project_id = "lms-r02a-local-20261206"
+
+[api]
+enabled = true
+port = 55421
+schemas = [
+  "api",
+]
+extra_search_path = [
+  "extensions",
+]
+max_rows = 1000
+auto_expose_new_tables = false
+
+[api.tls]
+enabled = false
+
+[db]
+port = 55422
+shadow_port = 55420
+major_version = 17
+health_timeout = "2m"
+
+[db.pooler]
+enabled = false
+
+[db.migrations]
+enabled = false
+schema_paths = []
+
+[db.seed]
+enabled = false
+sql_paths = []
+
+[auth]
+jwt_secret = "env(R02A_JWT_SECRET)"
+secret_key = "env(R02A_SECRET_KEY)"
+publishable_key = "env(R02A_PUBLISHABLE_KEY)"
+enabled = true
+site_url = "http://127.0.0.1:3000"
+additional_redirect_urls = [
+  "http://127.0.0.1:3000/auth/callback",
+]
+jwt_expiry = 3600
+enable_signup = false
+enable_anonymous_sign_ins = false
+enable_manual_linking = false
+
+[auth.email]
+enabled = true
+enable_confirmations = true
+
+[auth.sms]
+enabled = false
+
+[auth.mfa.totp]
+enroll_enabled = true
+verify_enabled = true
+
+[auth.mfa.phone]
+enroll_enabled = false
+verify_enabled = false
+
+[auth.external.apple]
+enabled = false
+
+[auth.external.azure]
+enabled = false
+
+[auth.external.google]
+enabled = false
+
+[auth.external.github]
+enabled = false
+
+[realtime]
+enabled = false
+
+[storage]
+enabled = false
+
+[studio]
+enabled = false
+port = 55423
+
+[local_smtp]
+enabled = false
+port = 55424
+
+[analytics]
+enabled = false
+
+[edge_runtime]
+enabled = false

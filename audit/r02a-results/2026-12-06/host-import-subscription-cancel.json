@@ -1,0 +1,7 @@
+{
+  "reason": "Official PostgREST Docker pull completed; stopped redundant task-owned download only",
+  "pids": [
+    8638
+  ],
+  "signal": "SIGTERM"
+}

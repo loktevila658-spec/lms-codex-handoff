@@ -1,0 +1,3 @@
+# R02-a diagnostic scripts (review copy)
+
+These are exact text copies of task-local scripts used/prepared for the attempted cycle; their path assumptions target the enclosing work/r02a directory, so these copies are evidence, not a portable supported harness. Do not execute automatically. lifecycle.py never reached provider start; health.py was prepared but NOT_RUN. host_image_import.py/range_pg.py are retained to explain the failed disk-budget/import-descriptor attempt, not recommended for retry. Retry after resource recovery should use one official digest pull and revised peak-space preflight. Secrets/binary/cache are excluded.

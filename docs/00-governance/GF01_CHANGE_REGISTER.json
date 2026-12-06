@@ -1,0 +1,178 @@
+{
+  "cycle": "CLEANUP_R02A_AND_GF01",
+  "date": "2026-12-06",
+  "original114paths": "PRESERVED",
+  "protected_payload_count": 89,
+  "protected_sha256": "ALL_MATCH_BEFORE_THIS_TURN",
+  "changed_files": [
+    {
+      "path": "README.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "3b616aaee8a7b49876e2f02e2e21d2cfda3b6c692c6adb0c8cfbf04321f1bcd2",
+      "current_sha256": "7ef783194eafbb9de8da89416abbcddf2e158b86973ff3447b4c07d902c64376"
+    },
+    {
+      "path": ".node-version",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "b911698dc3cf3227d34d0ad6727f1c4408791203c9665de99ab959331a1fb07d"
+    },
+    {
+      "path": "package-lock.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "925983de3a7df49d33fc283e64531e1c0fecc53308f3f9d36a71f01d9aa92f39"
+    },
+    {
+      "path": "package.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "ac43c7cbf5d1bb38d69753c75c5dbc83e4d591e2910d65d194c2cc200c13ebea"
+    },
+    {
+      "path": "tsconfig.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "cbed96f4cd774ca0a6526c80b4b7b7e377160f2a2d18747565f5cca4c9376a69"
+    },
+    {
+      "path": "AGENTS.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "4e9de861c3360e4bbe4b8d38c16ea18286ab4014d9516a990f6389cbe4483546",
+      "current_sha256": "a0625eb1d21e545356d3156987af072603bea8e1a7cbd9de145bec9f56d38b89"
+    },
+    {
+      "path": "src/foundation/canonical-codes.ts",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "97f988515f5cc70fd3822d733dde8961bd08576698b7b1a13805366f3f462629"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "736b9f86d6029f5daf77e5d470b27343031638c50b16918d2e1547b3bccdb1a5"
+    },
+    {
+      "path": "audit/cleanup-r02a/2026-12-06/before.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "34f1d5dde001dec7807ca37b602d8985575a48a37f25df221952fd9e02c7f8a8"
+    },
+    {
+      "path": "audit/cleanup-r02a/2026-12-06/summary.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "a231e00a5699fa8b05634d979b1be74c350e172759374128e80d83686f0cbe62"
+    },
+    {
+      "path": "audit/cleanup-r02a/2026-12-06/after.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "6aa8a2193d9f312acb5092c260974afaba1335c2b6f551a13ab690cbe747afd1"
+    },
+    {
+      "path": "audit/cleanup-r02a/2026-12-06/comparison.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "1dc13a1abc36518b9ad7dd35e80d2831d2f3b0eacd32c811e3282bd9eb57d6e8"
+    },
+    {
+      "path": "audit/cleanup-r02a/2026-12-06/owned-image-inventory.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "fb1debec9bbb4d3937d16ea865e0e09ca3e1ac376d2bd09d97509510fcbcfd2e"
+    },
+    {
+      "path": "audit/cleanup-r02a/2026-12-06/preservation-check.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "a060ff09e8f68b7756980a79c971dde3a70e94edbc7644a26d25e0b000c982b2"
+    },
+    {
+      "path": "audit/cleanup-r02a/2026-12-06/cleanup-actions.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "1f47f2a35397caa1984aaf9dd7f038597fdefb34b57440628ee32c44733715ac"
+    },
+    {
+      "path": "audit/cleanup-r02a/2026-12-06/after-restart-actions.json",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "c0afa39b1bd00f8e4684a333fd6fe130a00ac8079f3c9c15e2205a7b57460e5b"
+    },
+    {
+      "path": "docs/09-delivery/R02_A_CLEANUP.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "b5aa8939c6cea05670ea4e1bc2bac46f9c14cd4383ae22119fc90c54decf2bdf"
+    },
+    {
+      "path": "docs/09-delivery/GF01_COMPATIBILITY.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "d76b4e37e0d8be3b96ddb24d754c7dd77100aaca070f30bae8f354b013d99d81"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "a85b179fc6f7a3cce2c159ff12c062acf74a60a856c3747870244fce859ced56",
+      "current_sha256": "460f7f5052aade2c369f24770a77177e52b3e278f68364be85a655aa519298c0"
+    },
+    {
+      "path": "docs/07-operations/HOSTING_HANDOFF.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "25316f73c562c0be817371bd5524b52377acb2a2239d85b4c75da2a1bf138b9e"
+    },
+    {
+      "path": "docs/07-operations/TOOLCHAIN_LOCK.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "bbfdcc361ea8577b6333f74e1665c99f5ae74cbb1e1b32937f4eeef2721f842d",
+      "current_sha256": "ea76f45e9d0e21d12d18e8c9aaf288292eff696776dc6620e4bc301f79ea3693"
+    },
+    {
+      "path": "docs/00-governance/SOURCE_REGISTER.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "1fbe253f26a16feb5c05363d77cdbd5465aa62d616df66ea260fac5055c30b2f",
+      "current_sha256": "95d3485c2ea0c86279347f9aad08a37e6787a4199873932e067239aac5f2e339"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "b5364e9b5311f33c7fbea61e0c529f86abd186d5e720c233a3a96c0206373556",
+      "current_sha256": "4012a0958b523a0de79492ca07c2f9436733a6b65b7186f1564b81cd896e4ad2"
+    },
+    {
+      "path": "docs/02-architecture/adr/ADR-012.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "5e213b7778e5516b38d657ace215e9ca9638d93684bc935c5a18c48a9916540f"
+    },
+    {
+      "path": "tests/foundation/canonical-codes.test.ts",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "ba38f4504f880cf1e2b0005426bd6a7349fd2482c11ab1a530acdaf7f0517c3b"
+    },
+    {
+      "path": "supabase/.env",
+      "change": "DELETED_GENERATED_LOCAL_ONLY",
+      "baseline_sha256": "da1c88da272be07c466501e9d02a6dbfc2f1882e3aac1b593d0f544b4080c3f0",
+      "current_sha256": null
+    },
+    {
+      "path": "supabase/.temp/cli-latest",
+      "change": "DELETED_GENERATED_LOCAL_ONLY",
+      "baseline_sha256": "84bcbcc8d3413cbe34884f5d96ada4de349dcb51a2feeed78eb04cb47d5f662c",
+      "current_sha256": null
+    }
+  ],
+  "self_hash": "Excluded recursive hash; Git commit records this register",
+  "markdown_links_checked": 52,
+  "link_errors": [],
+  "secret_pattern_scan": "PASS; generated credentials removed",
+  "local_test": "6 PASS, Node24.15.0; no server or database",
+  "CI_typecheck": "Configured, awaiting GitHub run",
+  "local_environment_policy": "ADR-012, no local infrastructure"
+}

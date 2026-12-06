@@ -1,0 +1,13 @@
+# Documentation handoff: future local secrets and caches
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+.supabase/
+.DS_Store
+work/
+
+# Local Supabase runtime cache; never hand off credentials
+supabase/.temp/
+supabase/.branches/

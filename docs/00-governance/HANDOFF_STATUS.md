@@ -1,0 +1,40 @@
+# Статус передачи v1.0
+
+Версия комплекта: 1.0 · 2026-12-05 · Полный документационный handoff; actual SQL, P решения и технические gates разделены.
+
+
+## Полнота документационного комплекта
+
+Получены original Foundation ZIP и supplied consolidated Master Schema §§1–26 + security appendix. S12 `LMS_MASTER_SCHEMA_V2_consolidated.md`: 31516 bytes, 232 строк, SHA-256 `2564995aa22a8715d77658c1b3f92f09aec99bf72072f464e882f4ea1d12b6b2`. Все 26 разделов и 63 уникальных target table names сверены;26 existing tables входят в 63, остальные 37 design-only. Прежний source blocker F01 закрыт. Повторно присылать Master/ZIP не требуется.
+
+S12 прямо обозначен как консолидированное воспроизведение, не дословный экспорт интерактивного диалога. Используем его как предоставленный пользователем design source, не выдавая историческую идентичность или принятие всех P за установленный факт.
+
+## Что означает версия 1.0
+
+**Завершённый документационный handoff с согласованным baseline/target mapping, открытыми вопросами и задачами исправления.** Все существовавшие 101 пути rc1 и 56 путей v0.9 сохранены. Actual SQL/dictionary/ERD/evidence отделены от full target, illustrative SQL и future contracts; существенные расхождения имеют записи MD/ADR/findings. Этого достаточно для передачи Codex и последовательной проверки/разработки, начиная с фундамента.
+
+Это не акт пользовательского утверждения всех проектных предложений и не версия готового приложения. ADR proposed и P defaults остаются явно помеченными. Product decisions по curriculum/access/retention/advanced assessment вносятся до соответствующих tasks, а не скрываются в code. Они не мешают выпустить полный документационный комплект с таким backlog.
+
+## Технические gates остаются открытыми
+
+Native PG17.12 с auth shim — только подтверждённый rc1 scope. Полный local Supabase Auth/PostgREST/real JWT/MFA/session/invitation suite не выполнен; F02/F03/F04/F06/F07/F08/F11/F13/F15 и связанные milestones остаются. Candidate006/007 отдельно, не promoted. Никакой SQL статус не повышен из-за получения документа.
+
+В этом обновлении SQL/candidates/harness не менялись; runtime не повторялся. Выполнены структурная source reconciliation и проверки контрактов/упаковки. Приложение и production не создавались.
+
+Следующий этап Codex: R01 review принятых в документе P defaults/совместимости и R02 настоящий local Supabase audit. Потом маленькие задачи security/provisioning/enrollment/урока. Старт приложения отдельным будущим поручением; production не разрешён.
+
+## R01-a: документальный цикл 2026-12-06
+
+[Compatibility proposal](R01_A_COMPATIBILITY_PROPOSAL.md) подготовлен: PREPARED / PROPOSED, NOT_APPROVED; owner decisions и ADR acceptance не добавлены. R01-d/Q14 и R01-e/Q15–17 остаются открытыми. [R02-a задача](../09-delivery/R02_A_LOCAL_SUPABASE_TASK.md) только TASK_PREPARED / EXECUTION_NOT_STARTED. SQL/security статусы и rc1 evidence неизменны; окружение, SQL, Auth API и приложение не запускались. Отдельный [реестр цикла](R01_A_CYCLE_REGISTER.json) учитывает diff, исходные manifests/FILE_REGISTER остаются baseline.
+
+## Текущее утверждение и старт R02-a — 2026-12-06
+
+R01-a REVIEWED / OWNER_APPROVED_LIMITED_ARCHITECTURAL_SCOPE; точные границы — [ADR-011](../02-architecture/adr/ADR-011.md). Existing grants/security/runtime не утверждены. Q14–Q17 OPEN. R02-a разрешён владельцем к фактическому выполнению; итог будет отдельным execution report, не переименованием rc1 evidence. Предыдущий раздел описывает завершённый документальный цикл и его историческое состояние до approval.
+
+## R02-a outcome — 2026-12-06
+
+**BLOCKED**: CLI/config/official artifact acquisition частично выполнены; peak disk исчерпан, Docker metadata удаления read-only. Provider stack/health NOT_RUN. [Фактический report](../09-delivery/R02_A_EXECUTION_REPORT.md), [summary](../../audit/r02a-results/2026-12-06/summary.json). Scoped stop выполнен, task containers/volumes отсутствуют, порты свободны; PG imported-image cleanup и durable network deletion требуют восстановления Docker. R02-b [подготовлен](../09-delivery/R02_B_HANDOFF.md), NOT_READY / NOT_STARTED. Q14–17 OPEN; SQL/security findings и G1/F11 не закрыты.
+
+## Текущая стратегия2026-12-06 — GitHub-first
+
+Владелец отменил local server/Supabase/PostgreSQL/Docker для LMS и разрешил создание нового private GitHub repository в продолжение текущего проекта. [ADR-012](../02-architecture/adr/ADR-012.md). [Cleanup](../09-delivery/R02_A_CLEANUP.md) отдельно от сохранённой R02-a истории; [GF01](../09-delivery/GF01_COMPATIBILITY.md) — pure canonical code contracts, не runtime grants/Auth. Q14–Q17 и G1/security findings OPEN; local R02-a/b/c не возобновлять.

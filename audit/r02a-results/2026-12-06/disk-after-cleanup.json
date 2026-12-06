@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-06T11:21:34.224089+00:00",
+  "disk": {
+    "total": 245107195904,
+    "used": 244550139904,
+    "free": 557056000
+  },
+  "low_watermark_observed": "120MiB via df;230MiB first detection",
+  "extra_task_downloads_and_image_blobs_removed": true,
+  "docker_image_remove_error": "write /var/lib/desktop-containerd/daemon/io.containerd.metadata.v1.bolt/meta.db: read-only file system",
+  "docker_desktop_restart": "NOT_RUN; user-managed daemon and foreign resources not modified"
+}

@@ -1,0 +1,80 @@
+{
+  "utc": "2026-12-06T11:37:27.685278+00:00",
+  "restart": "USER_AUTHORIZED_NORMAL_DOCKER_DESKTOP_RESTART_COMPLETED",
+  "events": [
+    {
+      "service": "postgres",
+      "image_id": "sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749",
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "supabase/postgres:17.12.0.006",
+        "supabase/postgres@sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749"
+      ],
+      "exit_code": 1,
+      "stdout": "Untagged: supabase/postgres:17.12.0.006\nDeleted: sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749\n",
+      "stderr": "Error response from daemon: No such image: supabase/postgres@sha256:063dba0e78edfbabff960a9cf941b3116fe2247d649ed8d3cfdcff5895907749\n",
+      "image_absent_after": true
+    },
+    {
+      "service": "auth",
+      "image_id": "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "supabase/gotrue:v2.199.0",
+        "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f"
+      ],
+      "exit_code": 1,
+      "stdout": "Untagged: supabase/gotrue:v2.199.0\nUntagged: supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f\nDeleted: sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f\n",
+      "stderr": "Error response from daemon: No such image: supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f\n",
+      "image_absent_after": true
+    },
+    {
+      "service": "postgrest",
+      "image_id": "sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7",
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "postgrest/postgrest:v16.6",
+        "postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7"
+      ],
+      "exit_code": 1,
+      "stdout": "Untagged: postgrest/postgrest:v16.6\nUntagged: postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7\nDeleted: sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7\n",
+      "stderr": "Error response from daemon: No such image: postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7\n",
+      "image_absent_after": true
+    },
+    {
+      "service": "gateway",
+      "image_id": "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "kong:2.8.1",
+        "kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d"
+      ],
+      "exit_code": 1,
+      "stdout": "Untagged: kong:2.8.1\nUntagged: kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d\nDeleted: sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d\n",
+      "stderr": "Error response from daemon: No such image: kong@sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d\n",
+      "image_absent_after": true
+    },
+    {
+      "resource": "network",
+      "name": "lms-r02a-local-20261206",
+      "exit_code": 0,
+      "stdout": "lms-r02a-local-20261206\n",
+      "stderr": ""
+    }
+  ],
+  "own_containers_remaining": [],
+  "own_volumes_remaining": [],
+  "disk_after": {
+    "total": 245107195904,
+    "used": 244615675904,
+    "free": 491520000
+  }
+}

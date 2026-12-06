@@ -1,0 +1,55 @@
+{
+  "cycle": "R01-a",
+  "date": "2026-12-06",
+  "project_root": "/Users/ilia/Documents/Codex/2026-12-06/lms-codex-handoff-v1-0-lms/work/ready-v1.0/lms-codex-handoff-v1.0",
+  "status": "PREPARED_PROPOSAL_NOT_APPROVED",
+  "owner_approval": "NOT_RECORDED",
+  "next_R02_a": "TASK_PREPARED_EXECUTION_NOT_STARTED",
+  "baseline_archive_sha256": "4f635ad9513335de14558251db4889b2f8ab93d90bd5e2db2a900438a92d5d4f",
+  "baseline_manifest_policy": "Original MANIFEST.sha256 and FILE_REGISTER.md unchanged; hashes continue to describe baseline, not this diff.",
+  "files": [
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "c6e0494370a27ef7200192910ee42b398058e3644750ee57ce40819d23b90713",
+      "current_sha256": "5f7b224926a03199868cb495d96bde3347e80838b97be4c2cf0e37910a98f802"
+    },
+    {
+      "path": "docs/00-governance/MASTER_DECISION_MATRIX.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "ac7093d9478d5e39abdea07f6128cdfaf8f34b2034858c878826448044beeb19",
+      "current_sha256": "a00b64a33263cbacfa74da41ee3be320e7323258ad96f6351f2a6ffd06398ea3"
+    },
+    {
+      "path": "docs/00-governance/DECISIONS_AND_QUESTIONS.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "51d015799bdf84441661775c117b1274c162f0f782dbb9356ce688fc3320f7ac",
+      "current_sha256": "b07978031b2fc4a1b7c69235f4af4e219efb9f8b3372a48463e6b565aecd2acd"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "change": "MODIFIED",
+      "baseline_sha256": "ac51a240d2c8d4059e9298634aa27399aa388f3e1bbe84608b4aa3bf982a9598",
+      "current_sha256": "cc9276ecff321118cd1e3b7d2ba9bf7afbd66a064882ed61beae403172f44008"
+    },
+    {
+      "path": "docs/00-governance/R01_A_COMPATIBILITY_PROPOSAL.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "0154ec4ee32bb2478b17a8a2c6dd2bcb5f9ce6b5f6f2229f97ef773baddbcd3f"
+    },
+    {
+      "path": "docs/09-delivery/R02_A_LOCAL_SUPABASE_TASK.md",
+      "change": "ADDED",
+      "baseline_sha256": null,
+      "current_sha256": "aa9712727ae697d784462ef3655ff21a5f26fefc863d6f4cdf57ffa116f679c3"
+    }
+  ],
+  "self_record": {
+    "path": "docs/00-governance/R01_A_CYCLE_REGISTER.json",
+    "change": "ADDED",
+    "hash": "Excluded to avoid recursive self-hash; delivery ZIP external SHA256 covers this file."
+  },
+  "runtime": "NOT_RUN",
+  "immutable_baseline_payloads": "UNCHANGED_BYTE_FOR_BYTE"
+}

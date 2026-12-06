@@ -1,0 +1,10 @@
+{
+  "docker_context": "desktop-linux",
+  "endpoint_transport": "unix",
+  "endpoint_is_local": true,
+  "remote_project_ref_files": [],
+  "active_sql_migrations": [],
+  "config_sha256": "ac46c0e21d280b07243d264c0ff35e33230f2fb5ed24710e5990bb5180f80c65",
+  "local_secret_file_mode": "0o600",
+  "cli_env_policy": "allowlist, no inherited Supabase management token or app DB URL"
+}

@@ -1,0 +1,5 @@
+{
+  "HTTPProxy": "",
+  "HTTPSProxy": "",
+  "NoProxy": "hubproxy.docker.internal"
+}

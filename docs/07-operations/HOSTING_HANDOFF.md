@@ -1,0 +1,9 @@
+# Hosting handoff после отказа от local infrastructure
+
+Текущая политика: [ADR-012](../02-architecture/adr/ADR-012.md). На Mac для LMS не устанавливать и не запускать Supabase CLI/PostgreSQL/Docker/server stack. GitHub Actions для GF01 выполняет только pure code tests/typecheck.
+
+Сохранены original001–005 и SQL structure/tests в sources/legacy-foundation/original, Master Schema, [historical toolchain](TOOLCHAIN_LOCK.md), полный R02-a audit/evidence и [config.toml](../../supabase/config.toml). Последний — **исторический local fixture**, не production-ready config: localhost/ports/project_id/R02A env names нельзя копировать в hosting без отдельного review. Сгенерированные local-only keys/.env/cache/CLI удалены, значения не переносились. Для future hosted tests создать новые test-only secrets в окружении провайдера/CI; management/service-role секреты не публиковать в repo или client bundles.
+
+Будущее отдельное hosting поручение должно выбрать provider/account/region и disposable test target, зафиксировать DB/Auth/PostgREST versions, approved migration owner/grants, secret names/rotation и read/write boundaries. До реального deployment определить baseline source hash mapping, применение только originals по согласованному порядку, без candidates promotion или SQL snippets§§18/20. audit/auth-shim.sql не применяется к Supabase.
+
+Критерии будущего provider gate не смягчены: clean install/catalog/grants/RLS/RPC, настоящий synthetic Auth/JWT own/foreign/expired/suspended/AAL matrix, MFA/session/revocation проверки и expected gaps отдельным evidence. Production/реальные ПДн/remote reset/deploy требуют отдельного поручения; текущий GitHub repository creation не разрешает hosting provisioning.
