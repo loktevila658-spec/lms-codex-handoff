@@ -17,3 +17,7 @@
 ## Возобновлённый intake2026-12-08
 
 После входа owner-confirmed test project просмотрен через Dashboard: [новые observations](../../audit/gh-provider/2026-12-08/dashboard-intake/summary.json). Login blocker снят, версия PG17.12.0.002/PostgREST17.1/Auth2.199.0; полные owner/ACL/hooks остаются UNKNOWN. Public empty не означает отсутствие всех platform objects: public.rls_auto_enable уже опубликована. Никаких settings/SQL изменений. [Конкретный план](../09-delivery/GH_PROVIDER_BASELINE_PLAN.md) разделяет отдельное разрешение read-only SQL preflight и дальнейший NOT_APPROVED baseline install/settings review. Старые BLOCKED/PENDING записи выше — сохранённая история.
+
+## Разрешённый metadata preflight2026-12-08
+
+[Actual catalog](../09-delivery/GH_PROVIDER_CATALOG_RESULT.md) получен одним READ ONLY SQL batch/ROLLBACK: runtime17.12, postgres NOSUPERUSER/BYPASSRLS; no app relations; platform helper/default ACL/event hooks наблюдены, но helper body/behavior не читались. [План](../09-delivery/GH_PROVIDER_BASELINE_PLAN.md) обновлён фактическими зависимостями; next helper/prerequisite read-only review + отключение auto table exposure + conditional001–005 install только PROPOSED, отдельное approval. Settings/roles/SQL migrations не менялись, no prod/local infrastructure.

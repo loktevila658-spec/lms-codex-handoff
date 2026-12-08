@@ -38,3 +38,7 @@ Peak free disk120MiB, after task-only scratch cleanup 557056000bytes. Docker ima
 ## Hosted test Dashboard observation — 2026-12-08
 
 [Evidence](../../audit/gh-provider/2026-12-08/dashboard-intake/summary.json): Auth2.199.0, PostgREST17.1, Postgres17.12.0.002; Ireland/eu-west-1, Nano. Это UI provisioned-version observation, не runtime SQL lock, не утверждённые SDK/app versions. Gateway version/container digests UNKNOWN; старый R02-a local lock не переносится. Data API enabled, max rows1000, exposed public/graphql_public; api отсутствует. DB direct SSL enforcement OFF, IP restrictions absent — наблюдения OPEN, без изменений. GF05 real RPC compatibility NOT_RUN, reference docs16 не выдаются за target17.1 verification.
+
+## Hosted runtime metadata observation — 2026-12-08
+
+Разрешённый [SQL preflight](../09-delivery/GH_PROVIDER_CATALOG_RESULT.md) подтвердил server_version17.12, session/executor postgres, transaction_read_only=on. UI17.12.0.002 — provisioned build label, не mismatch. Extensions: pg_stat_statements1.11,pgcrypto1.3,plpgsql1.0,supabase_vault0.3.2,uuid-ossp1.1. Это metadata lock observation; migrations/Auth/JWT/MFA/session/RLS/security/G1 не проверены. PostgREST17.1/Auth2.199.0 остаются UI/health observations, image digests/gateway version UNKNOWN.

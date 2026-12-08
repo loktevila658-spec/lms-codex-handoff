@@ -1,6 +1,6 @@
 # GH-PROVIDER-b — hosted baseline preflight / proposed installation
 
-Дата:2026-12-08. Статус: **PREFLIGHT_PREPARED / READ_ONLY_SQL_NOT_APPROVED / INSTALL_BLOCKED_UNTIL_PREFLIGHT_REVIEW**. Это предложение, не принятое owner/grants решение. Подтверждён только read-only Dashboard intake в отдельном test-only project; SQL/DDL/API settings changes не выполнялись.
+Дата:2026-12-08. Статус: **METADATA_PREFLIGHT_EXECUTED / HOOK_BODY_NOT_REVIEWED / INSTALL_NOT_APPROVED**. Это предложение, не принятое owner/grants решение. Владелец разрешил metadata-only SQL preflight после Dashboard intake; он выполнен READ ONLY. DDL/API settings changes и original migrations не выполнялись.
 
 ## Наблюдаемый target
 
@@ -8,9 +8,9 @@
 
 UI service versions: Postgres17.12.0.002, PostgREST17.1, Auth2.199.0. Это provisioned UI labels, не SELECT version/runtime digest. Прежние native/shim результаты не переносятся. Девять видимых system/public schemas; LMS identity/academic/content/delivery/private/api не показаны. Public tables/views отсутствуют, но public.rls_auto_enable уже существует и опубликована: project не объявляется абсолютно пустым, system objects не удалять.
 
-## Следующее конкретное разрешение — только read-only SQL preflight
+## Выполненный metadata preflight — отдельный limited approval
 
-[Подготовленный SQL](../../audit/gh-provider/2026-12-08/dashboard-intake/catalog-preflight.NOT_RUN.sql), сейчас NOT_RUN, выполняется один раз в SQL Editor **того же подтверждённого тестового project**. Scope: BEGIN READ ONLY, local timeouts10s/2s, SELECT metadata runtime/role/schemas/tables/functions/owners/ACL/default ACL/event triggers/extensions, ROLLBACK. Auth user records/ученики/значения таблиц/секреты/function bodies не читаются. Перед Run сопоставить project ref с подтверждённым URL; UI execution role зафиксировать, не менять ownership/grants. В этом цикле SQL только написан, не запущен.
+[Подготовленный SQL](../../audit/gh-provider/2026-12-08/dashboard-intake/catalog-preflight.NOT_RUN.sql) сохраняется как исторический prepared artifact. После explicit owner continuation его восемь SELECT projections/filters/orderings выполнены в одном JSON result под BEGIN READ ONLY/local timeouts10s/2s/ROLLBACK: [executed SQL](../../audit/gh-provider/2026-12-08/catalog-preflight/executed.sql), [actual result](GH_PROVIDER_CATALOG_RESULT.md). Copy-back payload2999chars до Run совпал,1row captured. Runtime PostgreSQL17.12/executor postgres/transaction_read_only=on. Schemas/roles/owners/ACL/event metadata прочитаны, function bodies/user rows не читались; settings не менялись. Supplied target проверен, UI role postgres подтверждена каталогом.
 
 Acceptance preflight: runtime/executor и catalog metadata фактически наблюдены; все six LMS schemas отсутствуют либо STOP_INSTALL при неожиданном existing LMS. Выявлены effective default grants и event hooks (особенно связанные с public.rls_auto_enable). Результат — отдельное новое evidence с фильтрацией идентификаторов/секретов перед public repo; не полный raw dashboard export. При permissions error/timeout — зафиксировать blocker, ROLLBACK/не продолжать DDL. Не повышать privileges автоматически. Одобрение этого SELECT preflight не разрешает installation, настройки API или создание Auth users.
 
@@ -41,3 +41,9 @@ Source line evidence: foundation001:1–14 — six schemas/closed usage; identit
 HP01–HP05 из нового evidence OPEN; existing F02/F03/F04/F06/F07/F08/F09/F11/F13/F15 и Q14–Q17 не закрыты. Direct DB SSL enforcement OFF/IP restrictions absent наблюдались, HTTPS probe был с verified TLS; отдельный network/SSL policy review до direct DB connections. Не менять сеть/SSL автоматически и не отключать protections для совместимости.
 
 Не применять006/007/auth shim/§§18/20, не создавать63tables, не исполнять audit/run_audit.py/run_candidates.py или historical local commands, не включать service_role/client table access, не создавать accounts/production/локальные сервисы/UI/deploy. Контейнерные digests у managed hosted services пока UNKNOWN и не реконструируются из старого local image lock.
+
+## Actual preflight review — 2026-12-08
+
+[Catalog result](GH_PROVIDER_CATALOG_RESULT.md): postgres NOSUPERUSER/BYPASSRLS, no LMS schemas/relations in queried scope,24default ACL entries, existing public.rls_auto_enable definer owner postgres/PUBLIC execute, ensure_rls event hook enabled for table DDL. SQL schema count8vsUI9 объясняется pg-prefixed filter (pgbouncer исключён), не drift. Metadata acceptance PASS limited scope; helper definition/behavior и effective prerequisites не прочитаны. Не изменять роль/ACL/helper автоматически.
+
+Ближайшее P approval теперь конкретное: выполнить [read-only helper/prerequisites precheck](../../audit/gh-provider/2026-12-08/catalog-preflight/installation-precheck.PROPOSED.sql), проверить definition на отсутствие неожиданного изменения grants/ownership/FORCE RLS/других схем; при неизвестном/несовместимом поведении STOP. При согласованных результатах — выключить только Automatically expose new tables в test Data API, затем originals001→005 под postgres исключительно для isolated baseline audit, по source hashes выше. Current public/graphql_public exposure оставить, api не публиковать, roles/SSL/network/plan не менять, users не создавать. Post-install catalog/ACL/RLS/structural counts отдельно; все Auth/JWT/MFA/security gates остаются OPEN. Данный план не разрешён предыдущим read-only approval.

@@ -1,0 +1,98 @@
+{
+  "cycle": "GH-PROVIDER-b catalog preflight",
+  "date": "2026-12-08",
+  "baseline_commit": "89dfb8a85cabb4a3385a2037a82b2383880d31b4",
+  "local_checks": {
+    "original114paths": "PRESERVED",
+    "protected_payload_count": 138,
+    "protected_payload_bytes": "UNCHANGED",
+    "source_SQL_hashes": "5/5 legacy-manifest match",
+    "captured_JSON_payload_hash_consistency": "PASS",
+    "relative_file_links": 102,
+    "limited_secret_and_identifier_scan": "PASS",
+    "executed_query_static_review": "READ_ONLY_METADATA; not a parser/security runtime test"
+  },
+  "CI": "NOT_RUN_AT_COMMIT_PREPARATION; exact runs tracked separately",
+  "local_unit_tests": "NOT_RERUN: application code/tests/dependencies unchanged",
+  "remote_execution": "ONE READ ONLY metadata batch, terminal ROLLBACK; no schema/user/settings/role writes",
+  "NOT_RUN": [
+    "original migrations/seed/structure.sql/candidates/auth shim",
+    "helper definition/behavior/role membership expansion",
+    "actual adapter/Auth/JWT/MFA/session/RLS/security/G1",
+    "settings/exposure/role changes/users/prod/deploy/local infrastructure"
+  ],
+  "Q14_Q17_G1_security": "OPEN",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "README.md",
+      "change": "MODIFIED",
+      "sha256": "08b06dbd5569a3f36d373ebf000432ed427b49a00bc1f7fa8eba2fd578d1f7ae"
+    },
+    {
+      "path": "audit/gh-provider/2026-12-08/catalog-preflight/capture.json",
+      "change": "ADDED",
+      "sha256": "abed6fed180d4a09915613239a3a5f093b76b535fadb9780e2be9d2ff4de7407"
+    },
+    {
+      "path": "audit/gh-provider/2026-12-08/catalog-preflight/catalog.json",
+      "change": "ADDED",
+      "sha256": "bcfccd4c4b28ad7b68f49b67c762ddec83b0e81214b971e5688df2620cb167fd"
+    },
+    {
+      "path": "audit/gh-provider/2026-12-08/catalog-preflight/executed.sql",
+      "change": "ADDED",
+      "sha256": "610774267a60e27ea6800f937cd2a61adab5f1ad08735c39a36d2fa8d33c3f84"
+    },
+    {
+      "path": "audit/gh-provider/2026-12-08/catalog-preflight/installation-precheck.PROPOSED.sql",
+      "change": "ADDED",
+      "sha256": "3c2fe669dffea5f3abaaef7e3bb4bae58e23c358075bf6411361db28b585f196"
+    },
+    {
+      "path": "audit/gh-provider/2026-12-08/catalog-preflight/summary.json",
+      "change": "ADDED",
+      "sha256": "1a554a6469606a1bf2b3f983f15682d587418ba916270c8c7d01e786f709acdd"
+    },
+    {
+      "path": "docs/00-governance/CHANGELOG.md",
+      "change": "MODIFIED",
+      "sha256": "94062109b332a51cc38bae223ff7ce2b2e6b8cd0431ca0f100c8245a62ac4a2d"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "change": "MODIFIED",
+      "sha256": "7f8e05f307e74bf0b75c9ba2ac39a8bd0be95e3ac96779f9aa1ac9cd9c63b783"
+    },
+    {
+      "path": "docs/07-operations/HOSTING_HANDOFF.md",
+      "change": "MODIFIED",
+      "sha256": "43c094bf58f23c15df860a23fa4e4ab394f2d9d8f7aaa7e191da240cfde8438a"
+    },
+    {
+      "path": "docs/07-operations/TOOLCHAIN_LOCK.md",
+      "change": "MODIFIED",
+      "sha256": "9a085659227f15541c370cb7d19489105d0e4152398ce69f177492b78391ada4"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "change": "MODIFIED",
+      "sha256": "d5534da660112cb4adcead0e541a7e095316fd7a241c985331d57a1f55eb5a0d"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_BASELINE_PLAN.md",
+      "change": "MODIFIED",
+      "sha256": "3fef3022e94a3fafca86bde3876b89adef0d54de37e3ec3631f682d5fbf81c91"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_CATALOG_RESULT.md",
+      "change": "ADDED",
+      "sha256": "7f100d5a967f797cda6b1a7e1cd3458f010331b1ad7fae590a34ae17d80610f2"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_INTAKE.md",
+      "change": "MODIFIED",
+      "sha256": "34c404f9ff5d9e9bbdfb90ae10ca20a2c781b8a7ae5b068ba931522392ef9b01"
+    }
+  ]
+}

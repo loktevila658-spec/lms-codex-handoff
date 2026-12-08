@@ -46,3 +46,7 @@ Dormant read-only HTTP adapter;11новых unit tests (48всего PASS), CI �
 ## 2026-12-08 — GH-PROVIDER-a Dashboard inventory
 
 Read-only inventory после входа completed with catalog limits; UI Auth2.199.0/PostgREST17.1/PG17.12.0.002, Ireland/Nano, API/defaults/network observations HP01–HP05 OPEN. Original001–005 hashes сверены, подготовлены NOT_RUN metadata SQL и proposed install plan. SQL/remote data/settings/Auth users не изменялись. Новое evidence/register отдельно; прежние blockers/evidence сохраняются как история.
+
+## 2026-12-08 — GH-PROVIDER-b read-only catalog preflight
+
+Owner approved metadata SQL, один BEGIN READ ONLY/ROLLBACK batch выполнен через Dashboard;1JSON row exported/decoded. RuntimePG17.12/readonly=on; postgres BYPASSRLS, default ACL/platform event hooks сохранены в новом evidence, helper definition/behavior не проверены. Original hashes/evidence/ADR/SQL unchanged; installation/settings/auth users NOT_RUN. Next conditional baseline plan proposed, no product/security approvals inferred.
