@@ -1,0 +1,26 @@
+{
+  "cycle": "GF02",
+  "date": "2026-12-08",
+  "baseline_commit": "abf43936dbdd464c1679ce904e1d51a07b256823",
+  "scope": "pure typed actual RPC data contracts; no executor/provider",
+  "protected_payload_count": 109,
+  "protected_payload_bytes": "UNCHANGED",
+  "local_unit_tests": {
+    "tests": 15,
+    "pass": 15,
+    "fail": 0,
+    "runner": "Node24.15.0"
+  },
+  "source_links_checked": 42,
+  "link_errors": [],
+  "CI": "NOT_RUN_AT_LOCAL_RECORD_TIME; actual run tracked separately by commit",
+  "NOT_RUN": [
+    "local server/DB/Docker/Supabase",
+    "SQL/migrations/candidates",
+    "HTTP/provider wire behavior including void",
+    "Auth/JWT/MFA/session/RLS/security/G1",
+    "UI/production/deploy"
+  ],
+  "Q14_Q17": "OPEN",
+  "kind": "PRE_CI_LOCAL_CHECKS"
+}

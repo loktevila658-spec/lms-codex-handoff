@@ -10,6 +10,7 @@
 |---|---|
 | CLEANUP-R02-a | [Отдельный cleanup report](R02_A_CLEANUP.md); historical runtime NOT_RUN не меняется |
 | GF01 | IMPLEMENTED: [typed canonical codes/tests/CI](GF01_COMPATIBILITY.md); GitHub CI outcome фиксируется по реальному run |
+| GF02 | IMPLEMENTED: [actual RPC typed contracts/guards](GF02_RPC_CONTRACTS.md);15unit PASS, CI outcome отдельно; no executor/provider |
 | GH-PROVIDER | NOT_STARTED: выбрать isolated hosting test environment и пройти исходные DB/Auth/security gates; no local server infrastructure |
 
 ## Текущее состояние и следующий готовый цикл

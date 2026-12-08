@@ -34,3 +34,5 @@
 Первый код — [canonical codes](src/foundation/canonical-codes.ts) по accepted ADR-011: пять role scopes, восемь permissions, десять entity-specific status sets, двенадцать block types. Guards не предоставляют права и не реализуют переходы состояний. [GF01](docs/09-delivery/GF01_COMPATIBILITY.md) описывает границы и проверки.
 
 Для независимых unit tests существующим Node24.15.0: `node --test tests/foundation/*.test.ts`. Это не сервер и не БД. GitHub Actions устанавливает locked TypeScript5.9.3 на runner, выполняет `npm run typecheck` и `npm test`; локальные dependency installs для этого цикла не требуются. Полный G1/Auth/JWT/MFA/session suite остаётся NOT_RUN. [Hosting handoff](docs/07-operations/HOSTING_HANDOFF.md) описывает сохранённые конфигурации и открытые hosting gates.
+
+[GF02](docs/09-delivery/GF02_RPC_CONTRACTS.md) добавляет pure typed arguments/results и data guards пяти existing RPC. Полные row projections и normalized void не объявляются проверенным wire API;15unit tests читают source SQL как текст, не исполняют его. Local server/DB/Docker не нужны.

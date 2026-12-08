@@ -1,0 +1,78 @@
+{
+  "cycle": "GF02",
+  "date": "2026-12-08",
+  "baseline_commit": "abf43936dbdd464c1679ce904e1d51a07b256823",
+  "scope": "pure typed actual RPC data contracts; no executor/provider",
+  "files": [
+    {
+      "path": "README.md",
+      "change": "MODIFIED",
+      "sha256": "4917988ad551cdc42a3db9ea6a8b30636fecb631143d860a868a5292f6d2bbfb"
+    },
+    {
+      "path": "audit/gf02/2026-12-08/unit-tests.tap",
+      "change": "ADDED",
+      "sha256": "d45b3f330ae57e3849621d96fcf98de8221490edcaa07fdf073341df22b13352"
+    },
+    {
+      "path": "docs/00-governance/CHANGELOG.md",
+      "change": "MODIFIED",
+      "sha256": "d1884851a6827b68837d51cd5f32ec50d4c7f87e1d92c129c001181af2d422b3"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "change": "MODIFIED",
+      "sha256": "9ccfeac22cfd447894baadec82330e1579d0adc32d385295926c25d0185a6474"
+    },
+    {
+      "path": "docs/05-backend/BASELINE_TARGET_CONTRACT.md",
+      "change": "MODIFIED",
+      "sha256": "8a9061174cecf18bafa64dd391eef7bbd1ee28f649ed8dffd416d17f2935f739"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "change": "MODIFIED",
+      "sha256": "7e8ed8333fe4b6ceb145be24521d6cb1332ffcc7283f926ffd940363001a332d"
+    },
+    {
+      "path": "docs/09-delivery/GF02_RPC_CONTRACTS.md",
+      "change": "ADDED",
+      "sha256": "8b5b0d992de93a3f1da66a86c097572905d7de1e62bdc2e7c97cc777566525c8"
+    },
+    {
+      "path": "src/foundation/rpc-contracts.ts",
+      "change": "ADDED",
+      "sha256": "fb25326dfde6309dd5b5ec330baf6783929de46b6c24322281bf4495e5d021cd"
+    },
+    {
+      "path": "tests/foundation/rpc-contracts.test.ts",
+      "change": "ADDED",
+      "sha256": "c597a1dce27f52a444262e7cda7ba07b8d9f7a0d609490ccd3b945924d489f9d"
+    },
+    {
+      "path": "audit/gf02/2026-12-08/summary.json",
+      "change": "ADDED",
+      "sha256": "946264690d386917d63cf95d40326afbb21515a385d7f27d20656a19745ff2bb"
+    }
+  ],
+  "self_hash": "Excluded recursive hash; Git commit records this register",
+  "protected_payload_count": 109,
+  "protected_payload_bytes": "UNCHANGED",
+  "local_unit_tests": {
+    "tests": 15,
+    "pass": 15,
+    "fail": 0,
+    "runner": "Node24.15.0"
+  },
+  "source_links_checked": 42,
+  "link_errors": [],
+  "CI": "NOT_RUN_AT_COMMIT_PREPARATION; actual run tracked separately by commit",
+  "NOT_RUN": [
+    "local server/DB/Docker/Supabase",
+    "SQL/migrations/candidates",
+    "HTTP/provider wire behavior including void",
+    "Auth/JWT/MFA/session/RLS/security/G1",
+    "UI/production/deploy"
+  ],
+  "Q14_Q17": "OPEN"
+}
