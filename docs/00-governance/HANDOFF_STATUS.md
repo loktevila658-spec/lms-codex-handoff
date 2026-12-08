@@ -38,3 +38,7 @@ R01-a REVIEWED / OWNER_APPROVED_LIMITED_ARCHITECTURAL_SCOPE; точные гра
 ## Текущая стратегия2026-12-06 — GitHub-first
 
 Владелец отменил local server/Supabase/PostgreSQL/Docker для LMS и разрешил создание нового private GitHub repository в продолжение текущего проекта. [ADR-012](../02-architecture/adr/ADR-012.md). [Cleanup](../09-delivery/R02_A_CLEANUP.md) отдельно от сохранённой R02-a истории; [GF01](../09-delivery/GF01_COMPATIBILITY.md) — pure canonical code contracts, не runtime grants/Auth. Q14–Q17 и G1/security findings OPEN; local R02-a/b/c не возобновлять.
+
+## GF02 — actual RPC data contracts,2026-12-08
+
+[GF02](../09-delivery/GF02_RPC_CONTRACTS.md): typed args/results и pure guards пяти existing RPC;15unit PASS, GitHub CI проверяется отдельно. SQL/catalog только прочитаны, private helpers не добавлены в api registry. Нет HTTP/DB/Auth executor, idempotency/revision или новых grants. Void описан как normalized JS acknowledgement, raw provider body не измерен. Q14–17 и security/provider/G1 gates OPEN; local infrastructure не запускалась.

@@ -52,3 +52,7 @@ Full Master §§1–26 теперь доступен, baseline RPC signatures в
 ## P v1.0 idempotency field contract
 
 P v1.0: system.idempotency_keys получает отдельный request_key uuid и UNIQUE(actor_id,operation,request_key); id остаётся surrogate uuid. Ключ связан с request_hash; same key/different hash→409. TTL24h предварительный; business unique constraints сохраняют эффект после expiry. Это явная source extension, не existing DDL.
+
+## GF02 — исполняемые actual data contracts,2026-12-08
+
+[Модуль](../../src/foundation/rpc-contracts.ts) и [GF02](../09-delivery/GF02_RPC_CONTRACTS.md) реализуют typed shapes/guards пяти original RPC, без DB executor или HTTP routes. Полные baseline row projections, SQL-representable explicit null args и normalized JS void отделены от будущего HTTP/SDK wire adapter. Нет idempotency/revision fields, новые target сигнатуры не выдаются за actual. Runtime authorization/HTTP payloads/void normalization ещё не проверены; security findings/G1 и Q14–17 остаются OPEN.

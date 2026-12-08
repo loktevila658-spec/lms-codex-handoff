@@ -22,3 +22,7 @@ Original001–005/candidates/audit scripts/evidence не менялись; SQL �
 ## 2026-12-06 — R01-a limited approval / R02-a attempted
 
 ADR-011 ACCEPTED в11явных пунктах; related ADR частично accepted, прочие P/Q остаются. R02-a BLOCKED после CLI/config/image acquisition: low peak disk и Docker metadata read-only, provider health NOT_RUN. [Report](../09-delivery/R02_A_EXECUTION_REPORT.md), evidence отдельно от rc1. Original SQL/security statuses не повышены, R02-b NOT_READY.
+
+## 2026-12-08 — GF02 actual RPC contracts
+
+Добавлены typed shapes/runtime data guards пяти original RPC и9unit tests (всего15сGF01). Source signatures/catalog/lines сверяются без SQL execution. Нет provider/HTTP adapter, automatic aliases/idempotency/revision semantics. [GF02](../09-delivery/GF02_RPC_CONTRACTS.md); unit/CI/code outcomes отдельно от G1/security findings.
