@@ -54,3 +54,7 @@ R01-a REVIEWED / OWNER_APPROVED_LIMITED_ARCHITECTURAL_SCOPE; точные гра
 ## GF05 — dormant HTTP adapter и limited provider health,2026-12-08
 
 [GF05](../09-delivery/GF05_SUPABASE_READ_ADAPTER.md):48unit PASS, CI отдельно; read-only RPC adapter без фактических RPC calls. Переданный endpoint отвечает Auth health200/GoTruev2.199.0; gateway404 REACHABLE. Это не SQL/Auth/JWT/MFA/session/RLS/G1 PASS. Подтверждение isolated test target для [hosted intake](../09-delivery/GH_PROVIDER_INTAKE.md) PENDING; ключи/точный origin в public repo не записаны. Q14–17 OPEN; SQL/remote data изменений не было.
+
+## GH-PROVIDER-a — подтверждение test target / read-only intake,2026-12-08
+
+После GF05 владелец подтвердил отдельный тестовый LMS без рабочих данных и разрешил read-only settings/structure inventory. [Intake](../09-delivery/GH_PROVIDER_INTAKE.md) BLOCKED_DASHBOARD_SIGN_IN: Dashboard показывает страницу входа. Settings/catalog/DB/PostgREST versions/exposed schemas NOT_RUN. SQL/migrations/users/deploy не разрешены этим подтверждением и не выполнялись; Q14–17/G1/security OPEN. [Новый результат](../../audit/gh-provider/2026-12-08/intake-summary.json) сохраняется отдельно от GF05/предыдущего evidence.

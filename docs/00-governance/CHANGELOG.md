@@ -38,3 +38,7 @@ Provider-neutral port трёх baseline reads, аргументы→single call�
 ## 2026-12-08 — GF05 Supabase read adapter / limited health
 
 Dormant read-only HTTP adapter;11новых unit tests (48всего PASS), CI отдельно. Gateway/Auth health probe на адресе владельца:404REACHABLE/200PASS, GoTruev2.199.0. Нет SQL/RPC/table reads/Auth accounts или deployment; secrets не записаны. Hosted intake PREPARED, test-only confirmation PENDING; G1/security/Q14–17 OPEN. Отдельный GF05 register, immutable source/старое evidence сохранены.
+
+## 2026-12-08 — GH-PROVIDER-a intake approval/access check
+
+Владелец подтвердил isolated test-only target/read-only inventory. Dashboard redirects to Sign in; settings/catalog inventory BLOCKED_DASHBOARD_SIGN_IN/NOT_RUN. Отдельный evidence/register, без SQL/данных/users/deploy. GF05 evidence сохраняется как состояние до последующего owner approval.

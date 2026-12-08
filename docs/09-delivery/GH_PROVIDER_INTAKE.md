@@ -1,8 +1,8 @@
 # GH-PROVIDER-a — подтверждение isolated hosted target
 
-Дата:2026-12-08. Статус: PREPARED / AWAITING_TEST_TARGET_CONFIRMATION. Не approval миграций/новых grants. [Hosting handoff](../07-operations/HOSTING_HANDOFF.md), [GF05 facts](GF05_SUPABASE_READ_ADAPTER.md).
+Дата:2026-12-08. Статус: TEST_TARGET_OWNER_CONFIRMED / BLOCKED_DASHBOARD_SIGN_IN. Не approval миграций/новых grants. [Hosting handoff](../07-operations/HOSTING_HANDOFF.md), [GF05 facts](GF05_SUPABASE_READ_ADAPTER.md).
 
-Владелец передал Supabase endpoint и publishable key. Gateway/Auth health доступны (Authv2.199.0). Подтверждение, что project отдельный тестовый LMS без рабочих данных, пока не получено. Не создавать другой project автоматически, не менять billing/region/plan.
+Владелец передал Supabase endpoint и publishable key. Gateway/Auth health доступны (Authv2.199.0). После подготовки GF05 владелец явно подтвердил: отдельный тестовый LMS без рабочих данных; разрешён read-only просмотр settings/структуры. SQL/migrations/Auth user creation этим ответом не разрешены. Не создавать другой project автоматически, не менять billing/region/plan.
 
 ## Ближайшая конкретная задача после подтверждения
 
@@ -16,3 +16,7 @@
 PASS только при подтверждённом disposable test target и наблюдённой read-only конфигурации с versions/доступом; для недоступных полей — NOT_RUN/UNKNOWN. Отдельно записать username-free privilege/owner model и proposed install plan. Все original hashes сохранены, нет изменений SQL/remote data/Auth users. Последующее применение baseline требует отдельного разрешения на конкретный plan, actual evidence и сохранения OPEN findings до их реальной проверки.
 
 Интеграционный этап после intake/approval: actual clean install/catalog/grants/RLS/RPC и synthetic Auth own/foreign/expired/suspended/AAL matrix по исходным gates. Эти проверки не заменяются health200 или 48unit tests. Q14–Q17 не блокируют независимый provider intake, но остаются OPEN перед зависимыми доменами. Production/real learners/UI/deploy/remote reset по этой задаче запрещены.
+
+## Фактический intake после подтверждения владельца
+
+Dashboard открылся на Sign in с returnTo переданного project. Существующей авторизованной сессии нет; settings/catalog/version/exposed schema inventory пока NOT_RUN. Не пытались обходить вход, извлекать credentials или читать данные через privileged key. Страница оставлена для ручного входа владельца. BLOCKED_DASHBOARD_SIGN_IN — фактический доступ, не продуктовый вопрос/Q14–Q17. После входа продолжить только разрешённую read-only задачу выше. Public key не сохраняется и не заменяет management/dashboard доступ.
