@@ -1,0 +1,42 @@
+{
+  "cycle": "GH-PROVIDER-c original baseline install attempt01",
+  "date": "2026-12-08",
+  "owner_approval": "Explicit yes after concrete plan for helper/prerequisites, automatic exposure OFF and original001–005/26tables baseline-only; no API publication/users",
+  "status": "PARTIAL_BLOCKED_DASHBOARD_ACCESS",
+  "migration_001": "APPLIED_UI_SUCCESS",
+  "migration_002": "EXECUTION_UNCONFIRMED_AFTER_RLS_WARNING",
+  "migration_003_005": "NOT_RUN",
+  "precheck": "PASS_READ_ONLY; all4prerequisite booleans true; helper reviewed as public-only RLS enable",
+  "settings": {
+    "Automatically expose new tables": {
+      "before": "ON",
+      "after": "OFF observed; Save clicked and then disabled",
+      "post_reauth_persistence": "NOT_VERIFIED"
+    },
+    "exposed_schemas": "not edited; public/graphql_public retained as intended; post-install recheck NOT_RUN",
+    "api_publication": "NOT_PERFORMED",
+    "roles_SSL_network_billing": "NOT_CHANGED"
+  },
+  "blocker": {
+    "observed": "Project card click returns You do not have access to this project",
+    "attempts": 2,
+    "ordinary_reload": "performed once; denial repeated",
+    "cause": "UNKNOWN; no assumption about ownership/account/server fault",
+    "access_bypass": "NOT_ATTEMPTED"
+  },
+  "export_failure": "CSV wait call expired/reset runtime; captured precheck via already observed Copy as JSON result; no SQL retry",
+  "remote_changes": "Settings auto-exposure save and migration001 confirmed by UI;002state unknown; provider query history possible",
+  "post_install_catalog": "NOT_RUN because access denied;26tables/full baseline success NOT_CLAIMED",
+  "local_infrastructure": "NOT_RUN",
+  "NOT_RUN": [
+    "source003/004/005;002SQL completion unconfirmed",
+    "post-install catalog/ACL/RLS/structural smoke",
+    "actual PostgREST/Auth/JWT/MFA/session/RLS/security/G1",
+    "API publication/Auth users/seed/fixtures/candidates006/007/auth shim",
+    "role/default ACL/SSL/network/plan changes beyond approved auto-exposure switch",
+    "production/deploy/UI/local server/DB/Docker"
+  ],
+  "Q14_Q17_G1_findings": "OPEN",
+  "resume_authorization": "Existing install approval persists; resume needs restored access and state reconciliation, not repeat permission",
+  "old_evidence": "PRESERVED"
+}

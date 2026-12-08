@@ -50,3 +50,23 @@ R01-a REVIEWED / OWNER_APPROVED_LIMITED_ARCHITECTURAL_SCOPE; точные гра
 ## GF04 — read service,2026-12-08
 
 [GF04](../09-delivery/GF04_READ_SERVICE.md): provider-neutral typed read port и DTO orchestration;37unit PASS, CI отдельно. Нет действующего backend adapter/HTTP/Auth. Ветка stacked на GF03; merges не выполнялись. Hosting требует отдельного выбора/разрешения; Q14–17 и security/G1 OPEN, local infrastructure NOT_RUN.
+
+## GF05 — dormant HTTP adapter и limited provider health,2026-12-08
+
+[GF05](../09-delivery/GF05_SUPABASE_READ_ADAPTER.md):48unit PASS, CI отдельно; read-only RPC adapter без фактических RPC calls. Переданный endpoint отвечает Auth health200/GoTruev2.199.0; gateway404 REACHABLE. Это не SQL/Auth/JWT/MFA/session/RLS/G1 PASS. Подтверждение isolated test target для [hosted intake](../09-delivery/GH_PROVIDER_INTAKE.md) PENDING; ключи/точный origin в public repo не записаны. Q14–17 OPEN; SQL/remote data изменений не было.
+
+## GH-PROVIDER-a — подтверждение test target / read-only intake,2026-12-08
+
+После GF05 владелец подтвердил отдельный тестовый LMS без рабочих данных и разрешил read-only settings/structure inventory. [Intake](../09-delivery/GH_PROVIDER_INTAKE.md) BLOCKED_DASHBOARD_SIGN_IN: Dashboard показывает страницу входа. Settings/catalog/DB/PostgREST versions/exposed schemas NOT_RUN. SQL/migrations/users/deploy не разрешены этим подтверждением и не выполнялись; Q14–17/G1/security OPEN. [Новый результат](../../audit/gh-provider/2026-12-08/intake-summary.json) сохраняется отдельно от GF05/предыдущего evidence.
+
+## GH-PROVIDER-a — Dashboard inventory после входа,2026-12-08
+
+Login blocker снят, [read-only inventory](../../audit/gh-provider/2026-12-08/dashboard-intake/summary.json) COMPLETED_WITH_CATALOG_LIMITS. Наблюдены provisioned Auth2.199.0/PostgREST17.1/Postgres17.12.0.002, Ireland/Nano, no displayed migrations, public empty, no visible LMS schemas; существует exposed public.rls_auto_enable. API exposes public/graphql_public, auto table privileges ON, max rows1000; direct DB SSL enforcement OFF/IP restrictions absent. Settings не менялись. [Предложение следующего preflight/install](../09-delivery/GH_PROVIDER_BASELINE_PLAN.md) PREPARED/NOT_APPROVED; owners/ACL/event triggers/sql runtime NOT_RUN. HP01–HP05 и прежние F/Q14–17/G1 OPEN, original hashes/evidence сохранены.
+
+## GH-PROVIDER-b — real metadata SQL preflight,2026-12-08
+
+После отдельного owner continuation выполнен [read-only catalog preflight](../09-delivery/GH_PROVIDER_CATALOG_RESULT.md): runtimePG17.12/transaction_read_only=on/executor postgres. В8catalog schemas six LMS schemas отсутствуют; public/LMS relations0; helper public.rls_auto_enable owner postgres/SECURITY DEFINER/PUBLIC execute,7event triggers включая ensure_rls,24default ACL entries. Postgres BYPASSRLS подтверждён; schema filter исключил pgbouncer. Metadata result PASS limited scope, не SQL/security/G1 PASS. [New evidence](../../audit/gh-provider/2026-12-08/catalog-preflight/summary.json), старые результаты сохранены. Source migrations/settings/roles/Auth users не менялись; next precheck/conditional install plan PROPOSED/NOT_APPROVED, Q14–17/F/G1 OPEN.
+
+## Hosted baseline installed — 2026-12-08
+
+[Actual result](../09-delivery/GH_PROVIDER_INSTALL_RESULT.md): originals001–005 установлены после owner approval;26tables/RLS26of26/direct client table privileges0,13functions, reference seeds5/8/23. Auto exposure OFF, api не опубликована; no Auth users/local infrastructure. Attempt01 access blocker снят,001не повторялась. Catalog PASS limited scope; real PostgREST/Auth/JWT/MFA/session/security/G1 и Q14–17 OPEN; прежние NOT_APPROVED/BLOCKED записи — история.

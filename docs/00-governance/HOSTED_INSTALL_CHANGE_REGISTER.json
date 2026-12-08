@@ -1,0 +1,69 @@
+{
+  "baseline_commit": "13dead2b09e72e67a0349b9afc3d5beacc732ddb",
+  "scope": "owner-approved install attempt01+resumed completion; old audit payload unchanged",
+  "protected_files_unchanged": 139,
+  "relative_links_checked": 104,
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "cee9f4f5fdaf3b62b724d67689a841e8e4e4bdc5426b4493273fccf584edda7e"
+    },
+    {
+      "path": "audit/hosted-install/2026-12-08/attempt-01/migration-application.json",
+      "sha256": "b4723612eb96abf2213eb2117a49d06ee6513ed0670bb9a25d7dcdfc271b0cb1"
+    },
+    {
+      "path": "audit/hosted-install/2026-12-08/attempt-01/precheck.json",
+      "sha256": "c6ea78f701d1db6f35e2430c3d4519512397652e64f0d07360d4f5c553058038"
+    },
+    {
+      "path": "audit/hosted-install/2026-12-08/attempt-01/resume-state-check.NOT_RUN.sql",
+      "sha256": "716b7dbe5dbfc6a5f0e8040c6ef4f0969246419233759e2566da51b61472c453"
+    },
+    {
+      "path": "audit/hosted-install/2026-12-08/attempt-01/summary.json",
+      "sha256": "60a8ef06cce24e476d8dbc62af71da7549404f25cb41573056296b2eaf9c8c3d"
+    },
+    {
+      "path": "audit/hosted-install/2026-12-08/attempt-02/summary.json",
+      "sha256": "5dcfbe275b91a2e854e6c23e5e762575c532bafc16153903654510d6a070ba30"
+    },
+    {
+      "path": "audit/hosted-install/2026-12-08/attempt-02/verification.json",
+      "sha256": "3f759190c238770144a53a11f07e47462811e31c3b271a46b2321181341d2a33"
+    },
+    {
+      "path": "docs/00-governance/CHANGELOG.md",
+      "sha256": "ed189f274bd002a9f46243559705e4064443bfdb96b4909305ae8c23ea8b2dbc"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "sha256": "2349d65eba999dc0b112ab225a94048b9d86f9a111f14ae6fb3dea58c6e44235"
+    },
+    {
+      "path": "docs/07-operations/HOSTING_HANDOFF.md",
+      "sha256": "62da6f58ca829f87be317ff122e7bcad2d826c0c4bc1a235a5fee783d8ca9912"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "sha256": "3fc2c9ff6559d9723f1b69dc84b3ccf1cd8a6def8eb26ae919e7cdcb2b98e327"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_BASELINE_PLAN.md",
+      "sha256": "9bfc66ea9d8fd9595ab5b3a8b9ced6bdd8790593a64efe51156dfd2337f4bed0"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_INSTALL_ATTEMPT_01.md",
+      "sha256": "7dc1113e8d539f1e9c4cef88af79a37d538e9d1c3d7147f6aec37b1423b75bee"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_INSTALL_RESULT.md",
+      "sha256": "6d14a442d0ffc8a58db0474035c799c28677ddd91a42e0f077d2234f2cec4068"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_INTAKE.md",
+      "sha256": "2d1a1a7777ee6728192e3e9df4ea98dd236d1d58c6b41c442c7c335b3c7aa5b1"
+    }
+  ]
+}

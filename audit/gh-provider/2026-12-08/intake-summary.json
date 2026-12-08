@@ -1,0 +1,18 @@
+{
+  "cycle": "GH-PROVIDER-a",
+  "date": "2026-12-08",
+  "baseline_commit": "58eb503b0acc85f41ed461204304351ff87a0208",
+  "owner_test_only_confirmation": "YES",
+  "owner_authorized_scope": "read-only settings and existing structure; no SQL/migrations/users",
+  "observed": "Supabase Dashboard redirected to Sign in; session unavailable",
+  "status": "BLOCKED_DASHBOARD_SIGN_IN",
+  "NOT_RUN": [
+    "Dashboard settings/catalog inspection",
+    "DB/PostgREST/gateway version identification",
+    "SQL/migrations/Auth user creation",
+    "JWT/MFA/session/RLS/security/G1",
+    "local server/DB/Docker/deploy/production"
+  ],
+  "prior_evidence": "PRESERVED; GF05 snapshot predates owner confirmation",
+  "Q14_Q17": "OPEN"
+}
