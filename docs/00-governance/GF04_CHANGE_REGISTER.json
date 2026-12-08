@@ -1,0 +1,90 @@
+{
+  "kind": "PRE_CI_LOCAL_CHECKS",
+  "cycle": "GF04",
+  "date": "2026-12-08",
+  "baseline_commit": "c97b0da4877a68b0372e5d979999e16ffa676e06",
+  "dependency": "GF03 draft PR2 unmerged; PR base feat/gf03-read-dtos",
+  "local_unit_tests": {
+    "tests": 37,
+    "pass": 37,
+    "fail": 0,
+    "new_GF04_tests": 11,
+    "runner": "existing Node24.15.0"
+  },
+  "original114paths": "PRESERVED",
+  "protected_payload_count": 120,
+  "protected_payload_bytes": "UNCHANGED",
+  "CI": "NOT_RUN_AT_COMMIT_PREPARATION; exact runs tracked separately",
+  "Q14_Q17": "OPEN",
+  "NOT_RUN": [
+    "local server/DB/Docker/Supabase",
+    "local dependency install/typecheck",
+    "SQL/migrations/candidates",
+    "HTTP/provider/Auth/JWT/MFA/session/RLS/security/G1",
+    "UI/production/deploy"
+  ],
+  "scope": "provider-neutral read service; no real adapter or authorization",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "README.md",
+      "change": "MODIFIED",
+      "sha256": "ae9ff6d0b3e113a7a92f80a2dd2f9f2f220130ad7b0de790c6cff469c75802ed"
+    },
+    {
+      "path": "audit/gf04/2026-12-08/summary.json",
+      "change": "ADDED",
+      "sha256": "eb0b992abb4bc3f4fa329da03f6c46140f302d7afbeddb02c63e5a80d5851eb2"
+    },
+    {
+      "path": "audit/gf04/2026-12-08/unit-tests.tap",
+      "change": "ADDED",
+      "sha256": "f4e762bb903d2df302dc7eb9bd161d49b7de3b9047f139c804cc45ba98dd9183"
+    },
+    {
+      "path": "docs/00-governance/CHANGELOG.md",
+      "change": "MODIFIED",
+      "sha256": "bb9da8743a28910d6cd96b01f270d29ec3fafb75b16d94de9ef94b2ae08fc93f"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "change": "MODIFIED",
+      "sha256": "26e9f2cc938635fb500da6c2ce53015482ad0b4a2e4c608c312e094980aa3c54"
+    },
+    {
+      "path": "docs/05-backend/BASELINE_TARGET_CONTRACT.md",
+      "change": "MODIFIED",
+      "sha256": "d731b13f4bb52b2ed1e686ec945213420a9fa7ae04bdfab41cd21aaf7daf8c40"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "change": "MODIFIED",
+      "sha256": "c0423d66096857a120536d7aba66659924276c5629eff6029be19feef3f0059b"
+    },
+    {
+      "path": "docs/09-delivery/GF04_READ_SERVICE.md",
+      "change": "ADDED",
+      "sha256": "0af3f66a18e18eb134355e9e162a3ea94df4e562f09bfe3fb4230e97ef49a7a7"
+    },
+    {
+      "path": "src/foundation/read-service.ts",
+      "change": "ADDED",
+      "sha256": "2c7a9d9c6976f4809327e4beae9ecf74d2f9dba805e24b4afb488413c0be6179"
+    },
+    {
+      "path": "tests/foundation/read-service.test.ts",
+      "change": "ADDED",
+      "sha256": "185b428bee8d84bbf0c1181abe44341837febd5d25e254aa5413e0966240eaa5"
+    },
+    {
+      "path": "tests/types/read-service.ts",
+      "change": "ADDED",
+      "sha256": "2bb82ab17c28e3a98dc1614c3e600ee7fb00320b14b0829f3f14b731ba438dff"
+    },
+    {
+      "path": "tsconfig.json",
+      "change": "MODIFIED",
+      "sha256": "31313e0b480170e96684598744aeecefbbf051dd40374f2d8f2dd7164e8d3778"
+    }
+  ]
+}

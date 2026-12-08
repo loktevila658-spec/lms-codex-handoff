@@ -38,3 +38,5 @@
 [GF02](docs/09-delivery/GF02_RPC_CONTRACTS.md) добавляет pure typed arguments/results и data guards пяти existing RPC. Полные row projections и normalized void не объявляются проверенным wire API;15unit tests читают source SQL как текст, не исполняют его. Local server/DB/Docker не нужны.
 
 [GF03](docs/09-delivery/GF03_READ_DTOS.md) добавляет frozen read-only DTO-проекции profile/enrollments/course runs из полных GF02-normalized rowsets. Empty reads отделены от malformed data; лишние поля отклоняются без input echo. Всего26unit tests; HTTP/provider/authorization не реализованы и локальная инфраструктура не нужна.
+
+[GF04](docs/09-delivery/GF04_READ_SERVICE.md) соединяет три read RPC и DTO через provider-neutral read port: проверка аргументов, generic source/data failures, без retry/cache или write calls.37unit tests; compile-only assertions выполняются GitHub CI. Настоящий provider/Auth остаётся отдельным открытым gate.

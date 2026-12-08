@@ -46,3 +46,7 @@ R01-a REVIEWED / OWNER_APPROVED_LIMITED_ARCHITECTURAL_SCOPE; точные гра
 ## GF03 — read DTO projections,2026-12-08
 
 [GF03](../09-delivery/GF03_READ_DTOS.md): frozen camelCase DTOs трёх baseline read RPC с validation/snapshot boundary;26unit tests PASS, exact CI run отдельно. GF02 draft остаётся unmerged, новая ветка stacked на нём. Empty profile/list не интерпретируются как auth/HTTP status; новые access/revision поля не придуманы. Local server/DB/Docker, provider/SQL/Auth/UI/production не запускались; Q14–17 и security/G1 OPEN.
+
+## GF04 — read service,2026-12-08
+
+[GF04](../09-delivery/GF04_READ_SERVICE.md): provider-neutral typed read port и DTO orchestration;37unit PASS, CI отдельно. Нет действующего backend adapter/HTTP/Auth. Ветка stacked на GF03; merges не выполнялись. Hosting требует отдельного выбора/разрешения; Q14–17 и security/G1 OPEN, local infrastructure NOT_RUN.
