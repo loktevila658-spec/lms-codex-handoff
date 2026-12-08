@@ -1,0 +1,298 @@
+TAP version 13
+# Subtest: approved five role scopes match immutable SQL seed; student remains ownership-based
+ok 1 - approved five role scopes match immutable SQL seed; student remains ownership-based
+  ---
+  duration_ms: 2.337083
+  type: 'test'
+  ...
+# Subtest: all eight permission keys match SQL; proposed aliases do not broaden capabilities
+ok 2 - all eight permission keys match SQL; proposed aliases do not broaden capabilities
+  ---
+  duration_ms: 0.336084
+  type: 'test'
+  ...
+# Subtest: status sets match each actual SQL CHECK without introducing full-target retired
+ok 3 - status sets match each actual SQL CHECK without introducing full-target retired
+  ---
+  duration_ms: 2.0015
+  type: 'test'
+  ...
+# Subtest: all twelve block types match SQL; UI labels never become DB codes
+ok 4 - all twelve block types match SQL; UI labels never become DB codes
+  ---
+  duration_ms: 0.351417
+  type: 'test'
+  ...
+# Subtest: untrusted values are rejected without coercion or prototype property lookups
+ok 5 - untrusted values are rejected without coercion or prototype property lookups
+  ---
+  duration_ms: 0.193083
+  type: 'test'
+  ...
+# Subtest: shared canonical registries cannot be mutated by a consumer
+ok 6 - shared canonical registries cannot be mutated by a consumer
+  ---
+  duration_ms: 0.217375
+  type: 'test'
+  ...
+# Subtest: profile uses an explicit camelCase projection without adding role, access or revision
+ok 7 - profile uses an explicit camelCase projection without adding role, access or revision
+  ---
+  duration_ms: 3.570292
+  type: 'test'
+  ...
+# Subtest: empty reads remain data absence, distinct from invalid data and authorization outcomes
+ok 8 - empty reads remain data absence, distinct from invalid data and authorization outcomes
+  ---
+  duration_ms: 0.582166
+  type: 'test'
+  ...
+# Subtest: enrollment list preserves actual statuses, ids and order without inferred group/context
+ok 9 - enrollment list preserves actual statuses, ids and order without inferred group/context
+  ---
+  duration_ms: 0.434958
+  type: 'test'
+  ...
+# Subtest: course-run DTO maps only the four actual output fields
+ok 10 - course-run DTO maps only the four actual output fields
+  ---
+  duration_ms: 2.738166
+  type: 'test'
+  ...
+# Subtest: invalid rows fail the whole result rather than return partial or fabricated data
+ok 11 - invalid rows fail the whole result rather than return partial or fabricated data
+  ---
+  duration_ms: 0.658458
+  type: 'test'
+  ...
+# Subtest: unexpected sensitive columns are rejected and errors never echo input values
+ok 12 - unexpected sensitive columns are rejected and errors never echo input values
+  ---
+  duration_ms: 0.59375
+  type: 'test'
+  ...
+# Subtest: getters, toJSON and array iterators are not invoked to obtain input data
+ok 13 - getters, toJSON and array iterators are not invoked to obtain input data
+  ---
+  duration_ms: 0.753458
+  type: 'test'
+  ...
+# Subtest: projection uses validated own-property snapshots, not proxy get results
+ok 14 - projection uses validated own-property snapshots, not proxy get results
+  ---
+  duration_ms: 0.249792
+  type: 'test'
+  ...
+# Subtest: DTOs are detached/frozen while input records and arrays remain untouched
+ok 15 - DTOs are detached/frozen while input records and arrays remain untouched
+  ---
+  duration_ms: 0.617917
+  type: 'test'
+  ...
+# Subtest: text is preserved; displayName joins only non-empty first/last parts without a new identity field
+ok 16 - text is preserved; displayName joins only non-empty first/last parts without a new identity field
+  ---
+  duration_ms: 0.860917
+  type: 'test'
+  ...
+# Subtest: revoked proxies, sparse arrays, cycles and inherited row data return a generic failure
+ok 17 - revoked proxies, sparse arrays, cycles and inherited row data return a generic failure
+  ---
+  duration_ms: 0.327625
+  type: 'test'
+  ...
+# Subtest: service dispatches each read exactly once and projects normalized rows
+ok 18 - service dispatches each read exactly once and projects normalized rows
+  ---
+  duration_ms: 5.220375
+  type: 'test'
+  ...
+# Subtest: empty reads remain successful absence, without invented authorization outcomes
+ok 19 - empty reads remain successful absence, without invented authorization outcomes
+  ---
+  duration_ms: 0.25675
+  type: 'test'
+  ...
+# Subtest: invalid enrollment arguments never reach source, including invented command metadata
+ok 20 - invalid enrollment arguments never reach source, including invented command metadata
+  ---
+  duration_ms: 0.883125
+  type: 'test'
+  ...
+# Subtest: explicit SQL NULL remains representable; null-prototype arguments are accepted
+ok 21 - explicit SQL NULL remains representable; null-prototype arguments are accepted
+  ---
+  duration_ms: 0.419125
+  type: 'test'
+  ...
+# Subtest: argument getters are never invoked; revoked proxies fail before dispatch
+ok 22 - argument getters are never invoked; revoked proxies fail before dispatch
+  ---
+  duration_ms: 0.723
+  type: 'test'
+  ...
+# Subtest: pending source receives a frozen detached argument snapshot, with no property get trap
+ok 23 - pending source receives a frozen detached argument snapshot, with no property get trap
+  ---
+  duration_ms: 0.521541
+  type: 'test'
+  ...
+# Subtest: source throw/rejection becomes a generic frozen failure without retry or message echo
+ok 24 - source throw/rejection becomes a generic frozen failure without retry or message echo
+  ---
+  duration_ms: 0.389875
+  type: 'test'
+  ...
+# Subtest: malformed rows and raw SDK envelopes are data failures, without partial rows or leakage
+ok 25 - malformed rows and raw SDK envelopes are data failures, without partial rows or leakage
+  ---
+  duration_ms: 0.707917
+  type: 'test'
+  ...
+# Subtest: separate services do not share data and repeated reads are not cached
+ok 26 - separate services do not share data and repeated reads are not cached
+  ---
+  duration_ms: 0.362292
+  type: 'test'
+  ...
+# Subtest: source rows stay mutable while returned DTOs and service are frozen and detached
+ok 27 - source rows stay mutable while returned DTOs and service are frozen and detached
+  ---
+  duration_ms: 0.354417
+  type: 'test'
+  ...
+# Subtest: nested invalid data differs from top-level Promise assimilation failure
+ok 28 - nested invalid data differs from top-level Promise assimilation failure
+  ---
+  duration_ms: 1.49075
+  type: 'test'
+  ...
+# Subtest: all five RPC signatures and source line references agree with original SQL and saved catalog
+ok 29 - all five RPC signatures and source line references agree with original SQL and saved catalog
+  ---
+  duration_ms: 4.430625
+  type: 'test'
+  ...
+# Subtest: argument names are exact; unknown, actor, idempotency and revision fields are never silently accepted
+ok 30 - argument names are exact; unknown, actor, idempotency and revision fields are never silently accepted
+  ---
+  duration_ms: 0.773542
+  type: 'test'
+  ...
+# Subtest: explicit SQL NULL remains representable; no parameter defaults or STRICT are invented
+ok 31 - explicit SQL NULL remains representable; no parameter defaults or STRICT are invented
+  ---
+  duration_ms: 0.73125
+  type: 'test'
+  ...
+# Subtest: standard-form UUID guard accepts nil/uppercase and rejects invalid/coercible inputs
+ok 32 - standard-form UUID guard accepts nil/uppercase and rejects invalid/coercible inputs
+  ---
+  duration_ms: 0.191375
+  type: 'test'
+  ...
+# Subtest: read RPCs accept empty rowsets and exact rows; profile is zero-or-one, not a scalar or SDK envelope
+ok 33 - read RPCs accept empty rowsets and exact rows; profile is zero-or-one, not a scalar or SDK envelope
+  ---
+  duration_ms: 1.356834
+  type: 'test'
+  ...
+# Subtest: enrollment status is checked against its own actual domain without target aliases
+ok 34 - enrollment status is checked against its own actual domain without target aliases
+  ---
+  duration_ms: 0.481
+  type: 'test'
+  ...
+# Subtest: write results preserve UUID/void distinction and do not invent publication DTOs
+ok 35 - write results preserve UUID/void distinction and do not invent publication DTOs
+  ---
+  duration_ms: 0.222417
+  type: 'test'
+  ...
+# Subtest: only actual api function names are recognized; private helpers and prototype names are rejected
+ok 36 - only actual api function names are recognized; private helpers and prototype names are rejected
+  ---
+  duration_ms: 0.145209
+  type: 'test'
+  ...
+# Subtest: inherited fields, accessors and malformed arrays are rejected without executing getters
+ok 37 - inherited fields, accessors and malformed arrays are rejected without executing getters
+  ---
+  duration_ms: 0.325
+  type: 'test'
+  ...
+# Subtest: adapter construction is dormant and requires hosted origin, publishable key and JWT syntax
+ok 38 - adapter construction is dormant and requires hosted origin, publishable key and JWT syntax
+  ---
+  duration_ms: 3.851459
+  type: 'test'
+  ...
+# Subtest: all three reads use fixed RPC paths, POST api schema, distinct key/token headers and no redirects/cookies/cache
+ok 39 - all three reads use fixed RPC paths, POST api schema, distinct key/token headers and no redirects/cookies/cache
+  ---
+  duration_ms: 53.210625
+  type: 'test'
+  ...
+# Subtest: runtime write/path names and malformed/getter arguments fail before network dispatch
+ok 40 - runtime write/path names and malformed/getter arguments fail before network dispatch
+  ---
+  duration_ms: 0.553708
+  type: 'test'
+  ...
+# Subtest: argument/config snapshots prevent changes after construction or while a call is pending
+ok 41 - argument/config snapshots prevent changes after construction or while a call is pending
+  ---
+  duration_ms: 0.571083
+  type: 'test'
+  ...
+# Subtest: complete JSON rows flow through the real service/DTO code, without an SDK envelope
+ok 42 - complete JSON rows flow through the real service/DTO code, without an SDK envelope
+  ---
+  duration_ms: 1.657916
+  type: 'test'
+  ...
+# Subtest: partial, capped, missing or inconsistent counts never become a complete DTO list
+ok 43 - partial, capped, missing or inconsistent counts never become a complete DTO list
+  ---
+  duration_ms: 2.073542
+  type: 'test'
+  ...
+# Subtest: HTTP errors are not parsed or echoed and never retried, with best effort body cancellation
+ok 44 - HTTP errors are not parsed or echoed and never retried, with best effort body cancellation
+  ---
+  duration_ms: 0.888417
+  type: 'test'
+  ...
+# Subtest: invalid JSON, UTF-8, MIME type and raw SDK envelopes are transport failures
+ok 45 - invalid JSON, UTF-8, MIME type and raw SDK envelopes are transport failures
+  ---
+  duration_ms: 0.56775
+  type: 'test'
+  ...
+# Subtest: declared and streamed oversized bodies are rejected and streams cancelled
+ok 46 - declared and streamed oversized bodies are rejected and streams cancelled
+  ---
+  duration_ms: 0.874209
+  type: 'test'
+  ...
+# Subtest: fetch/abort failures are sanitized without retained causes or credential values
+ok 47 - fetch/abort failures are sanitized without retained causes or credential values
+  ---
+  duration_ms: 0.292208
+  type: 'test'
+  ...
+# Subtest: valid transport with malformed row data remains a DTO validation failure
+ok 48 - valid transport with malformed row data remains a DTO validation failure
+  ---
+  duration_ms: 0.235333
+  type: 'test'
+  ...
+1..48
+# tests 48
+# suites 0
+# pass 48
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 252.891625

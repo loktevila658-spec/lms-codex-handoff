@@ -7,3 +7,7 @@
 Будущее отдельное hosting поручение должно выбрать provider/account/region и disposable test target, зафиксировать DB/Auth/PostgREST versions, approved migration owner/grants, secret names/rotation и read/write boundaries. До реального deployment определить baseline source hash mapping, применение только originals по согласованному порядку, без candidates promotion или SQL snippets§§18/20. audit/auth-shim.sql не применяется к Supabase.
 
 Критерии будущего provider gate не смягчены: clean install/catalog/grants/RLS/RPC, настоящий synthetic Auth/JWT own/foreign/expired/suspended/AAL matrix, MFA/session/revocation проверки и expected gaps отдельным evidence. Production/реальные ПДн/remote reset/deploy требуют отдельного поручения; текущий GitHub repository creation не разрешает hosting provisioning.
+
+## Наблюдение2026-12-08
+
+Пользователь передал hosted endpoint/publishable key: limited HTTPS gateway/Auth health probe выполнен, Auth200/GoTruev2.199.0. Ключи и конкретный origin в repository не записаны. Это не DB/Auth security gate и не разрешение на migrations. [GH-PROVIDER-a intake](../09-delivery/GH_PROVIDER_INTAKE.md) PREPARED: ждёт подтверждения отдельного test-only project без рабочих данных; дальше read-only inventory и отдельно reviewable install plan. [GF05](../09-delivery/GF05_SUPABASE_READ_ADAPTER.md) transport tests не подключаются к provider.

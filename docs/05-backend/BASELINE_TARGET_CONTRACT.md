@@ -64,3 +64,7 @@ P v1.0: system.idempotency_keys получает отдельный request_key 
 ## GF04 — read service,2026-12-08
 
 [Read service](../../src/foundation/read-service.ts) и [контракт GF04](../09-delivery/GF04_READ_SERVICE.md) задают три read метода с exact argument snapshot, single source call и GF03 projection. Port получает normalized data от будущего trusted adapter; этот adapter и identity/authorization boundary не реализованы. Source rejection не содержит provider details; invalid rows не превращаются в empty success. Runtime gates остаются OPEN.
+
+## GF05 — dormant hosted read adapter,2026-12-08
+
+[HTTP port](../../src/foundation/supabase-read-port.ts) реализует GF04 read interface по [GF05](../09-delivery/GF05_SUPABASE_READ_ADAPTER.md): POST api RPC с user JWT и отдельным publishable key, complete bounded JSON rows. Credentials/identity verification получает будущая trusted Auth boundary; JWT syntax не является verification. Реальные RPC/wire compatibility пока NOT_RUN. Limit/unknown-count failure не подменяется полным списком; pagination отдельно.

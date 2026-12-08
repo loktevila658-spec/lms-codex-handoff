@@ -1,0 +1,27 @@
+{
+  "kind": "PRE_CI_LOCAL_CHECKS",
+  "cycle": "GF05",
+  "date": "2026-12-08",
+  "baseline_commit": "3861c01edaac9b4e0a9f3706e4d49e6697c753a9",
+  "dependency": "GF04 draft PR3 unmerged; PR base feat/gf04-read-service",
+  "local_unit_tests": {
+    "tests": 48,
+    "pass": 48,
+    "fail": 0,
+    "new_GF05_tests": 11,
+    "runner": "existing Node24.15.0"
+  },
+  "original114paths": "PRESERVED",
+  "protected_payload_count": 125,
+  "protected_payload_bytes": "UNCHANGED",
+  "provider_health": "Auth200/GoTruev2.199.0; gateway404 REACHABLE; isolated test ownership PENDING",
+  "CI": "NOT_RUN_AT_COMMIT_PREPARATION; exact runs tracked separately",
+  "Q14_Q17": "OPEN",
+  "NOT_RUN": [
+    "local server/DB/Docker/Supabase",
+    "local dependency install/typecheck",
+    "SQL/migrations/candidates",
+    "authenticated RPC/SQL/Auth JWT/MFA/session/RLS/security/G1",
+    "UI/production/deploy"
+  ]
+}

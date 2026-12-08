@@ -34,3 +34,7 @@ ADR-011 ACCEPTED в11явных пунктах; related ADR частично acc
 ## 2026-12-08 — GF04 read service
 
 Provider-neutral port трёх baseline reads, аргументы→single call→DTO; frozen generic outcomes без provider details.11новых unit tests (37всего PASS), compile-only contract assertions в GitHub CI. Нет provider/HTTP/SQL/Auth/UI или новых решений владельца. Отдельный GF04_CHANGE_REGISTER; original manifests/sources/ADR/evidence неизменны.
+
+## 2026-12-08 — GF05 Supabase read adapter / limited health
+
+Dormant read-only HTTP adapter;11новых unit tests (48всего PASS), CI отдельно. Gateway/Auth health probe на адресе владельца:404REACHABLE/200PASS, GoTruev2.199.0. Нет SQL/RPC/table reads/Auth accounts или deployment; secrets не записаны. Hosted intake PREPARED, test-only confirmation PENDING; G1/security/Q14–17 OPEN. Отдельный GF05 register, immutable source/старое evidence сохранены.

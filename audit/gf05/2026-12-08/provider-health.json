@@ -1,0 +1,37 @@
+{
+  "scope": "Gateway reachability/Auth health ONLY; no database, RPC, table, SQL, signup or credential verification",
+  "key_values_recorded": false,
+  "test_only_ownership_confirmation": "PENDING",
+  "results": [
+    {
+      "name": "gateway",
+      "method": "GET",
+      "path": "/",
+      "timeout_seconds": 15,
+      "TLS": "default verified certificate/hostname",
+      "redirects": "disabled",
+      "utc": "2026-12-08T12:47:09.630185+00:00",
+      "status": 404,
+      "outcome": "REACHABLE"
+    },
+    {
+      "name": "auth_health",
+      "method": "GET",
+      "path": "/auth/v1/health",
+      "timeout_seconds": 15,
+      "TLS": "default verified certificate/hostname",
+      "redirects": "disabled",
+      "utc": "2026-12-08T12:47:10.278170+00:00",
+      "status": 200,
+      "auth_version": "v2.199.0",
+      "health_name": "GoTrue",
+      "outcome": "PASS"
+    }
+  ],
+  "NOT_RUN": [
+    "PostgreSQL/PostgREST RPC/catalog",
+    "Auth JWT/MFA/session/RLS/security/G1",
+    "SQL/migrations",
+    "provisioning/deploy/production"
+  ]
+}

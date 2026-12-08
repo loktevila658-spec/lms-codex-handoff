@@ -13,7 +13,8 @@
 | GF02 | IMPLEMENTED: [actual RPC typed contracts/guards](GF02_RPC_CONTRACTS.md);15unit PASS, CI outcome отдельно; no executor/provider |
 | GF03 | IMPLEMENTED: [read-only DTO projections](GF03_READ_DTOS.md);26unit PASS, CI separately; stacked on GF02, no merge/provider |
 | GF04 | IMPLEMENTED: [provider-neutral read service](GF04_READ_SERVICE.md);37unit PASS, CI separately; no provider/Auth adapter |
-| GH-PROVIDER | NOT_STARTED: выбрать isolated hosting test environment и пройти исходные DB/Auth/security gates; no local server infrastructure |
+| GF05 | IMPLEMENTED: [Supabase read adapter](GF05_SUPABASE_READ_ADAPTER.md);48unit PASS, CI separately; RPC integration NOT_RUN |
+| GH-PROVIDER | LIMITED_HEALTH_OBSERVED: Auth200/v2.199.0; [intake](GH_PROVIDER_INTAKE.md) PREPARED, test-only confirmation PENDING; DB/Auth/security gates OPEN |
 
 ## Текущее состояние и следующий готовый цикл
 

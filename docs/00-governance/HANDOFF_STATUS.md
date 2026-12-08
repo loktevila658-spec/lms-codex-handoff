@@ -50,3 +50,7 @@ R01-a REVIEWED / OWNER_APPROVED_LIMITED_ARCHITECTURAL_SCOPE; точные гра
 ## GF04 — read service,2026-12-08
 
 [GF04](../09-delivery/GF04_READ_SERVICE.md): provider-neutral typed read port и DTO orchestration;37unit PASS, CI отдельно. Нет действующего backend adapter/HTTP/Auth. Ветка stacked на GF03; merges не выполнялись. Hosting требует отдельного выбора/разрешения; Q14–17 и security/G1 OPEN, local infrastructure NOT_RUN.
+
+## GF05 — dormant HTTP adapter и limited provider health,2026-12-08
+
+[GF05](../09-delivery/GF05_SUPABASE_READ_ADAPTER.md):48unit PASS, CI отдельно; read-only RPC adapter без фактических RPC calls. Переданный endpoint отвечает Auth health200/GoTruev2.199.0; gateway404 REACHABLE. Это не SQL/Auth/JWT/MFA/session/RLS/G1 PASS. Подтверждение isolated test target для [hosted intake](../09-delivery/GH_PROVIDER_INTAKE.md) PENDING; ключи/точный origin в public repo не записаны. Q14–17 OPEN; SQL/remote data изменений не было.
