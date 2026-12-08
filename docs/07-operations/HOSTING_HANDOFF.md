@@ -21,3 +21,7 @@
 ## Разрешённый metadata preflight2026-12-08
 
 [Actual catalog](../09-delivery/GH_PROVIDER_CATALOG_RESULT.md) получен одним READ ONLY SQL batch/ROLLBACK: runtime17.12, postgres NOSUPERUSER/BYPASSRLS; no app relations; platform helper/default ACL/event hooks наблюдены, но helper body/behavior не читались. [План](../09-delivery/GH_PROVIDER_BASELINE_PLAN.md) обновлён фактическими зависимостями; next helper/prerequisite read-only review + отключение auto table exposure + conditional001–005 install только PROPOSED, отдельное approval. Settings/roles/SQL migrations не менялись, no prod/local infrastructure.
+
+## Hosted baseline installed — 2026-12-08
+
+[Actual result](../09-delivery/GH_PROVIDER_INSTALL_RESULT.md): originals001–005 установлены после owner approval;26tables/RLS26of26/direct client table privileges0,13functions, reference seeds5/8/23. Auto exposure OFF, api не опубликована; no Auth users/local infrastructure. Attempt01 access blocker снят,001не повторялась. Catalog PASS limited scope; real PostgREST/Auth/JWT/MFA/session/security/G1 и Q14–17 OPEN; прежние NOT_APPROVED/BLOCKED записи — история.

@@ -274,3 +274,5 @@
 ## Порядок новых M2 подзадач (после G2, не выполнять сейчас)
 
 B15-a1 — field/FK/state contract Participation/Attempt и Q15; a2 — transactional start с limit/concurrent-active denial. B15-b1 — official Submission snapshot и Q16; b2 — file bindings/context и retry. B15-c1 — Result/feedback/rubric bounds; c2 — GradeRevision same-participation/reason. B15-d1 — publish/visibility; d2 — GradebookEntry selection с chosen grading_policy/Q17; d3 — learner/teacher UI. Все после соответствующих migrations/security tests, без code runner. Automation implementation по canonical source, а не historical system.outbox.
+
+Current hosted baseline: [001–005 installed/catalog checks PASS](GH_PROVIDER_INSTALL_RESULT.md), API/Auth integration NOT_STARTED. G1/F11 остаются OPEN; прежние install NOT_APPROVED строки отражают исторические подготовительные циклы.

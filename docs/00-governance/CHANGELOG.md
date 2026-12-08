@@ -50,3 +50,7 @@ Read-only inventory после входа completed with catalog limits; UI Auth
 ## 2026-12-08 — GH-PROVIDER-b read-only catalog preflight
 
 Owner approved metadata SQL, один BEGIN READ ONLY/ROLLBACK batch выполнен через Dashboard;1JSON row exported/decoded. RuntimePG17.12/readonly=on; postgres BYPASSRLS, default ACL/platform event hooks сохранены в новом evidence, helper definition/behavior не проверены. Original hashes/evidence/ADR/SQL unchanged; installation/settings/auth users NOT_RUN. Next conditional baseline plan proposed, no product/security approvals inferred.
+
+## Hosted baseline installed — 2026-12-08
+
+[Actual result](../09-delivery/GH_PROVIDER_INSTALL_RESULT.md): originals001–005 установлены после owner approval;26tables/RLS26of26/direct client table privileges0,13functions, reference seeds5/8/23. Auto exposure OFF, api не опубликована; no Auth users/local infrastructure. Attempt01 access blocker снят,001не повторялась. Catalog PASS limited scope; real PostgREST/Auth/JWT/MFA/session/security/G1 и Q14–17 OPEN; прежние NOT_APPROVED/BLOCKED записи — история.

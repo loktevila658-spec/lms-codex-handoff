@@ -1,6 +1,6 @@
 # GH-PROVIDER-b — hosted baseline preflight / proposed installation
 
-Дата:2026-12-08. Статус: **METADATA_PREFLIGHT_EXECUTED / HOOK_BODY_NOT_REVIEWED / INSTALL_NOT_APPROVED**. Это предложение, не принятое owner/grants решение. Владелец разрешил metadata-only SQL preflight после Dashboard intake; он выполнен READ ONLY. DDL/API settings changes и original migrations не выполнялись.
+Дата:2026-12-08. Статус: **APPROVED_LIMITED_INSTALL_SCOPE / BASELINE_INSTALLED / AUTH_SECURITY_OPEN**. Это предложение, не принятое owner/grants решение. Владелец разрешил metadata-only SQL preflight после Dashboard intake; он выполнен READ ONLY. DDL/API settings changes и original migrations не выполнялись.
 
 ## Наблюдаемый target
 
@@ -47,3 +47,7 @@ HP01–HP05 из нового evidence OPEN; existing F02/F03/F04/F06/F07/F08/F0
 [Catalog result](GH_PROVIDER_CATALOG_RESULT.md): postgres NOSUPERUSER/BYPASSRLS, no LMS schemas/relations in queried scope,24default ACL entries, existing public.rls_auto_enable definer owner postgres/PUBLIC execute, ensure_rls event hook enabled for table DDL. SQL schema count8vsUI9 объясняется pg-prefixed filter (pgbouncer исключён), не drift. Metadata acceptance PASS limited scope; helper definition/behavior и effective prerequisites не прочитаны. Не изменять роль/ACL/helper автоматически.
 
 Ближайшее P approval теперь конкретное: выполнить [read-only helper/prerequisites precheck](../../audit/gh-provider/2026-12-08/catalog-preflight/installation-precheck.PROPOSED.sql), проверить definition на отсутствие неожиданного изменения grants/ownership/FORCE RLS/других схем; при неизвестном/несовместимом поведении STOP. При согласованных результатах — выключить только Automatically expose new tables в test Data API, затем originals001→005 под postgres исключительно для isolated baseline audit, по source hashes выше. Current public/graphql_public exposure оставить, api не публиковать, roles/SSL/network/plan не менять, users не создавать. Post-install catalog/ACL/RLS/structural counts отдельно; все Auth/JWT/MFA/security gates остаются OPEN. Данный план не разрешён предыдущим read-only approval.
+
+## Actual approved execution
+
+Owner explicit install approval получено; helper/preconditions PASS, auto-exposure OFF,001applied in attempt01; restored access/reconciliation0tables before002,002–005success in attempt02. [Final result](GH_PROVIDER_INSTALL_RESULT.md) supersedes старые proposed/not-approved statements как исторический plan. Это не acceptance production owner/grants/security/G1.

@@ -1,0 +1,91 @@
+{
+  "cycle": "GH-PROVIDER-c baseline install resumed",
+  "date": "2026-12-08",
+  "status": "BASELINE_INSTALLED_CATALOG_CHECKS_PASS_AUTH_SECURITY_OPEN",
+  "approval": "Existing explicit install permission retained; no additional scope inferred",
+  "reconciliation": {
+    "readonly": "on",
+    "schemas": [
+      "academic",
+      "api",
+      "content",
+      "delivery",
+      "identity",
+      "private"
+    ],
+    "tables": [],
+    "functions": [
+      "private.touch"
+    ],
+    "meaning": "001 committed;002 not committed before recovery;001 not replayed"
+  },
+  "migration_ledger": [
+    {
+      "order": 1,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000100_foundation.sql",
+      "bytes": 600,
+      "sha256": "75bdbbb4653d185beee95cbe54952761276c3df61422497155111855ff95fbd9",
+      "runtime": "APPLIED_UI_SUCCESS_AND_POST_CATALOG_VERIFIED",
+      "target": "existing source path; no active migration copy created",
+      "execution": "001 in attempt01, not replayed;002–005 after read-only reconciliation"
+    },
+    {
+      "order": 2,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000200_identity.sql",
+      "bytes": 2868,
+      "sha256": "19eeac4282ede13a51731f372d42ced90d86ac3952f61783f484f5aca7315125",
+      "runtime": "APPLIED_UI_SUCCESS_AND_POST_CATALOG_VERIFIED",
+      "target": "existing source path; no active migration copy created",
+      "execution": "one successful execution after editor copy-back SHA256 match; UI Success. No rows returned"
+    },
+    {
+      "order": 3,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000300_academic_content.sql",
+      "bytes": 9573,
+      "sha256": "7725ccd9361bdc5b060b8f7e439aafab0adf28bd110426326a27404daf7d6c47",
+      "runtime": "APPLIED_UI_SUCCESS_AND_POST_CATALOG_VERIFIED",
+      "target": "existing source path; no active migration copy created",
+      "execution": "one successful execution after editor copy-back SHA256 match; UI Success. No rows returned"
+    },
+    {
+      "order": 4,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000400_delivery.sql",
+      "bytes": 2834,
+      "sha256": "6f14fd48f4639880b46e830198a301930ebb65f956f2ababb8201604b116dd10",
+      "runtime": "APPLIED_UI_SUCCESS_AND_POST_CATALOG_VERIFIED",
+      "target": "existing source path; no active migration copy created",
+      "execution": "one successful execution after editor copy-back SHA256 match; UI Success. No rows returned"
+    },
+    {
+      "order": 5,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000500_security_api.sql",
+      "bytes": 5459,
+      "sha256": "fa9c5dc649e5e16d3c99e47b9dab13154fe0bf6fb06fc4b789563636ee6f4a85",
+      "runtime": "APPLIED_UI_SUCCESS_AND_POST_CATALOG_VERIFIED",
+      "target": "existing source path; no active migration copy created",
+      "execution": "one successful execution after editor copy-back SHA256 match; UI Success. No rows returned"
+    }
+  ],
+  "warning_handling": "002–004 UI table-without-RLS warning acknowledged using Run without RLS to preserve original text; closed schema usage/auto-exposure OFF;005then enabled RLS26/26",
+  "auto_table_exposure": "OFF persisted; observed before resumed install and after all migrations",
+  "api_exposure": {
+    "schemas": [
+      "graphql_public",
+      "public"
+    ],
+    "LMS_api": "NOT_EXPOSED",
+    "tables": "0 of26 exposed",
+    "functions": "1 of14 exposed (existing platform helper retained)"
+  },
+  "branch_label": "Supabase UI labels main PRODUCTION; owner explicitly designated this exact isolated project test-only without working data; no other project touched",
+  "verification": "verification.json; metadata and reference seed counts only, no Auth/profile/learner rows read",
+  "migration_history": "Dashboard manual execution; no provider migration-history rows written; source hash ledger retained",
+  "old_evidence": "PRESERVED including attempt01 blocked state",
+  "NOT_RUN": [
+    "actual PostgREST RPC/Auth/JWT/MFA/session/RLS bypass/security/G1",
+    "original structure.sql/seed.sql/fixtures/candidates006/007/auth shim",
+    "constraint/immutability/concurrency runtime tests on hosted target",
+    "Auth account creation/API publication/UI/production deployment/local infrastructure"
+  ],
+  "Q14_Q17_findings_G1": "OPEN"
+}

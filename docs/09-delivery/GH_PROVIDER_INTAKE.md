@@ -30,3 +30,7 @@ Dashboard открылся на Sign in с returnTo переданного proje
 ## Metadata SQL approval/result — 2026-12-08
 
 Владелец разрешил prepared read-only SQL отдельным continuation. [Catalog result](GH_PROVIDER_CATALOG_RESULT.md) METADATA_PREFLIGHT_PASS_WITH_BEHAVIOR_LIMITS: runtime17.12, transaction_read_only=on, executor postgres/BYPASSRLS, no LMS schemas/relations in queried scope, default ACL/hooks сохранены. Login/Dashboard/access и metadata inventory больше не blockers. Helper body/effective prerequisites/behavior, любые installation/settings/role changes остаются отдельным NOT_APPROVED scope по [плану](GH_PROVIDER_BASELINE_PLAN.md). Старые NOT_RUN/BLOCKED entries выше исторические, evidence не переписано.
+
+## Hosted baseline installed — 2026-12-08
+
+[Actual result](GH_PROVIDER_INSTALL_RESULT.md): originals001–005 установлены после owner approval;26tables/RLS26of26/direct client table privileges0,13functions, reference seeds5/8/23. Auto exposure OFF, api не опубликована; no Auth users/local infrastructure. Attempt01 access blocker снят,001не повторялась. Catalog PASS limited scope; real PostgREST/Auth/JWT/MFA/session/security/G1 и Q14–17 OPEN; прежние NOT_APPROVED/BLOCKED записи — история.

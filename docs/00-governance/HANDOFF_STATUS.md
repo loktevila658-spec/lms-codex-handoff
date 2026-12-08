@@ -66,3 +66,7 @@ Login blocker снят, [read-only inventory](../../audit/gh-provider/2026-12-08
 ## GH-PROVIDER-b — real metadata SQL preflight,2026-12-08
 
 После отдельного owner continuation выполнен [read-only catalog preflight](../09-delivery/GH_PROVIDER_CATALOG_RESULT.md): runtimePG17.12/transaction_read_only=on/executor postgres. В8catalog schemas six LMS schemas отсутствуют; public/LMS relations0; helper public.rls_auto_enable owner postgres/SECURITY DEFINER/PUBLIC execute,7event triggers включая ensure_rls,24default ACL entries. Postgres BYPASSRLS подтверждён; schema filter исключил pgbouncer. Metadata result PASS limited scope, не SQL/security/G1 PASS. [New evidence](../../audit/gh-provider/2026-12-08/catalog-preflight/summary.json), старые результаты сохранены. Source migrations/settings/roles/Auth users не менялись; next precheck/conditional install plan PROPOSED/NOT_APPROVED, Q14–17/F/G1 OPEN.
+
+## Hosted baseline installed — 2026-12-08
+
+[Actual result](../09-delivery/GH_PROVIDER_INSTALL_RESULT.md): originals001–005 установлены после owner approval;26tables/RLS26of26/direct client table privileges0,13functions, reference seeds5/8/23. Auto exposure OFF, api не опубликована; no Auth users/local infrastructure. Attempt01 access blocker снят,001не повторялась. Catalog PASS limited scope; real PostgREST/Auth/JWT/MFA/session/security/G1 и Q14–17 OPEN; прежние NOT_APPROVED/BLOCKED записи — история.
