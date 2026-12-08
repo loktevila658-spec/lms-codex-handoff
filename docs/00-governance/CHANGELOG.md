@@ -30,3 +30,7 @@ ADR-011 ACCEPTED в11явных пунктах; related ADR частично acc
 ## 2026-12-08 — GF03 read-only DTO projections
 
 Добавлены три typed frozen DTO projections поверх GF02 guards;11новых unit tests (всего26). Input snapshot отделяет validation/projection от getters и последующих source mutations. Generic errors не отражают input, extra fields не пропускаются. [GF03](../09-delivery/GF03_READ_DTOS.md); zero provider/SQL/auth/HTTP execution, security findings/Q14–17 не закрыты.
+
+## 2026-12-08 — GF04 read service
+
+Provider-neutral port трёх baseline reads, аргументы→single call→DTO; frozen generic outcomes без provider details.11новых unit tests (37всего PASS), compile-only contract assertions в GitHub CI. Нет provider/HTTP/SQL/Auth/UI или новых решений владельца. Отдельный GF04_CHANGE_REGISTER; original manifests/sources/ADR/evidence неизменны.

@@ -60,3 +60,7 @@ P v1.0: system.idempotency_keys получает отдельный request_key 
 ## GF03 — DTO read projections,2026-12-08
 
 [Read DTO module](../../src/foundation/read-dtos.ts) и [GF03](../09-delivery/GF03_READ_DTOS.md) переводят полные normalized results трёх actual read RPC в camelCase read-only DTO. DisplayName — проекция first/last, не новая колонка. Profile[]→null и list[]→[] не превращаются в HTTP/auth decisions; malformed/extra-field data возвращают generic validation failure без echo. Нет выдуманных revision/group/status/access полей. Код не исполняет RPC, не читает SDK envelopes и не закрывает security/G1.
+
+## GF04 — read service,2026-12-08
+
+[Read service](../../src/foundation/read-service.ts) и [контракт GF04](../09-delivery/GF04_READ_SERVICE.md) задают три read метода с exact argument snapshot, single source call и GF03 projection. Port получает normalized data от будущего trusted adapter; этот adapter и identity/authorization boundary не реализованы. Source rejection не содержит provider details; invalid rows не превращаются в empty success. Runtime gates остаются OPEN.

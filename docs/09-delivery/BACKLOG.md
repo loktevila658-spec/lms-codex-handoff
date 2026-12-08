@@ -12,6 +12,7 @@
 | GF01 | IMPLEMENTED: [typed canonical codes/tests/CI](GF01_COMPATIBILITY.md); GitHub CI outcome фиксируется по реальному run |
 | GF02 | IMPLEMENTED: [actual RPC typed contracts/guards](GF02_RPC_CONTRACTS.md);15unit PASS, CI outcome отдельно; no executor/provider |
 | GF03 | IMPLEMENTED: [read-only DTO projections](GF03_READ_DTOS.md);26unit PASS, CI separately; stacked on GF02, no merge/provider |
+| GF04 | IMPLEMENTED: [provider-neutral read service](GF04_READ_SERVICE.md);37unit PASS, CI separately; no provider/Auth adapter |
 | GH-PROVIDER | NOT_STARTED: выбрать isolated hosting test environment и пройти исходные DB/Auth/security gates; no local server infrastructure |
 
 ## Текущее состояние и следующий готовый цикл
