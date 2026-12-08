@@ -1,6 +1,6 @@
 # GH-PROVIDER-a — подтверждение isolated hosted target
 
-Дата:2026-12-08. Статус: TEST_TARGET_OWNER_CONFIRMED / BLOCKED_DASHBOARD_SIGN_IN. Не approval миграций/новых grants. [Hosting handoff](../07-operations/HOSTING_HANDOFF.md), [GF05 facts](GF05_SUPABASE_READ_ADAPTER.md).
+Дата:2026-12-08. Статус: READ_ONLY_DASHBOARD_INVENTORY_COMPLETED_WITH_CATALOG_LIMITS. Не approval миграций/новых grants. [Hosting handoff](../07-operations/HOSTING_HANDOFF.md), [GF05 facts](GF05_SUPABASE_READ_ADAPTER.md).
 
 Владелец передал Supabase endpoint и publishable key. Gateway/Auth health доступны (Authv2.199.0). После подготовки GF05 владелец явно подтвердил: отдельный тестовый LMS без рабочих данных; разрешён read-only просмотр settings/структуры. SQL/migrations/Auth user creation этим ответом не разрешены. Не создавать другой project автоматически, не менять billing/region/plan.
 
@@ -20,3 +20,9 @@ PASS только при подтверждённом disposable test target и 
 ## Фактический intake после подтверждения владельца
 
 Dashboard открылся на Sign in с returnTo переданного project. Существующей авторизованной сессии нет; settings/catalog/version/exposed schema inventory пока NOT_RUN. Не пытались обходить вход, извлекать credentials или читать данные через privileged key. Страница оставлена для ручного входа владельца. BLOCKED_DASHBOARD_SIGN_IN — фактический доступ, не продуктовый вопрос/Q14–Q17. После входа продолжить только разрешённую read-only задачу выше. Public key не сохраняется и не заменяет management/dashboard доступ.
+
+## Возобновление после входа — 2026-12-08
+
+Предыдущий login blocker снят: после возврата владельца завершён обычный GitHub→Supabase sign-in, project ref/endpoint совпал. Read-only Dashboard inventory выполнен: service versions, region/Nano, schema selector/public empty, migration-history empty, API exposure/defaults и network/SSL configuration. [Новое evidence](../../audit/gh-provider/2026-12-08/dashboard-intake/summary.json) сохраняется отдельно от предыдущего BLOCKED result; точные account/project identifiers и credentials не экспортированы в public repo.
+
+Наблюдаемы Auth2.199.0/PostgREST17.1/Postgres17.12.0.002; exposed public/graphql_public, automatic table exposure ON; api/LMS schemas не видны, но public.rls_auto_enable существует. Это не полный catalog/owner/grants/security PASS. [План](GH_PROVIDER_BASELINE_PLAN.md) PREPARED: read-only metadata SQL требует отдельного разрешения (предыдущее исключало SQL), installation/settings changes NOT_APPROVED. Все SQL execution/row reads/Auth users/DDL/security tests/local infrastructure NOT_RUN.

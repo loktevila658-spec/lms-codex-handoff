@@ -34,3 +34,7 @@ Peak free disk120MiB, after task-only scratch cleanup 557056000bytes. Docker ima
 ## Текущий режим — GitHub-first,2026-12-06
 
 Локальные Supabase CLI и runtime keys/cache удалены; подтверждённые четыре images R02-a удалены после разрешённого restart. Детали [cleanup report](../09-delivery/R02_A_CLEANUP.md), старый R02-a lock выше — сохранённая история. Для GF01 существующий Node24.15.0 исполняет unit tests без сервера. TypeScript5.9.3 locked dev dependency устанавливается CI runner; локально package-lock создан metadata-only. [ADR-012](../02-architecture/adr/ADR-012.md) запрещает дальнейший local provider stack.
+
+## Hosted test Dashboard observation — 2026-12-08
+
+[Evidence](../../audit/gh-provider/2026-12-08/dashboard-intake/summary.json): Auth2.199.0, PostgREST17.1, Postgres17.12.0.002; Ireland/eu-west-1, Nano. Это UI provisioned-version observation, не runtime SQL lock, не утверждённые SDK/app versions. Gateway version/container digests UNKNOWN; старый R02-a local lock не переносится. Data API enabled, max rows1000, exposed public/graphql_public; api отсутствует. DB direct SSL enforcement OFF, IP restrictions absent — наблюдения OPEN, без изменений. GF05 real RPC compatibility NOT_RUN, reference docs16 не выдаются за target17.1 verification.

@@ -1,0 +1,78 @@
+{
+  "cycle": "GH-PROVIDER-a resumed Dashboard intake",
+  "date": "2026-12-08",
+  "baseline_commit": "687206b4bc4eb03cc5bd9e99a523f6fcbbd93558",
+  "local_checks": {
+    "original114paths": "PRESERVED",
+    "protected_payload_count": 135,
+    "protected_payload_bytes": "UNCHANGED",
+    "source_SQL_hashes": "5/5 match immutable legacy-manifest",
+    "relative_file_links": 82,
+    "limited_secret_and_identifier_scan": "PASS",
+    "prepared_query_static_review": "READ_ONLY_STATEMENTS_ONLY; not a parser or runtime SQL test"
+  },
+  "CI": "NOT_RUN_AT_COMMIT_PREPARATION; exact runs tracked separately",
+  "local_unit_tests": "NOT_RERUN: no application/type/test changes; previous48unit evidence preserved",
+  "remote_state_changes": "NONE",
+  "SQL_execution": "NOT_RUN",
+  "catalog": "NOT_RUN; separate approval required",
+  "Q14_Q17_G1_security": "OPEN",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "README.md",
+      "change": "MODIFIED",
+      "sha256": "0656e598fe1fe0dceb9a67182383341cf60b4e501ab9e7294266d3f9c3891c3c"
+    },
+    {
+      "path": "audit/gh-provider/2026-12-08/dashboard-intake/catalog-preflight.NOT_RUN.sql",
+      "change": "ADDED",
+      "sha256": "b2ea5d51b70d7a8c104029537838b7a65d56331d8eb88788ea4e14b1a466fe40"
+    },
+    {
+      "path": "audit/gh-provider/2026-12-08/dashboard-intake/source-mapping.json",
+      "change": "ADDED",
+      "sha256": "5cbd8a93f54c397554ee13634f6dbbfb4ee4de25f416c2c02f97c39eb0223f0a"
+    },
+    {
+      "path": "audit/gh-provider/2026-12-08/dashboard-intake/summary.json",
+      "change": "ADDED",
+      "sha256": "bb1dd2bfdfce833abb6318ec2bdeb99d62d33cb447d54c43c3a8b11998a4b8c1"
+    },
+    {
+      "path": "docs/00-governance/CHANGELOG.md",
+      "change": "MODIFIED",
+      "sha256": "b4fed9bbc58cc6b1ca361470fdd148267658838e65667e40c1adb7d92516b92c"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "change": "MODIFIED",
+      "sha256": "0a9c47989d5f89256c70388fd655459b38a5da7285615a0f82c56ef7280258a8"
+    },
+    {
+      "path": "docs/07-operations/HOSTING_HANDOFF.md",
+      "change": "MODIFIED",
+      "sha256": "323e3564886c4d6764149164e3b6de815da0503b73e1d764f2057a437cc2e1fe"
+    },
+    {
+      "path": "docs/07-operations/TOOLCHAIN_LOCK.md",
+      "change": "MODIFIED",
+      "sha256": "5f8147b5846ee971881c98eacf6ba41934f422cf7e0bf3a7c949cf2cdd1dc350"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "change": "MODIFIED",
+      "sha256": "5580d0013b30e2a0303f5781d372666fe378fc7d57d804cb38e8705ed2c46c63"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_BASELINE_PLAN.md",
+      "change": "ADDED",
+      "sha256": "9ffdd5bb1344ca31162d35ca76b1c41e2c2c68d3ca1a60277c6c232f9e8d7175"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_INTAKE.md",
+      "change": "MODIFIED",
+      "sha256": "75e93b5759c0b3396f1fd161315ae303899267f29cc4a6ffee709760a64f0eb7"
+    }
+  ]
+}

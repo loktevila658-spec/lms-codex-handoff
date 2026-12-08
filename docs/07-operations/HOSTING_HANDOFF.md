@@ -13,3 +13,7 @@
 Пользователь передал hosted endpoint/publishable key: limited HTTPS gateway/Auth health probe выполнен, Auth200/GoTruev2.199.0. Ключи и конкретный origin в repository не записаны. Это не DB/Auth security gate и не разрешение на migrations. [GH-PROVIDER-a intake](../09-delivery/GH_PROVIDER_INTAKE.md) PREPARED: ждёт подтверждения отдельного test-only project без рабочих данных; дальше read-only inventory и отдельно reviewable install plan. [GF05](../09-delivery/GF05_SUPABASE_READ_ADAPTER.md) transport tests не подключаются к provider.
 
 Последующее owner confirmation2026-12-08: test-only target без рабочих данных подтверждён, read-only inventory разрешён. Dashboard требует ручного входа; [intake](../09-delivery/GH_PROVIDER_INTAKE.md) BLOCKED_DASHBOARD_SIGN_IN, schema settings/catalog ещё не прочитаны. Это supersedes PENDING confirmation выше, не approval SQL/migrations.
+
+## Возобновлённый intake2026-12-08
+
+После входа owner-confirmed test project просмотрен через Dashboard: [новые observations](../../audit/gh-provider/2026-12-08/dashboard-intake/summary.json). Login blocker снят, версия PG17.12.0.002/PostgREST17.1/Auth2.199.0; полные owner/ACL/hooks остаются UNKNOWN. Public empty не означает отсутствие всех platform objects: public.rls_auto_enable уже опубликована. Никаких settings/SQL изменений. [Конкретный план](../09-delivery/GH_PROVIDER_BASELINE_PLAN.md) разделяет отдельное разрешение read-only SQL preflight и дальнейший NOT_APPROVED baseline install/settings review. Старые BLOCKED/PENDING записи выше — сохранённая история.

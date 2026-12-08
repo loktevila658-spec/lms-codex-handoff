@@ -58,3 +58,7 @@ R01-a REVIEWED / OWNER_APPROVED_LIMITED_ARCHITECTURAL_SCOPE; точные гра
 ## GH-PROVIDER-a — подтверждение test target / read-only intake,2026-12-08
 
 После GF05 владелец подтвердил отдельный тестовый LMS без рабочих данных и разрешил read-only settings/structure inventory. [Intake](../09-delivery/GH_PROVIDER_INTAKE.md) BLOCKED_DASHBOARD_SIGN_IN: Dashboard показывает страницу входа. Settings/catalog/DB/PostgREST versions/exposed schemas NOT_RUN. SQL/migrations/users/deploy не разрешены этим подтверждением и не выполнялись; Q14–17/G1/security OPEN. [Новый результат](../../audit/gh-provider/2026-12-08/intake-summary.json) сохраняется отдельно от GF05/предыдущего evidence.
+
+## GH-PROVIDER-a — Dashboard inventory после входа,2026-12-08
+
+Login blocker снят, [read-only inventory](../../audit/gh-provider/2026-12-08/dashboard-intake/summary.json) COMPLETED_WITH_CATALOG_LIMITS. Наблюдены provisioned Auth2.199.0/PostgREST17.1/Postgres17.12.0.002, Ireland/Nano, no displayed migrations, public empty, no visible LMS schemas; существует exposed public.rls_auto_enable. API exposes public/graphql_public, auto table privileges ON, max rows1000; direct DB SSL enforcement OFF/IP restrictions absent. Settings не менялись. [Предложение следующего preflight/install](../09-delivery/GH_PROVIDER_BASELINE_PLAN.md) PREPARED/NOT_APPROVED; owners/ACL/event triggers/sql runtime NOT_RUN. HP01–HP05 и прежние F/Q14–17/G1 OPEN, original hashes/evidence сохранены.

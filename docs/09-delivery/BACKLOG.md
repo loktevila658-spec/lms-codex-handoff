@@ -14,7 +14,7 @@
 | GF03 | IMPLEMENTED: [read-only DTO projections](GF03_READ_DTOS.md);26unit PASS, CI separately; stacked on GF02, no merge/provider |
 | GF04 | IMPLEMENTED: [provider-neutral read service](GF04_READ_SERVICE.md);37unit PASS, CI separately; no provider/Auth adapter |
 | GF05 | IMPLEMENTED: [Supabase read adapter](GF05_SUPABASE_READ_ADAPTER.md);48unit PASS, CI separately; RPC integration NOT_RUN |
-| GH-PROVIDER | LIMITED_HEALTH_OBSERVED: Auth200/v2.199.0; [intake](GH_PROVIDER_INTAKE.md) TEST_TARGET_OWNER_CONFIRMED; read-only intake BLOCKED_DASHBOARD_SIGN_IN; DB/Auth/security gates OPEN |
+| GH-PROVIDER | LIMITED_HEALTH_OBSERVED: Auth200/v2.199.0; [intake](GH_PROVIDER_INTAKE.md) TEST_TARGET_OWNER_CONFIRMED; [Dashboard inventory](GH_PROVIDER_INTAKE.md) COMPLETED_WITH_CATALOG_LIMITS; [next preflight/install plan](GH_PROVIDER_BASELINE_PLAN.md) PREPARED, SQL/settings NOT_APPROVED; DB/Auth/security gates OPEN |
 
 ## Текущее состояние и следующий готовый цикл
 
