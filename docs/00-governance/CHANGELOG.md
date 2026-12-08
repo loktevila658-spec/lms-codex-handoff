@@ -26,3 +26,7 @@ ADR-011 ACCEPTED в11явных пунктах; related ADR частично acc
 ## 2026-12-08 — GF02 actual RPC contracts
 
 Добавлены typed shapes/runtime data guards пяти original RPC и9unit tests (всего15сGF01). Source signatures/catalog/lines сверяются без SQL execution. Нет provider/HTTP adapter, automatic aliases/idempotency/revision semantics. [GF02](../09-delivery/GF02_RPC_CONTRACTS.md); unit/CI/code outcomes отдельно от G1/security findings.
+
+## 2026-12-08 — GF03 read-only DTO projections
+
+Добавлены три typed frozen DTO projections поверх GF02 guards;11новых unit tests (всего26). Input snapshot отделяет validation/projection от getters и последующих source mutations. Generic errors не отражают input, extra fields не пропускаются. [GF03](../09-delivery/GF03_READ_DTOS.md); zero provider/SQL/auth/HTTP execution, security findings/Q14–17 не закрыты.
