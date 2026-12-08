@@ -42,3 +42,7 @@ R01-a REVIEWED / OWNER_APPROVED_LIMITED_ARCHITECTURAL_SCOPE; точные гра
 ## GF02 — actual RPC data contracts,2026-12-08
 
 [GF02](../09-delivery/GF02_RPC_CONTRACTS.md): typed args/results и pure guards пяти existing RPC;15unit PASS, GitHub CI проверяется отдельно. SQL/catalog только прочитаны, private helpers не добавлены в api registry. Нет HTTP/DB/Auth executor, idempotency/revision или новых grants. Void описан как normalized JS acknowledgement, raw provider body не измерен. Q14–17 и security/provider/G1 gates OPEN; local infrastructure не запускалась.
+
+## GF03 — read DTO projections,2026-12-08
+
+[GF03](../09-delivery/GF03_READ_DTOS.md): frozen camelCase DTOs трёх baseline read RPC с validation/snapshot boundary;26unit tests PASS, exact CI run отдельно. GF02 draft остаётся unmerged, новая ветка stacked на нём. Empty profile/list не интерпретируются как auth/HTTP status; новые access/revision поля не придуманы. Local server/DB/Docker, provider/SQL/Auth/UI/production не запускались; Q14–17 и security/G1 OPEN.

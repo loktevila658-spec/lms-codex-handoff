@@ -1,0 +1,82 @@
+{
+  "kind": "PRE_CI_LOCAL_CHECKS",
+  "cycle": "GF03",
+  "date": "2026-12-08",
+  "baseline_commit": "ec60b1e94ec3aee07823f4173d74ff6fca56206f",
+  "dependency": "GF02 draft PR1 unmerged; new PR base feat/gf02-rpc-contracts",
+  "local_unit_tests": {
+    "tests": 26,
+    "pass": 26,
+    "fail": 0,
+    "new_GF03_tests": 11,
+    "runner": "existing Node24.15.0"
+  },
+  "original114paths": "PRESERVED",
+  "protected_payload_count": 119,
+  "protected_payload_bytes": "UNCHANGED",
+  "CI": "NOT_RUN_AT_COMMIT_PREPARATION; exact runs tracked separately",
+  "Q14_Q17": "OPEN",
+  "NOT_RUN": [
+    "local server/DB/Docker/Supabase",
+    "SQL/migrations/candidates",
+    "HTTP/provider/Auth/JWT/MFA/session/RLS/security/G1",
+    "UI/production/deploy"
+  ],
+  "scope": "pure read DTO projections; no executor/provider/HTTP",
+  "files": [
+    {
+      "path": "README.md",
+      "change": "MODIFIED",
+      "sha256": "8d4465140310c8252bba42482a2da628070db44fee2181dd82cbfa1c04327fc1"
+    },
+    {
+      "path": "audit/gf03/2026-12-08/summary.json",
+      "change": "ADDED",
+      "sha256": "1e01b662f81d7467faf552cae7df49dcdba48954f4a2400771c0347befa7c02d"
+    },
+    {
+      "path": "audit/gf03/2026-12-08/unit-tests.tap",
+      "change": "ADDED",
+      "sha256": "62ccc8897325313acac27d5f14c8f27211855da50f758b7d97bfbd0d41ca6939"
+    },
+    {
+      "path": "docs/00-governance/CHANGELOG.md",
+      "change": "MODIFIED",
+      "sha256": "c547d956ddd5d2974b188cbfd975bd7f8f55b55a3aee9aa86440c6059a265906"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "change": "MODIFIED",
+      "sha256": "e01909125b40def69b89b27781c122f431269e9a7ac97571e20c220a03b80bdf"
+    },
+    {
+      "path": "docs/05-backend/BASELINE_TARGET_CONTRACT.md",
+      "change": "MODIFIED",
+      "sha256": "068dc6b328fc9bcb32a66e83d5e228b175609f290fb81580b7373439a55a84fc"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "change": "MODIFIED",
+      "sha256": "e687bb878df57944c83a4bb7596b1e27a21ab393d75ee17e21fdbf074ee65970"
+    },
+    {
+      "path": "docs/09-delivery/GF03_READ_DTOS.md",
+      "change": "ADDED",
+      "sha256": "d1dd5b5e520eff6ee5ba4e4bf7872f5c1f80cd222567c931c5047e562c3fe41a"
+    },
+    {
+      "path": "src/foundation/read-dtos.ts",
+      "change": "ADDED",
+      "sha256": "6f13652e06bbcfb466e372e4f5f0346500c2194cb9c22d2a7893fae549bf49ea"
+    },
+    {
+      "path": "tests/foundation/read-dtos.test.ts",
+      "change": "ADDED",
+      "sha256": "bd3442b50226bea7eff212dae79d510a32b696ed8b0e835e0de4ef2224ab3ae7"
+    }
+  ],
+  "self_hash": "Excluded recursive hash; Git commit records this register",
+  "local_links_checked": 48,
+  "link_errors": [],
+  "secret_pattern_scan": "PASS"
+}

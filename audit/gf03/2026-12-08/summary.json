@@ -1,0 +1,25 @@
+{
+  "kind": "PRE_CI_LOCAL_CHECKS",
+  "cycle": "GF03",
+  "date": "2026-12-08",
+  "baseline_commit": "ec60b1e94ec3aee07823f4173d74ff6fca56206f",
+  "dependency": "GF02 draft PR1 unmerged; new PR base feat/gf02-rpc-contracts",
+  "local_unit_tests": {
+    "tests": 26,
+    "pass": 26,
+    "fail": 0,
+    "new_GF03_tests": 11,
+    "runner": "existing Node24.15.0"
+  },
+  "original114paths": "PRESERVED",
+  "protected_payload_count": 119,
+  "protected_payload_bytes": "UNCHANGED",
+  "CI": "NOT_RUN_AT_COMMIT_PREPARATION; exact runs tracked separately",
+  "Q14_Q17": "OPEN",
+  "NOT_RUN": [
+    "local server/DB/Docker/Supabase",
+    "SQL/migrations/candidates",
+    "HTTP/provider/Auth/JWT/MFA/session/RLS/security/G1",
+    "UI/production/deploy"
+  ]
+}

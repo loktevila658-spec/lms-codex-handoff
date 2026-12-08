@@ -56,3 +56,7 @@ P v1.0: system.idempotency_keys получает отдельный request_key 
 ## GF02 — исполняемые actual data contracts,2026-12-08
 
 [Модуль](../../src/foundation/rpc-contracts.ts) и [GF02](../09-delivery/GF02_RPC_CONTRACTS.md) реализуют typed shapes/guards пяти original RPC, без DB executor или HTTP routes. Полные baseline row projections, SQL-representable explicit null args и normalized JS void отделены от будущего HTTP/SDK wire adapter. Нет idempotency/revision fields, новые target сигнатуры не выдаются за actual. Runtime authorization/HTTP payloads/void normalization ещё не проверены; security findings/G1 и Q14–17 остаются OPEN.
+
+## GF03 — DTO read projections,2026-12-08
+
+[Read DTO module](../../src/foundation/read-dtos.ts) и [GF03](../09-delivery/GF03_READ_DTOS.md) переводят полные normalized results трёх actual read RPC в camelCase read-only DTO. DisplayName — проекция first/last, не новая колонка. Profile[]→null и list[]→[] не превращаются в HTTP/auth decisions; malformed/extra-field data возвращают generic validation failure без echo. Нет выдуманных revision/group/status/access полей. Код не исполняет RPC, не читает SDK envelopes и не закрывает security/G1.

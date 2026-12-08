@@ -36,3 +36,5 @@
 Для независимых unit tests существующим Node24.15.0: `node --test tests/foundation/*.test.ts`. Это не сервер и не БД. GitHub Actions устанавливает locked TypeScript5.9.3 на runner, выполняет `npm run typecheck` и `npm test`; локальные dependency installs для этого цикла не требуются. Полный G1/Auth/JWT/MFA/session suite остаётся NOT_RUN. [Hosting handoff](docs/07-operations/HOSTING_HANDOFF.md) описывает сохранённые конфигурации и открытые hosting gates.
 
 [GF02](docs/09-delivery/GF02_RPC_CONTRACTS.md) добавляет pure typed arguments/results и data guards пяти existing RPC. Полные row projections и normalized void не объявляются проверенным wire API;15unit tests читают source SQL как текст, не исполняют его. Local server/DB/Docker не нужны.
+
+[GF03](docs/09-delivery/GF03_READ_DTOS.md) добавляет frozen read-only DTO-проекции profile/enrollments/course runs из полных GF02-normalized rowsets. Empty reads отделены от malformed data; лишние поля отклоняются без input echo. Всего26unit tests; HTTP/provider/authorization не реализованы и локальная инфраструктура не нужна.
