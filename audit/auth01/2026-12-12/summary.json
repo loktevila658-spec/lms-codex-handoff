@@ -1,0 +1,19 @@
+{
+  "cycle": "AUTH01-a preparation",
+  "date": "2026-12-12",
+  "status": "PREPARED_AWAITING_ACCOUNT_CREATION_APPROVAL",
+  "observed_local_repo": "clean baseline0eac686, draft PR4 open, no code changes",
+  "provider_runtime": "NOT_RUN",
+  "existing_hosted_baseline": "historical2026-12-08 catalog result preserved, not rechecked today",
+  "proposed_accounts": 2,
+  "application_roles_or_grants": "NONE",
+  "API_publication": "NOT_PROPOSED for this phase",
+  "NOT_RUN": [
+    "account creation",
+    "password sign-in/server user verification/negative Auth cases",
+    "test credentials/Actions secrets setup/runner dispatch",
+    "SQL/RPC/fixtures/MFA/session/RLS/security/G1",
+    "local servers/production/deploy"
+  ],
+  "Q14_Q17": "OPEN"
+}

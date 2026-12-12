@@ -70,3 +70,7 @@ Login blocker снят, [read-only inventory](../../audit/gh-provider/2026-12-08
 ## Hosted baseline installed — 2026-12-08
 
 [Actual result](../09-delivery/GH_PROVIDER_INSTALL_RESULT.md): originals001–005 установлены после owner approval;26tables/RLS26of26/direct client table privileges0,13functions, reference seeds5/8/23. Auto exposure OFF, api не опубликована; no Auth users/local infrastructure. Attempt01 access blocker снят,001не повторялась. Catalog PASS limited scope; real PostgREST/Auth/JWT/MFA/session/security/G1 и Q14–17 OPEN; прежние NOT_APPROVED/BLOCKED записи — история.
+
+## AUTH01-a preparation — 2026-12-12
+
+[Следующая concrete task](../09-delivery/AUTH01_PROVIDER_LOGIN_TASK.md):2synthetic provider accounts без LMS roles/fixtures/API exposure, real password login+server identity verification и negative Auth cases. PREPARED/AWAITING_ACCOUNT_CREATION_APPROVAL; accounts/secrets/runner не создавались, все runtime NOT_RUN. Historical install evidence preserved; hosted target today not rechecked, G1/F/Q14–17 OPEN.

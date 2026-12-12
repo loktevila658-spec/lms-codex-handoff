@@ -14,7 +14,8 @@
 | GF03 | IMPLEMENTED: [read-only DTO projections](GF03_READ_DTOS.md);26unit PASS, CI separately; stacked on GF02, no merge/provider |
 | GF04 | IMPLEMENTED: [provider-neutral read service](GF04_READ_SERVICE.md);37unit PASS, CI separately; no provider/Auth adapter |
 | GF05 | IMPLEMENTED: [Supabase read adapter](GF05_SUPABASE_READ_ADAPTER.md);48unit PASS, CI separately; RPC integration NOT_RUN |
-| GH-PROVIDER | LIMITED_HEALTH_OBSERVED: Auth200/v2.199.0; [intake](GH_PROVIDER_INTAKE.md) TEST_TARGET_OWNER_CONFIRMED; [Dashboard inventory](GH_PROVIDER_INTAKE.md) COMPLETED_WITH_CATALOG_LIMITS; [metadata preflight](GH_PROVIDER_CATALOG_RESULT.md) EXECUTED_READ_ONLY/PASS_WITH_BEHAVIOR_LIMITS; [next baseline plan](GH_PROVIDER_BASELINE_PLAN.md) PROPOSED, install/settings NOT_APPROVED; DB/Auth/security gates OPEN |
+| GH-PROVIDER | [Baseline installed/catalog PASS](GH_PROVIDER_INSTALL_RESULT.md); real Auth/JWT/MFA/session/G1 OPEN |
+| AUTH01-a | [Provider login task](AUTH01_PROVIDER_LOGIN_TASK.md) PREPARED; creation of2synthetic accounts requires owner approval; API remains closed |
 
 ## Текущее состояние и следующий готовый цикл
 
