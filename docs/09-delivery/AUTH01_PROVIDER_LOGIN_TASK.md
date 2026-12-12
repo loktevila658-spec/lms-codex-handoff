@@ -1,6 +1,6 @@
 # AUTH01-a — реальный вход, без публикации LMS API
 
-Дата:2026-12-12. Статус: PREPARED / AWAITING_ACCOUNT_CREATION_APPROVAL / EXECUTION_NOT_STARTED.
+Дата:2026-12-12. Статус: OWNER_APPROVED / AWAITING_MANUAL_PASSWORD_ENTRY / AUTH_TESTS_NOT_RUN.
 
 Baseline [установлен](GH_PROVIDER_INSTALL_RESULT.md), последний reviewed commit0eac686. Состояние hosted target сегодня не перепроверялось; исторический catalog PASS не является текущим Auth/security PASS. Предыдущее разрешение явно исключало Auth users и API publication. Новый continuation разрешает подготовку следующего этапа, не трактуется как молчаливое снятие этих ограничений.
 
@@ -24,3 +24,7 @@ AUTH_PROVIDER_LOGIN_PASS только при реальном входе и serv
 ## Основания
 
 [Supabase API keys](https://supabase.com/docs/guides/getting-started/api-keys), [JWT/server user verification](https://supabase.com/docs/guides/auth/jwts), [sessions](https://supabase.com/docs/guides/auth/sessions). Ключ приложения не заменяет пользовательскую identity; sign-out/refresh-session state не равен немедленной недействительности access JWT. Документация проверена2026-12-12; фактические версии/поведение target проверяются исполнением отдельно.
+
+## Actual approval/form inspection2026-12-12
+
+Owner ответил «да» на concrete2synthetic accounts/password login scope. Exact project доступен; Create new user form имеет Auto confirm ON и явное no-confirmation-email notice. Только synthetic A email введён, пароль/Submit не вводились. [Evidence](../../audit/auth01/2026-12-12/attempt-01/summary.json) отдельно от preparation. Список пустых строк и estimated10counter противоречат друг другу; после Refresh actual count UNKNOWN. При provider rejection .invalid/неожиданных реальных данных STOP. Требуется manual password creation через takeover; secrets в чат не запрашиваются. Реальные login/identity/security tests NOT_RUN.
