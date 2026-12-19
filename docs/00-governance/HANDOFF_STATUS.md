@@ -74,3 +74,7 @@ Login blocker снят, [read-only inventory](../../audit/gh-provider/2026-12-08
 ## AUTH01-a preparation — 2026-12-12
 
 [Следующая concrete task](../09-delivery/AUTH01_PROVIDER_LOGIN_TASK.md):2synthetic provider accounts без LMS roles/fixtures/API exposure, real password login+server identity verification и negative Auth cases. PREPARED/AWAITING_ACCOUNT_CREATION_APPROVAL; accounts/secrets/runner не создавались, все runtime NOT_RUN. Historical install evidence preserved; hosted target today not rechecked, G1/F/Q14–17 OPEN.
+
+## AUTH01-a continuation — 2026-12-20
+
+[Task](../09-delivery/AUTH01_PROVIDER_LOGIN_TASK.md): owner-created synthetic A/B наблюдены в Dashboard, UID различаются. Dormant manual runner подготовлен,52pure tests PASS; secrets/manual execution pending. Real login/identity/negative/cleanup NOT_RUN. Никаких новых users/LMS fixtures/API exposure; G1/F/Q14–Q17 OPEN.

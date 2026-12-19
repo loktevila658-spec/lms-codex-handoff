@@ -2,10 +2,17 @@ name: Foundation compatibility
 on:
   push:
   pull_request:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Reviewed full commit SHA for the Auth check
+        required: true
+        type: string
 permissions:
   contents: read
 jobs:
   verify:
+    if: github.event_name != 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -17,3 +24,26 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run typecheck
       - run: npm test
+  auth01:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    concurrency:
+      group: auth01-provider-login
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24.15.0'
+      - name: Require reviewed commit
+        env:
+          AUTH01_EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: test "$GITHUB_SHA" = "$AUTH01_EXPECTED_SHA"
+      - name: Run bounded provider login checks
+        env:
+          AUTH01_PROJECT_URL: ${{ vars.AUTH01_PROJECT_URL }}
+          AUTH01_PUBLISHABLE_KEY: ${{ secrets.AUTH01_PUBLISHABLE_KEY }}
+          AUTH01_A_PASSWORD: ${{ secrets.AUTH01_A_PASSWORD }}
+          AUTH01_B_PASSWORD: ${{ secrets.AUTH01_B_PASSWORD }}
+        run: node scripts/auth01/provider-login.mjs

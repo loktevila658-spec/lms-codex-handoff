@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-20",
+  "baseline_commit": "5427ef45e71328ed0bbe96df97f27fba116f7733",
+  "status": "RUNNER_PREPARED_AUTH_NOT_RUN",
+  "accounts": "OWNER_CREATED_TWO_EXPECTED_SYNTHETIC_ROWS_OBSERVED_DISTINCT_UID",
+  "local_tests": {
+    "passed": 52,
+    "failed": 0,
+    "transport": "MOCK_ONLY"
+  },
+  "real_auth_login": "NOT_RUN",
+  "real_identity_and_negative_cases": "NOT_RUN",
+  "real_session_cleanup": "NOT_RUN",
+  "github_ci": "PENDING",
+  "secrets": "NOT_INSPECTED",
+  "local_infrastructure": "NOT_RUN",
+  "unchanged": [
+    "original SQL",
+    "sources",
+    "old audit evidence",
+    "ADRs",
+    "baseline manifests",
+    "LMS grants/API exposure"
+  ],
+  "open": [
+    "G1",
+    "security findings",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17"
+  ]
+}

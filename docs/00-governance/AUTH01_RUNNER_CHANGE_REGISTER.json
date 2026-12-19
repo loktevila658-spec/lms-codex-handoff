@@ -1,0 +1,43 @@
+{
+  "baseline_commit": "5427ef45e71328ed0bbe96df97f27fba116f7733",
+  "scope": "Observed owner-created Auth accounts; dormant manual runner; no real Auth tests",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": ".github/workflows/verify.yml",
+      "sha256": "2a8b4e5907848febe31440ee1d8fa88c8691a5ff66f9d2ad324fb7b7403551ea"
+    },
+    {
+      "path": "scripts/auth01/provider-login.mjs",
+      "sha256": "513752324f88fc6e3bbbae4327026ead2a45770521b067f696e329d00696c454"
+    },
+    {
+      "path": "scripts/auth01/target-pins.json",
+      "sha256": "c26d7e22949f0a6bcf90ad747455bbf4cd28bc7da1d654ff40a842cd790fa0f2"
+    },
+    {
+      "path": "tests/foundation/auth01-runner.test.ts",
+      "sha256": "5e4198042f7f567a3c81068d7fde04288a4e71e542b2a202d23211a249a5466f"
+    },
+    {
+      "path": "docs/09-delivery/AUTH01_PROVIDER_LOGIN_TASK.md",
+      "sha256": "ab107192dc5623facb569285ec6fac1489c3f6081ce55f592a7a8914dd08e4cd"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "sha256": "7544f37de345def33c35865be16b232cbaef956aadfd9ff209a97b9eae994783"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "sha256": "d021ab0eddf01c0f4edd78db486ae33b1a9c98b22a87b0504dde68f5652660b6"
+    },
+    {
+      "path": "audit/auth01/2026-12-20/summary.json",
+      "sha256": "85b9eed1534f01c5b09a70fa41fcb02a1f71219da95c840d0df6444e8a38fa3f"
+    },
+    {
+      "path": "audit/auth01/2026-12-20/unit-tests.txt",
+      "sha256": "0a2a1705511a62cf45f5b9a22972df0ccff9c4555bd65abe1a1298f219df57dd"
+    }
+  ]
+}
