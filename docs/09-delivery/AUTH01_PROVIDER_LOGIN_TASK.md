@@ -1,6 +1,6 @@
 # AUTH01-a — реальный вход, без публикации LMS API
 
-Дата:2026-12-12. Статус на2026-12-20: OWNER_APPROVED / USERS_OBSERVED / RUNNER_PREPARED / AUTH_TESTS_NOT_RUN.
+Дата:2026-12-12. Статус на2026-12-20: OWNER_APPROVED / LOGIN_AND_IDENTITY_PASS / NEGATIVE_CASE_FAILED / PARTIAL.
 
 Baseline [установлен](GH_PROVIDER_INSTALL_RESULT.md), последний reviewed commit0eac686. Состояние hosted target сегодня не перепроверялось; исторический catalog PASS не является текущим Auth/security PASS. Предыдущее разрешение явно исключало Auth users и API publication. Новый continuation разрешает подготовку следующего этапа, не трактуется как молчаливое снятие этих ограничений.
 
@@ -38,3 +38,7 @@ Owner ответил «да» на concrete2synthetic accounts/password login sc
 [Workflow](../../.github/workflows/verify.yml) запускает Auth job только через workflow_dispatch с exact reviewed SHA; push/PR выполняют лишь pure checks. Нужны secrets AUTH01_A_PASSWORD, AUTH01_B_PASSWORD, AUTH01_PUBLISHABLE_KEY и variable AUTH01_PROJECT_URL. Никаких service_role/management keys. До настройки secrets real Auth NOT_RUN. GitHub может требовать наличие workflow_dispatch на default branch; при отказе фиксировать blocker, не merge автоматически.
 
 Локально выполнены52pure tests, включая4новых сценария runner: успешный flow с cleanup, отказ при чужом UID, сетевые/HTTP/cleanup ошибки без утечки, отказ при неверной конфигурации. Это mock transport, не provider PASS. [Evidence](../../audit/auth01/2026-12-20/summary.json). MFA/session lifecycle/LMS RPC/RLS own-foreign/G1/Q14–Q17 OPEN. Следующий шаг: protected secrets, один manual run, фактический отчёт; AUTH01-b не начинать автоматически.
+
+## Actual live attempt2026-12-20
+
+[Latest result](AUTH01_LIVE_RESULT.md): A/B login и server identity PASS, cleanup204/204; WRONG_PASSWORD criterion FAIL с неклассифицированной причиной, missing/malformed bearer NOT_RUN. Общего Auth PASS нет. Secrets настроены по явному поручению владельца; повторов после ошибки нет. Предыдущие NOT_RUN/pending entries сохраняют историю этапов.

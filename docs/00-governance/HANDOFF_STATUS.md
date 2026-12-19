@@ -78,3 +78,7 @@ Login blocker снят, [read-only inventory](../../audit/gh-provider/2026-12-08
 ## AUTH01-a continuation — 2026-12-20
 
 [Task](../09-delivery/AUTH01_PROVIDER_LOGIN_TASK.md): owner-created synthetic A/B наблюдены в Dashboard, UID различаются. Dormant manual runner подготовлен,52pure tests PASS; secrets/manual execution pending. Real login/identity/negative/cleanup NOT_RUN. Никаких новых users/LMS fixtures/API exposure; G1/F/Q14–Q17 OPEN.
+
+## AUTH01-a actual runtime —2026-12-20
+
+[Result](../09-delivery/AUTH01_LIVE_RESULT.md): оба password login и server identity с pinned UID PASS200; newly issued sessions sign-out local PASS204/204. Общий PARTIAL/FAIL: WRONG_PASSWORD criterion failed, cause unknown; missing/malformed bearer NOT_RUN. Repeated live attempts не выполнялись.53pure tests/typecheck GitHub PASS; G1/F/Q14–Q17 OPEN. AUTH01-b не начат.

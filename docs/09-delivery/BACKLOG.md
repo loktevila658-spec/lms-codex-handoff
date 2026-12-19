@@ -279,3 +279,5 @@ B15-a1 — field/FK/state contract Participation/Attempt и Q15; a2 — transact
 Current hosted baseline: [001–005 installed/catalog checks PASS](GH_PROVIDER_INSTALL_RESULT.md), API/Auth integration NOT_STARTED. G1/F11 остаются OPEN; прежние install NOT_APPROVED строки отражают исторические подготовительные циклы.
 
 AUTH01-a2026-12-20: accounts A/B OBSERVED, [manual runner prepared](AUTH01_PROVIDER_LOGIN_TASK.md),52pure tests PASS. Protected credentials/manual dispatch pending; real provider login NOT_RUN. AUTH01-b и G1 ещё OPEN.
+
+AUTH01-a actual2026-12-20: [PARTIAL/FAIL](AUTH01_LIVE_RESULT.md). A/B real login+identity PASS, cleanup PASS; negative wrong-password criterion failed/unknown cause, remaining negative cases NOT_RUN. Next: safe diagnostics and failure investigation before another live attempt; AUTH01-b/G1 blocked by incomplete Auth acceptance.

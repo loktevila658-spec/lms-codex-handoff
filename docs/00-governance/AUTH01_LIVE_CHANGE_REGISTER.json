@@ -1,0 +1,30 @@
+{
+  "baseline_commit": "257336068888c2b661b8ce78c35da5d76338f083",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "audit/auth01/2026-12-20/live-attempt-01/provider-report.json",
+      "sha256": "2b2642ad92d9781601a6073c851c7ac7747aec58912f7ffb3fbbc74a7a69ee66"
+    },
+    {
+      "path": "audit/auth01/2026-12-20/live-attempt-01/summary.json",
+      "sha256": "4e168c9f01e58ec99071aa2837f9e9b798c38c4edbcf698cb8424f3320e62600"
+    },
+    {
+      "path": "docs/09-delivery/AUTH01_LIVE_RESULT.md",
+      "sha256": "565bf10dd36bbc11cc1c6d1c054d8f5c74b3ccb2dfd4884245572f567d960c0c"
+    },
+    {
+      "path": "docs/09-delivery/AUTH01_PROVIDER_LOGIN_TASK.md",
+      "sha256": "533dca3daec37f3e8c20c98fd1ac11d903d941207371884328f46bb97f97b72c"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "sha256": "054754f9a76078bb5bf7320b1ae89d8476128e8c6432bb7cd34c6818cd25b238"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "sha256": "48198671831363dfc47aec108414201bbaaf79741ce5ae4ef4e07ae2ac457f78"
+    }
+  ]
+}
