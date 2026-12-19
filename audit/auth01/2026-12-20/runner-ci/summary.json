@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "runner_commit": "dbe04f49562016b9299ecf62a0ac1723e0698bdf",
+  "push_ci": {
+    "run": 50552755982,
+    "status": "PASS"
+  },
+  "pr_ci": {
+    "run": 50552759929,
+    "status": "PASS",
+    "typecheck": "PASS",
+    "unit_tests": 52
+  },
+  "dispatch_guard": {
+    "run": 50552777688,
+    "github_conclusion": "failure",
+    "expected_result": "PASS_GUARD_REJECTED_INTENTIONALLY_WRONG_SHA",
+    "auth_step": "SKIPPED"
+  },
+  "configuration": {
+    "AUTH01_PROJECT_URL": "VARIABLE_SET",
+    "AUTH01_PUBLISHABLE_KEY": "SECRET_SET",
+    "AUTH01_A_PASSWORD": "MISSING",
+    "AUTH01_B_PASSWORD": "MISSING"
+  },
+  "real_auth": "NOT_RUN",
+  "note": "Follow-up removes local minimum password length rule; provider remains responsible for password policy. Distinct nonempty test passwords required."
+}
