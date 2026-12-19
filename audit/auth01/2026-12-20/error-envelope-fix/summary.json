@@ -1,0 +1,34 @@
+{
+  "baseline_commit": "99ee67c3d0954464f35fc262de9794f033d01f58",
+  "status": "OFFLINE_REPRODUCED_FIX_PREPARED",
+  "cause": "Runner expected versioned string code while requests without API version default to legacy numeric code plus error_code",
+  "prior_live_failure_exact_body": "UNAVAILABLE_NOT_RETROACTIVELY_PROVEN",
+  "sources": [
+    {
+      "url": "https://github.com/supabase/auth/blob/v2.199.0/internal/api/apierrors/apierrors.go",
+      "lines": "47\u201354",
+      "blob_sha": "adab1d39cc3fcb6e4a746f06ca91db6775491c03",
+      "content_sha256": "3bea6fc620bb5cb509032c6ce75f7a91b7b81a334c84240e4b5262797ddfb58b"
+    },
+    {
+      "url": "https://github.com/supabase/auth/blob/v2.199.0/internal/api/errors.go",
+      "lines": "76\u201389,151\u2013203",
+      "blob_sha": "2f815609822e2c7c9185f96b1459f15bd30e6bea",
+      "content_sha256": "6ad0ae78043485563410c6b0b502a16c97d405b10baaeb9b04bf1a82a4f091d7"
+    },
+    {
+      "url": "https://github.com/supabase/auth/blob/v2.199.0/internal/api/apiversions.go",
+      "lines": "7\u201328",
+      "blob_sha": "b5394a5fcbfa1b260dff47876e1d1e7b6d1178c8",
+      "content_sha256": "f1f057073235f83ec48fd4a4df4d8b39da38bc548b0b97cd12db133f32c10e86"
+    }
+  ],
+  "unit_tests": {
+    "pass": 56,
+    "fail": 0,
+    "transport": "MOCK"
+  },
+  "new_live_run": "NOT_RUN",
+  "compatibility": "Parse documented envelopes without changing API version, Auth config, secrets or acceptance status constraints",
+  "diagnostics": "HTTP status, fixed stage/format enums, allowlisted error code only; raw payload/messages excluded"
+}

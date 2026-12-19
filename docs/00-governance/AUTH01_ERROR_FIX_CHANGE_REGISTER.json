@@ -1,0 +1,26 @@
+{
+  "baseline_commit": "99ee67c3d0954464f35fc262de9794f033d01f58",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "scripts/auth01/provider-login.mjs",
+      "sha256": "3a665e802d3ecbe0815056627c677b0ad492fea2e7aa179cbc2faf4c790b396d"
+    },
+    {
+      "path": "tests/foundation/auth01-runner.test.ts",
+      "sha256": "57a4b44b624fca8cf93946c9d1eda80bdb517fb2cd7f1fa2b817fcf9096056cd"
+    },
+    {
+      "path": "docs/09-delivery/AUTH01_ERROR_COMPATIBILITY.md",
+      "sha256": "308683e72f0fdd417997de33c001c05af29a5670c68f9c331cb5da78fe25c0f0"
+    },
+    {
+      "path": "audit/auth01/2026-12-20/error-envelope-fix/summary.json",
+      "sha256": "cd54944d7c67b91ac5d2b74a398cc096ab59b7c0df673f9e6f984df135becf60"
+    },
+    {
+      "path": "audit/auth01/2026-12-20/error-envelope-fix/unit-tests.txt",
+      "sha256": "2e01a300c3e2f2667236cd4afa77122fdeb775937c4c1a10dcfc70fb387bc5fb"
+    }
+  ]
+}
