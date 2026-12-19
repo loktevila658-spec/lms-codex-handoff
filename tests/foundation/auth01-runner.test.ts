@@ -39,7 +39,15 @@ test('Network failures, unrelated HTTP errors and failed cleanup never pass or l
   }
 });
 test('Configuration blocks absent credentials, alternate destinations and privileged keys', () => {
-  for (const env of [{}, { AUTH01_PROJECT_URL: 'https://elsewhere.invalid' }, { AUTH01_PUBLISHABLE_KEY: 'sb_secret_forbidden' }, { AUTH01_A_PASSWORD: 'same-password', AUTH01_B_PASSWORD: 'same-password' }]) {
+  for (const env of [{}, { AUTH01_PROJECT_URL: 'https://elsewhere.invalid' }, { AUTH01_PUBLISHABLE_KEY: 'sb_secret_forbidden' }]) {
     assert.throws(() => readConfig(env), /AUTH01_CONFIG_BLOCKED/);
   }
+});
+
+test('Owner-approved shared synthetic password still checks each pinned identity separately', async () => {
+  const shared = { ...config, users: config.users.map(user => ({ ...user, password: 'synthetic-shared' })) };
+  const transport = fake(); const report = await runAuthProbe(shared, transport.request);
+  assert.equal(report.status, 'PASS');
+  assert.deepEqual(report.cases.slice(0, 4).map(item => item.id), ['LOGIN_A', 'IDENTITY_A', 'LOGIN_B', 'IDENTITY_B']);
+  assert.equal(report.cleanup.length, 2);
 });

@@ -9,3 +9,7 @@
 AUTH01_PROJECT_URL настроен как variable; ранее предоставленный publishable key сохранён как AUTH01_PUBLISHABLE_KEY secret. Management/service_role/password базы не используются. Остались AUTH01_A_PASSWORD и AUTH01_B_PASSWORD: владелец вводит соответствующие существующим тестовым accounts пароли только в GitHub Actions secrets. Не менять пароли/создавать users повторно; не отправлять их в чат.
 
 После ручной настройки: подтвердить только наличие имён secrets, dispatch exact reviewed SHA, записать7actual cases и cleanup каждой новой сессии. При любой ошибке STOP без retries/расширения доступа. No automatic AUTH01-b, merges, UI or deployment. G1/F/Q14–Q17 OPEN.
+
+## Credential setup2026-12-20
+
+Владелец явно разрешил сохранить предоставленный одинаковый test password в AUTH01_A_PASSWORD и AUTH01_B_PASSWORD. Оба GitHub secrets записаны без вывода значений; пароли в Supabase не менялись. Runner больше не требует различия паролей; independent pinned UID check обеих identities сохранён.53pure tests PASS, включая shared-password flow. [New evidence](../../audit/auth01/2026-12-20/credential-setup/summary.json); прежние NOT_RUN/pending entries — история. Real execution следующий отдельный manual run с reviewed SHA.

@@ -7,8 +7,7 @@ export function readConfig(env) {
   const origin = env.AUTH01_PROJECT_URL;
   if (typeof origin !== 'string' || !/^https:\/\/[a-z0-9]{20}\.supabase\.co$/.test(origin) || digest(origin) !== pins.origin ||
       !/^sb_publishable_[A-Za-z0-9_-]+$/.test(env.AUTH01_PUBLISHABLE_KEY ?? '') ||
-      !env.AUTH01_A_PASSWORD || !env.AUTH01_B_PASSWORD ||
-      env.AUTH01_A_PASSWORD === env.AUTH01_B_PASSWORD) throw new Error('AUTH01_CONFIG_BLOCKED');
+      !env.AUTH01_A_PASSWORD || !env.AUTH01_B_PASSWORD) throw new Error('AUTH01_CONFIG_BLOCKED');
   return { origin, key: env.AUTH01_PUBLISHABLE_KEY, users: ['A', 'B'].map(label => ({ label,
     email: `lms-auth01-${label.toLowerCase()}-20261212@tests.invalid`, password: env[`AUTH01_${label}_PASSWORD`], idHash: pins[label] })) };
 }

@@ -1,0 +1,17 @@
+{
+  "baseline_commit": "c9e8c22aa947b4470080f7e99574026fe4847d5e",
+  "date": "2026-12-20",
+  "owner_authorization": "Explicit shared password for two existing synthetic accounts, stored in GitHub Actions secrets",
+  "secrets": [
+    "AUTH01_A_PASSWORD",
+    "AUTH01_B_PASSWORD"
+  ],
+  "values": "NOT_RECORDED",
+  "passwords_changed_in_supabase": false,
+  "unit_tests": {
+    "pass": 53,
+    "fail": 0,
+    "transport": "MOCK"
+  },
+  "real_auth": "NOT_RUN"
+}
