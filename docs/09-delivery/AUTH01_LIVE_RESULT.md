@@ -1,5 +1,7 @@
 # AUTH01-a: частичный фактический результат2026-12-20
 
+Это история attempt01. Последний статус: [attempt02 PASS в provider-login scope](AUTH01_ERROR_COMPATIBILITY.md#actual-verification).
+
 [Manual run](https://github.com/loktevila658-spec/lms-codex-handoff/actions/runs/50553524644), exact runner257336068888c2b661b8ce78c35da5d76338f083. Общий результат **FAIL / PARTIAL**, не AUTH_PROVIDER_LOGIN_PASS. [Sanitized report](../../audit/auth01/2026-12-20/live-attempt-01/provider-report.json), [summary](../../audit/auth01/2026-12-20/live-attempt-01/summary.json).
 
 | Проверка | Actual |

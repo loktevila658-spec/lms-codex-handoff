@@ -281,3 +281,5 @@ Current hosted baseline: [001–005 installed/catalog checks PASS](GH_PROVIDER_I
 AUTH01-a2026-12-20: accounts A/B OBSERVED, [manual runner prepared](AUTH01_PROVIDER_LOGIN_TASK.md),52pure tests PASS. Protected credentials/manual dispatch pending; real provider login NOT_RUN. AUTH01-b и G1 ещё OPEN.
 
 AUTH01-a actual2026-12-20: [PARTIAL/FAIL](AUTH01_LIVE_RESULT.md). A/B real login+identity PASS, cleanup PASS; negative wrong-password criterion failed/unknown cause, remaining negative cases NOT_RUN. Next: safe diagnostics and failure investigation before another live attempt; AUTH01-b/G1 blocked by incomplete Auth acceptance.
+
+AUTH01-a final2026-12-20: [provider-login DONE](AUTH01_ERROR_COMPATIBILITY.md),7actual Auth cases и2local sign-outs PASS;56pure tests/typecheck PASS. Previous attempt01 FAIL retained; runner legacy-error compatibility corrected. Следующий отдельный этап AUTH01-b — минимальные synthetic LMS fixtures + restricted RPC exposure plan. Не выполнять автоматически; G1/MFA/session lifecycle/security/Q14–Q17 OPEN.

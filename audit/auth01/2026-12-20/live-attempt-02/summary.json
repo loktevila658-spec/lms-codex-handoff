@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-20",
+  "runner_commit": "316d3dc38bcf20c4bec0daad84453821b78984cd",
+  "workflow_run": 50554054593,
+  "status": "AUTH_PROVIDER_LOGIN_PASS_LIMITED_SCOPE",
+  "cases_passed": 7,
+  "cleanup_passed": 2,
+  "actual_error_format": "LEGACY",
+  "wrong_password": {
+    "status": 400,
+    "error_code": "invalid_credentials"
+  },
+  "missing_bearer": {
+    "status": 401,
+    "error_code": "no_authorization"
+  },
+  "malformed_bearer": {
+    "status": 403,
+    "error_code": "bad_jwt"
+  },
+  "diagnosis": "Legacy provider format confirmed after runner fix; previous exact response unavailable and remains historical FAIL",
+  "requests": {
+    "password_signins": 2,
+    "identity_checks": 2,
+    "wrong_password": 1,
+    "missing_bearer": 1,
+    "malformed_bearer": 1,
+    "local_signouts": 2,
+    "automatic_retries": 0
+  },
+  "ci": {
+    "tests": 56,
+    "typecheck": "PASS",
+    "push_run": 50553998212,
+    "pr_run": 50554002821
+  },
+  "credentials": "NO_VALUES_RECORDED",
+  "settings_changed": false,
+  "accounts_deleted": false,
+  "not_run": [
+    "MFA",
+    "refresh/expiry/revocation lifecycle",
+    "LMS RPC",
+    "own/foreign LMS RLS",
+    "G1",
+    "local infrastructure",
+    "UI/deploy"
+  ],
+  "still_open": [
+    "G1",
+    "security findings",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17"
+  ],
+  "next": "AUTH01-b plan; not started"
+}

@@ -1,6 +1,6 @@
 # AUTH01-a — реальный вход, без публикации LMS API
 
-Дата:2026-12-12. Статус на2026-12-20: OWNER_APPROVED / LOGIN_AND_IDENTITY_PASS / NEGATIVE_CASE_FAILED / PARTIAL.
+Дата:2026-12-12. Статус на2026-12-20: AUTH_PROVIDER_LOGIN_PASS_LIMITED_SCOPE.
 
 Baseline [установлен](GH_PROVIDER_INSTALL_RESULT.md), последний reviewed commit0eac686. Состояние hosted target сегодня не перепроверялось; исторический catalog PASS не является текущим Auth/security PASS. Предыдущее разрешение явно исключало Auth users и API publication. Новый continuation разрешает подготовку следующего этапа, не трактуется как молчаливое снятие этих ограничений.
 
@@ -42,3 +42,7 @@ Owner ответил «да» на concrete2synthetic accounts/password login sc
 ## Actual live attempt2026-12-20
 
 [Latest result](AUTH01_LIVE_RESULT.md): A/B login и server identity PASS, cleanup204/204; WRONG_PASSWORD criterion FAIL с неклассифицированной причиной, missing/malformed bearer NOT_RUN. Общего Auth PASS нет. Secrets настроены по явному поручению владельца; повторов после ошибки нет. Предыдущие NOT_RUN/pending entries сохраняют историю этапов.
+
+## Resolved negative-case blocker2026-12-20
+
+[Исправление и повторное исполнение](AUTH01_ERROR_COMPATIBILITY.md):7real Auth cases и cleanup обеих новых сессий PASS. Provider LEGACY error envelopes подтверждены; runner corrected, первая попытка/evidence сохранены. AUTH01-a DONE в provider-login scope; MFA/session lifecycle/LMS own-foreign/G1 не закрыты. AUTH01-b не начат.

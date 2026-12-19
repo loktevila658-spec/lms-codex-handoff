@@ -82,3 +82,7 @@ Login blocker снят, [read-only inventory](../../audit/gh-provider/2026-12-08
 ## AUTH01-a actual runtime —2026-12-20
 
 [Result](../09-delivery/AUTH01_LIVE_RESULT.md): оба password login и server identity с pinned UID PASS200; newly issued sessions sign-out local PASS204/204. Общий PARTIAL/FAIL: WRONG_PASSWORD criterion failed, cause unknown; missing/malformed bearer NOT_RUN. Repeated live attempts не выполнялись.53pure tests/typecheck GitHub PASS; G1/F/Q14–Q17 OPEN. AUTH01-b не начат.
+
+## AUTH01-a provider-login verified —2026-12-20
+
+[Final result](../09-delivery/AUTH01_ERROR_COMPATIBILITY.md): документированный legacy envelope раньше ошибочно отклонялся runner; normalization и safe diagnostics исправлены. Attempt02 exact316d3dc:7Auth cases PASS (A/B login+identity200, wrong password400/invalid_credentials, missing bearer401/no_authorization, malformed bearer403/bad_jwt), cleanup204/204.56pure tests/typecheck CI PASS. Предыдущий FAIL/evidence сохранены. AUTH_PROVIDER_LOGIN_PASS_LIMITED_SCOPE; MFA/session lifecycle/LMS RPC/RLS own-foreign/G1 NOT_RUN, F/security/Q14–Q17 OPEN. AUTH01-b не начат.

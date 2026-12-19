@@ -13,3 +13,7 @@ AUTH01_PROJECT_URL настроен как variable; ранее предоста
 ## Credential setup2026-12-20
 
 Владелец явно разрешил сохранить предоставленный одинаковый test password в AUTH01_A_PASSWORD и AUTH01_B_PASSWORD. Оба GitHub secrets записаны без вывода значений; пароли в Supabase не менялись. Runner больше не требует различия паролей; independent pinned UID check обеих identities сохранён.53pure tests PASS, включая shared-password flow. [New evidence](../../audit/auth01/2026-12-20/credential-setup/summary.json); прежние NOT_RUN/pending entries — история. Real execution следующий отдельный manual run с reviewed SHA.
+
+## Latest status2026-12-20
+
+[Error-envelope fix and attempt02](AUTH01_ERROR_COMPATIBILITY.md) завершили7real Auth cases + cleanup PASS;56pure tests/typecheck PASS. Ранее описанные pending/NOT_RUN entries — история. Provider-login scope DONE; G1/MFA/session lifecycle/LMS access и Q14–Q17 остаются OPEN.
