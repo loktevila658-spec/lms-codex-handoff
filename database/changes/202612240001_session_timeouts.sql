@@ -31,7 +31,8 @@ begin
  if v_session is not null then
   -- Seed from the provider's trusted start, NEVER from client timestamps or first visit time.
   insert into private.session_activity(session_id,user_id,last_seen_at)
-   select id,user_id,created_at from auth.sessions where id=v_session on conflict do nothing;
+   select s.id,s.user_id,s.created_at from auth.sessions s join identity.profiles p on p.id=s.user_id
+    where s.id=v_session and p.status='active' on conflict do nothing;
   select last_seen_at into v_seen from private.session_activity where session_id=v_session for update;
  end if;
  -- Recheck after the lock: concurrent requests cannot revive an expired session.

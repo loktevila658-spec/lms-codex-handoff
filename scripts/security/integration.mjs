@@ -37,6 +37,13 @@ try {
   users.push({ id, token: login.data.access_token });
  }
  const [a,b] = users;
+ phase='UNPROFILED_PROVIDER_USER';
+ const pendingPassword=randomUUID()+'aA1!';
+ assert.equal((await call('/auth/v1/admin/users',config.SERVICE_ROLE_KEY,{email:'pending@tests.invalid',password:pendingPassword,email_confirm:true})).status,200);
+ const pendingLogin=await call('/auth/v1/token?grant_type=password',config.ANON_KEY,{email:'pending@tests.invalid',password:pendingPassword});
+ assert.equal(pendingLogin.status,200);
+ const pendingContext=await rpc('security_context',pendingLogin.data.access_token);
+ assert.equal(pendingContext.status,200);assert.equal(pendingContext.data.allowed,false);pass(phase);
  phase = 'STUDENT_CONTEXT'; assert.equal((await rpc('security_context', a.token)).data.allowed, true); pass(phase);
  phase = 'MFA_ENROLL';
  const mfa = createMfaClient(origin, config.ANON_KEY);
