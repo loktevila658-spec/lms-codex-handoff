@@ -9,7 +9,7 @@ export function createMfaClient(origin: string, appKey: string, request: typeof 
   if (!response.ok) { await response.body?.cancel(); throw Error(`MFA_PROVIDER_HTTP_${response.status}`); }
   if (response.redirected || !response.headers.get('content-type')?.includes('application/json') || !response.body) throw Error('MFA_PROVIDER');
   const reader = response.body.getReader(); let length = 0; const chunks: Uint8Array[] = []; let oversized=false;
-  try { for (;;) { const { done, value } = await reader.read(); if (done) break; length += value.length; if (length > (path === '/auth/v1/factors' ? 262144 : 65536)) { oversized=true; throw Error(); } chunks.push(value); } }
+  try { for (;;) { const { done, value } = await reader.read(); if (done) break; length += value.length; if (length > (path === '/auth/v1/factors' ? 8388608 : 65536)) { oversized=true; throw Error(); } chunks.push(value); } }
   catch { await reader.cancel().catch(() => {}); throw Error(oversized ? 'MFA_RESPONSE_TOO_LARGE' : 'MFA_RESPONSE_STREAM'); } finally { reader.releaseLock(); }
   const bytes = new Uint8Array(length); let offset=0; for (const chunk of chunks) { bytes.set(chunk,offset); offset+=chunk.length; }
   let data: unknown; try { data=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)); } catch { throw Error('MFA_RESPONSE_JSON'); }
