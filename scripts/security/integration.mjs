@@ -1,0 +1,65 @@
+import { readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { randomUUID, createHmac } from 'node:crypto';
+import assert from 'node:assert/strict';
+if (process.env.GITHUB_ACTIONS !== 'true') throw Error('CI_ONLY');
+const config = JSON.parse(readFileSync(process.env.SECURITY_CI_STATUS, 'utf8'));
+const origin = config.API_URL;
+assert.match(origin, /^http:\/\/127\.0\.0\.1:\d+$/);
+const sql = text => execFileSync('docker', ['exec', '-i', process.env.SECURITY_CI_CONTAINER, 'psql', '-U', 'postgres', '-d', 'postgres', '-At', '-v', 'ON_ERROR_STOP=1'], { input: text, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] }).trim();
+const cases = [];
+function pass(id) { cases.push(id); console.log(JSON.stringify({ id, outcome: 'PASS' })); }
+async function call(path, token, body, schema) {
+ const response = await fetch(origin + path, { method: body === undefined ? 'GET' : 'POST', redirect: 'error', signal: AbortSignal.timeout(15000),
+  headers: { apikey: config.ANON_KEY, Authorization: `Bearer ${token}`, ...(schema ? { 'Content-Profile': schema, 'Accept-Profile': schema } : {}), 'Content-Type': 'application/json' }, ...(body !== undefined ? { body: JSON.stringify(body) } : {}) });
+ const raw = await response.text(); let data; try { data = JSON.parse(raw); } catch { data = null; }
+ return { status: response.status, data };
+}
+const rpc = (name, token, args = {}) => call('/rest/v1/rpc/' + name, token, args, 'api');
+function totp(secret) {
+ const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567'; let bits = '';
+ for (const c of secret.toUpperCase().replace(/=+$/, '')) bits += alphabet.indexOf(c).toString(2).padStart(5, '0');
+ const key = Buffer.from(bits.match(/.{8}/g).map(b => parseInt(b, 2)));
+ const counter = Buffer.alloc(8); counter.writeBigUInt64BE(BigInt(Math.floor(Date.now() / 30000)));
+ const mac = createHmac('sha1', key).update(counter).digest(); const offset = mac.at(-1) & 15;
+ return ((mac.readUInt32BE(offset) & 0x7fffffff) % 1000000).toString().padStart(6, '0');
+}
+let phase = 'CREATE_SYNTHETIC_USERS';
+try {
+ const users = [];
+ for (let i = 0; i < 2; i++) {
+  const email = `security-${i}@tests.invalid`, password = randomUUID() + 'aA1!';
+  const created = await call('/auth/v1/admin/users', config.SERVICE_ROLE_KEY, { email, password, email_confirm: true });
+  assert.equal(created.status, 200); const id = created.data.id; assert.match(id, /^[0-9a-f-]{36}$/);
+  sql(`insert into identity.profiles(id,first_name,last_name,status) values('${id}','Synthetic','Test','active');`);
+  const login = await call('/auth/v1/token?grant_type=password', config.ANON_KEY, { email, password }); assert.equal(login.status, 200);
+  users.push({ id, token: login.data.access_token });
+ }
+ const [a,b] = users;
+ phase = 'STUDENT_CONTEXT'; assert.equal((await rpc('security_context', a.token)).data.allowed, true); pass(phase);
+ phase = 'MFA_ENROLL';
+ const factor = await call('/auth/v1/factors', a.token, { factor_type: 'totp', friendly_name: 'Synthetic CI' }); assert.equal(factor.status, 200);
+ const challenge = await call(`/auth/v1/factors/${factor.data.id}/challenge`, a.token, {}); assert.equal(challenge.status, 200);
+ const verified = await call(`/auth/v1/factors/${factor.data.id}/verify`, a.token, { challenge_id: challenge.data.id, code: totp(factor.data.totp.secret) }); assert.equal(verified.status, 200);
+ const strong = verified.data.access_token; pass(phase);
+ phase = 'ROLES_AAL';
+ for (const role of ['super_admin','admin','director']) {
+  sql(`delete from identity.global_roles where user_id='${a.id}'; insert into identity.global_roles(user_id,role_code) values('${a.id}','${role}');`);
+  assert.equal((await rpc('security_context', a.token)).data.allowed, false);
+  assert.equal((await rpc('security_context', strong)).data.allowed, true);
+ }
+ pass(phase);
+ sql(`delete from identity.global_roles where user_id='${a.id}'; insert into identity.global_roles(user_id,role_code) values('${a.id}','super_admin');`);
+ phase = 'SUSPENSION_OLD_TOKEN';
+ assert.equal((await rpc('suspend_user', strong, { p_user: b.id })).status, 204);
+ assert.equal((await rpc('security_context', b.token)).data.allowed, false); pass(phase);
+ phase = 'REVOKE_OLD_TOKEN';
+ const claims = JSON.parse(Buffer.from(strong.split('.')[1], 'base64url').toString()); // Test only: never used as identity verification.
+ assert.equal((await rpc('revoke_session', strong, { p_session: claims.session_id })).status, 204);
+ assert.equal((await rpc('security_context', strong)).data.allowed, false); pass(phase);
+ phase = 'AUDIT_AND_CLOSED_TABLES';
+ assert.ok(Number(sql("select count(*) from system.audit_logs where action='security.access_denied'")) > 0);
+ assert.equal(sql("select count(*) from information_schema.role_table_grants where grantee in ('anon','authenticated') and table_schema in ('identity','academic','content','delivery','system','private')"), '0');
+ pass(phase);
+ console.log(JSON.stringify({ status: 'PASS', cases: cases.length }));
+} catch { console.log(JSON.stringify({ status: 'FAIL', phase })); process.exitCode = 1; }
