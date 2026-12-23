@@ -42,6 +42,33 @@ try {
  const challenge = await call(`/auth/v1/factors/${factor.data.id}/challenge`, a.token, {}); assert.equal(challenge.status, 200);
  const verified = await call(`/auth/v1/factors/${factor.data.id}/verify`, a.token, { challenge_id: challenge.data.id, code: totp(factor.data.totp.secret) }); assert.equal(verified.status, 200);
  const strong = verified.data.access_token; pass(phase);
+ const program=randomUUID(), own=randomUUID(), foreign=randomUUID(), sa=randomUUID(), sb=randomUUID();
+ const course=randomUUID(), otherCourse=randomUUID(), version=randomUUID(), otherVersion=randomUUID();
+ sql(`insert into academic.programs(id,code,title) values('${program}','ci','Synthetic');
+ insert into academic.groups(id,program_id,code,name,start_date,status,learning_mode) values
+ ('${own}','${program}','ci-own','Synthetic',current_date,'active','online'),('${foreign}','${program}','ci-other','Synthetic',current_date,'active','online');
+ insert into academic.students(id,profile_id,student_number,first_name,last_name) values ('${sa}','${a.id}','a','Synthetic','A'),('${sb}','${b.id}','b','Synthetic','B');
+ insert into academic.enrollments(student_id,group_id,status,enrolled_by) values ('${sa}','${own}','active','${a.id}'),('${sb}','${own}','active','${a.id}'),('${sb}','${foreign}','active','${a.id}');
+ insert into content.courses(id,code,title,created_by) values ('${course}','ci-own','Synthetic','${a.id}'),('${otherCourse}','ci-other','Synthetic','${a.id}');
+ insert into content.course_versions(id,course_id,version_number,title,created_by) values ('${version}','${course}',1,'Synthetic','${a.id}'),('${otherVersion}','${otherCourse}',1,'Synthetic','${a.id}');
+ insert into content.modules(course_version_id,title,position) values ('${version}','Synthetic',0),('${otherVersion}','Synthetic',0);`);
+ phase='STUDENT_OWN_FOREIGN';
+ assert.equal((await rpc('list_enrollments',a.token,{p_group:own})).data.length,1);
+ assert.equal((await rpc('list_enrollments',a.token,{p_group:foreign})).data.length,0); pass(phase);
+ phase='TEACHER_SCOPES';
+ sql(`insert into identity.group_roles(user_id,role_code,group_id) values('${a.id}','teacher','${own}');`);
+ assert.equal((await rpc('security_context',a.token)).data.allowed,false);
+ assert.equal((await rpc('list_enrollments',strong,{p_group:own})).data.length,2);
+ assert.equal((await rpc('list_enrollments',strong,{p_group:foreign})).data.length,0);
+ sql(`update identity.group_roles set expires_at=now()-interval '1 hour' where user_id='${a.id}';`);
+ assert.equal((await rpc('list_enrollments',strong,{p_group:own})).data.length,1);
+ sql(`delete from identity.group_roles where user_id='${a.id}';`); pass(phase);
+ phase='METHODOLOGIST_SCOPES';
+ sql(`insert into identity.course_roles(user_id,role_code,course_id) values('${a.id}','methodologist','${course}');`);
+ assert.equal((await rpc('security_context',a.token)).data.allowed,false);
+ assert.equal((await rpc('publish_course',strong,{p_version:otherVersion})).status,403);
+ assert.equal((await rpc('publish_course',strong,{p_version:version})).status,204);
+ sql(`delete from identity.course_roles where user_id='${a.id}';`); pass(phase);
  phase = 'ROLES_AAL';
  for (const role of ['super_admin','admin','director']) {
   sql(`delete from identity.global_roles where user_id='${a.id}'; insert into identity.global_roles(user_id,role_code) values('${a.id}','${role}');`);
