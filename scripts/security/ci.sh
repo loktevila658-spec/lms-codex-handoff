@@ -38,6 +38,7 @@ for original in sources/legacy-foundation/original/lms-db-v2/supabase/migrations
  docker exec -i "$SECURITY_CI_CONTAINER" psql -U postgres -d postgres -v ON_ERROR_STOP=1 < "$original" > /dev/null
 done
 docker exec -i "$SECURITY_CI_CONTAINER" psql -U postgres -d postgres -v ON_ERROR_STOP=1 < database/changes/202612200001_identity_security.sql > /dev/null
+docker exec -i "$SECURITY_CI_CONTAINER" psql -U postgres -d postgres -v ON_ERROR_STOP=1 < database/changes/202612240001_session_timeouts.sql > /dev/null
 docker exec "$SECURITY_CI_CONTAINER" psql -U postgres -d postgres -c "alter role authenticator set pgrst.db_schemas = 'api'; notify pgrst, 'reload config'; notify pgrst, 'reload schema'" >/dev/null
 sleep 2
 node scripts/security/integration.mjs

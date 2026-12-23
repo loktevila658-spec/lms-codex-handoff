@@ -80,6 +80,22 @@ try {
   assert.equal((await rpc('security_context', strong)).data.allowed, true);
  }
  pass(phase);
+ phase = 'SESSION_TIME_BOUNDARIES';
+ for (const [staff,absolute,idle] of [[true,'12 hours','30 minutes'],[false,'30 days','24 hours']]) {
+  assert.equal(sql(`select private.session_time_allowed(now()-interval '${absolute}',now(),${staff},now());`),'f');
+  assert.equal(sql(`select private.session_time_allowed(now()-interval '1 minute',now()-interval '${idle}',${staff},now());`),'f');
+  assert.equal(sql(`select private.session_time_allowed(now()-interval '${absolute}'+interval '1 microsecond',now(),${staff},now());`),'t');
+  assert.equal(sql(`select private.session_time_allowed(now()-interval '1 minute',now()-interval '${idle}'+interval '1 microsecond',${staff},now());`),'t');
+ }
+ pass(phase);
+ phase = 'STAFF_IDLE_NO_REVIVAL';
+ const sessionA = JSON.parse(Buffer.from(strong.split('.')[1],'base64url').toString()).session_id;
+ sql(`update private.session_activity set last_seen_at=now()-interval '31 minutes' where session_id='${sessionA}';`);
+ const denial = await Promise.all([rpc('security_context',strong),rpc('security_context',strong)]);
+ assert.ok(denial.every(result=>result.data.allowed===false));
+ assert.equal(sql(`select last_seen_at<now()-interval '30 minutes' from private.session_activity where session_id='${sessionA}';`),'t');
+ // Fixture repair only, not an application endpoint. Restore so unrelated tests can run.
+ sql(`update private.session_activity set last_seen_at=now() where session_id='${sessionA}';`); pass(phase);
  sql(`delete from identity.global_roles where user_id='${a.id}'; insert into identity.global_roles(user_id,role_code) values('${a.id}','super_admin');`);
  phase = 'SUSPENSION_OLD_TOKEN';
  assert.equal((await rpc('suspend_user', strong, { p_user: b.id })).status, 204);
