@@ -89,3 +89,6 @@ Login blocker снят, [read-only inventory](../../audit/gh-provider/2026-12-08
 
 ## Identity & Security2026-12-24
 [Execution](../09-delivery/IDENTITY_SECURITY_RESULT.md):9real ephemeral GitHub provider/DB cases PASS,63pure tests/typecheck PASS; TOTP/AAL, ownership/scopes, suspension/old JWT revoke and limited audit. Hosted changes NOT_RUN; mounted SSR pages/provider failure log ingestion/Q07/session policies incomplete. G1/F/security/Q14–17 remain OPEN. Administrative cabinet NOT_READY.
+
+## Сроки сессий2026-12-24
+[Result](../09-delivery/SESSION_TIMEOUT_RESULT.md): owner confirmed staff12h/30min/learner30d/24h. Additive SQL enforced;13real-provider/DB scenarios and63pure tests/typecheck PASS in GitHub. Hosted NOT_RUN, SSR/audit/Q07/G1 remain open.

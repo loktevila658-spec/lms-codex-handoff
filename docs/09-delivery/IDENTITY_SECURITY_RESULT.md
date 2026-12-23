@@ -23,3 +23,6 @@
 **Не завершено:** полноценные Next.js routes/cookies/CSRF/recovery flow, утверждение idle/absolute policy и MFA recovery/last-admin Q07, ingestion и полнота provider failed-login logs, полный CRUD/target-domain matrix, hosted применение и повторная проверка. Поэтому G1 и прежние security findings не закрыты. Код guard не выдаётся за существующий защищённый кабинет.
 
 Следующий необходимый шаг — закончить SSR integration и audit ingestion, согласовать Q07/session policy и проверить полный lifecycle. Административный кабинет/управление центром пока NOT_READY; его начинать после этих зависимостей. Этот отчёт фиксирует исполнение, не новый цикл проектирования.
+
+## Утверждённые сроки сессий
+[Session policy result](SESSION_TIMEOUT_RESULT.md): owner approved12h/30min staff and30d/24h learner; implemented/CI verified13cases+63tests. Прежняя пометка approved-session-policy outstanding — история. Q07 recovery/last-admin, SSR/audit integration и hosted acceptance остаются незавершёнными.

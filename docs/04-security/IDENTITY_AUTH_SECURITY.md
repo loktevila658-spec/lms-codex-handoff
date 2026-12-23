@@ -3,7 +3,7 @@
 Версия комплекта: 1.0 · 2026-12-05 · Полный документационный handoff; actual SQL, P решения и технические gates разделены.
 
 
-Все функциональные решения здесь P, основаны на S06. Supabase Auth управляет паролями, токенами и MFA. Собственная LMS управляет profile.status, scoped permissions и учебным доступом. `auth.users`, `auth.sessions`, `auth.audit_log_entries` — инфраструктура провайдера; не изменять напрямую и не выдавать браузеру.
+Функциональные решения здесь P на основе S06, кроме явно утверждённых ниже сроков сессий. Supabase Auth управляет паролями, токенами и MFA. Собственная LMS управляет profile.status, scoped permissions и учебным доступом. `auth.users`, `auth.sessions`, `auth.audit_log_entries` — инфраструктура провайдера; не изменять напрямую и не выдавать браузеру.
 
 ## 1. Приглашения и provisioning
 
@@ -30,8 +30,8 @@ JWT access token и refresh token имеют разный срок жизни. �
 | Политика | Student P | Staff P | Enforcement |
 |---|---|---|---|
 | Access JWT TTL | Общая настройка проекта, целевой 1h | Та же | Provider config, проверить фактическую |
-| Absolute application session | 30d | 12h | Trusted session created time + серверный gate |
-| Idle timeout | 24h | 30min | Server activity store, не client timestamp |
+| Absolute application session (owner approved2026-12-24) | 30d | 12h | Trusted session created time + серверный gate |
+| Idle timeout (owner approved2026-12-24) | 24h | 30min | Server activity store, не client timestamp |
 | MFA | По выбору | Required AAL2 | API/DB predicate |
 | Несколько устройств | Да | Да | Session registry |
 
@@ -72,3 +72,6 @@ Retention удаляет/анонимизирует по job с журналом
 ## Статус полного источника
 
 S12 содержит §§1–26 и отдельный поздний Identity/Auth/Security appendix. Он подтверждает полноту описанного target, но не прохождение Auth integration и не принятие всех session/retention proposals. security.auth_events/security_alerts/session_policies и optional known_devices/error_logs — расширения вне 63, как и P invitation/session_revocation store. Не создавать дополнительные таблицы по одному факту их упоминания; каждому нужен контракт/permission/retention и тест. Native audit с auth shim остаётся отдельным ограниченным evidence.
+
+## Ограниченное утверждение сроков2026-12-24
+Владелец ответил «Подтверждаю эти сроки»: staff absolute12h/idle30min, learner absolute30d/idle24h. Это утверждение только сроков, не всех P этой спецификации. Q07 MFA recovery/last-admin остаётся OPEN. Additive implementation: database/changes/202612240001_session_timeouts.sql. Hosted deployment пока NOT_RUN. Activity clock — DB clock_timestamp; absolute start — auth.sessions.created_at, refresh/first visit не сбрасывают начало. Server security_context сериализует touches по session row; denied/AAL1 privileged context не продлевает protected activity, expired session не оживает. Touch coalescing1min может завершать доступ до1min раньше idle threshold. Direct RPC обязан пройти live time predicate, но только security_context обновляет activity: BFF verifier должен вызываться на каждом protected request.

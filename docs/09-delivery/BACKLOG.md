@@ -285,3 +285,5 @@ AUTH01-a actual2026-12-20: [PARTIAL/FAIL](AUTH01_LIVE_RESULT.md). A/B real login
 AUTH01-a final2026-12-20: [provider-login DONE](AUTH01_ERROR_COMPATIBILITY.md),7actual Auth cases и2local sign-outs PASS;56pure tests/typecheck PASS. Previous attempt01 FAIL retained; runner legacy-error compatibility corrected. Следующий отдельный этап AUTH01-b — минимальные synthetic LMS fixtures + restricted RPC exposure plan. Не выполнять автоматически; G1/MFA/session lifecycle/security/Q14–Q17 OPEN.
 
 Identity & Security2026-12-24: [IMPLEMENTED_CI_VERIFIED / MODULE_PARTIAL](IDENTITY_SECURITY_RESULT.md),9provider/DB cases and63pure tests/typecheck PASS. SSR integration/audit ingestion/Q07/session policy remain; administrative cabinet NOT_READY. No hosted migration applied.
+
+Session timeouts2026-12-24: [OWNER_APPROVED / IMPLEMENTED_CI_PASS](SESSION_TIMEOUT_RESULT.md),13integration/63pure tests/typecheck PASS. Scope только сроки; Q07 recovery/last-admin OPEN, SSR/audit/hosted acceptance pending, административный кабинет пока NOT_READY.
