@@ -6,7 +6,8 @@ export function createMfaClient(origin: string, appKey: string, request: typeof 
  async function post(path: string, token: string, body: unknown, api = false): Promise<Record<string, unknown>> {
   const response = await request(origin + path, { method: 'POST', redirect: 'error', cache: 'no-store', credentials: 'omit', signal: AbortSignal.timeout(15000),
    headers: { apikey: appKey, Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', ...(api ? { 'Content-Profile': 'api' } : {}) }, body: JSON.stringify(body) }).catch(() => { throw Error('MFA_PROVIDER'); });
-  if (!response.ok || response.redirected || !response.headers.get('content-type')?.includes('application/json') || !response.body) throw Error('MFA_PROVIDER');
+  if (!response.ok) { await response.body?.cancel(); throw Error(`MFA_PROVIDER_HTTP_${response.status}`); }
+  if (response.redirected || !response.headers.get('content-type')?.includes('application/json') || !response.body) throw Error('MFA_PROVIDER');
   const reader = response.body.getReader(); let length = 0; const chunks: Uint8Array[] = [];
   try { for (;;) { const { done, value } = await reader.read(); if (done) break; length += value.length; if (length > 65536) throw Error('MFA_RESPONSE'); chunks.push(value); } }
   catch { await reader.cancel().catch(() => {}); throw Error('MFA_RESPONSE'); } finally { reader.releaseLock(); }

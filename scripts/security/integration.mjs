@@ -41,7 +41,9 @@ try {
  phase = 'MFA_ENROLL';
  const mfa = createMfaClient(origin, config.ANON_KEY);
  const factor = {data: await mfa.enroll(a.token)};
+ phase = 'MFA_CHALLENGE';
  const challenge = {data: await mfa.challenge(a.token, factor.data.id)};
+ phase = 'MFA_VERIFY';
  const verified = {data: await mfa.verify(a.token, factor.data.id, challenge.data.id, totp(factor.data.totp.secret))};
  const strong = verified.data.access_token; pass(phase);
  const program=randomUUID(), own=randomUUID(), foreign=randomUUID(), sa=randomUUID(), sb=randomUUID();
@@ -91,4 +93,4 @@ try {
  assert.equal(sql("select count(*) from information_schema.role_table_grants where grantee in ('anon','authenticated') and table_schema in ('identity','academic','content','delivery','system','private')"), '0');
  pass(phase);
  console.log(JSON.stringify({ status: 'PASS', cases: cases.length }));
-} catch { console.log(JSON.stringify({ status: 'FAIL', phase })); process.exitCode = 1; }
+} catch (error) { const reason = /^MFA_[A-Z_0-9]+$/.test(error.message) ? error.message : 'ASSERTION_OR_PROVIDER_FAILURE'; console.log(JSON.stringify({ status: 'FAIL', phase, reason })); process.exitCode = 1; }
