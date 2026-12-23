@@ -15,3 +15,10 @@ test('MFA transport failures do not expose credentials or response messages', as
  const client=createMfaClient('https://synthetic.invalid','synthetic',async () => { throw Error('PRIVATE_TOKEN'); });
  await assert.rejects(client.enroll('synthetic'), error => error instanceof Error && error.message==='MFA_PROVIDER');
 });
+test('Enrollment accepts bounded QR payloads and still rejects oversized responses', async () => {
+ for (const size of [100000, 300000]) {
+  const client=createMfaClient('https://synthetic.invalid','synthetic',async url => String(url).includes('/rpc/') ? Response.json({allowed:true}) : Response.json({id:'synthetic',totp:{qr_code:'x'.repeat(size)}}));
+  if(size<262144) assert.equal((await client.enroll('synthetic')).id,'synthetic');
+  else await assert.rejects(client.enroll('synthetic'),/MFA_RESPONSE/);
+ }
+});
