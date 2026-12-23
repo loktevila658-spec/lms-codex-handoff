@@ -42,3 +42,6 @@ Peak free disk120MiB, after task-only scratch cleanup 557056000bytes. Docker ima
 ## Hosted runtime metadata observation — 2026-12-08
 
 Разрешённый [SQL preflight](../09-delivery/GH_PROVIDER_CATALOG_RESULT.md) подтвердил server_version17.12, session/executor postgres, transaction_read_only=on. UI17.12.0.002 — provisioned build label, не mismatch. Extensions: pg_stat_statements1.11,pgcrypto1.3,plpgsql1.0,supabase_vault0.3.2,uuid-ossp1.1. Это metadata lock observation; migrations/Auth/JWT/MFA/session/RLS/security/G1 не проверены. PostgREST17.1/Auth2.199.0 остаются UI/health observations, image digests/gateway version UNKNOWN.
+
+## Security CI2026-12-24
+CLI3.5.0 Linux amd64 archive SHA256 bde26c74b368a8f564e931fd2094c1549405ed62e047e42238eb8e38a9fa869c checked in GitHub; never installed on Mac. Supabase PG image17.12.0.006 ID sha256:cf266688908652a830fdfa3937d7a42777a34643f0432525976ff5ea2b1c20c1. Auth/rest image digests NOT_RECORDED. [Evidence](../../audit/identity-security/2026-12-24/summary.json).

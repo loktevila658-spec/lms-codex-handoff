@@ -86,3 +86,6 @@ Login blocker снят, [read-only inventory](../../audit/gh-provider/2026-12-08
 ## AUTH01-a provider-login verified —2026-12-20
 
 [Final result](../09-delivery/AUTH01_ERROR_COMPATIBILITY.md): документированный legacy envelope раньше ошибочно отклонялся runner; normalization и safe diagnostics исправлены. Attempt02 exact316d3dc:7Auth cases PASS (A/B login+identity200, wrong password400/invalid_credentials, missing bearer401/no_authorization, malformed bearer403/bad_jwt), cleanup204/204.56pure tests/typecheck CI PASS. Предыдущий FAIL/evidence сохранены. AUTH_PROVIDER_LOGIN_PASS_LIMITED_SCOPE; MFA/session lifecycle/LMS RPC/RLS own-foreign/G1 NOT_RUN, F/security/Q14–Q17 OPEN. AUTH01-b не начат.
+
+## Identity & Security2026-12-24
+[Execution](../09-delivery/IDENTITY_SECURITY_RESULT.md):9real ephemeral GitHub provider/DB cases PASS,63pure tests/typecheck PASS; TOTP/AAL, ownership/scopes, suspension/old JWT revoke and limited audit. Hosted changes NOT_RUN; mounted SSR pages/provider failure log ingestion/Q07/session policies incomplete. G1/F/security/Q14–17 remain OPEN. Administrative cabinet NOT_READY.

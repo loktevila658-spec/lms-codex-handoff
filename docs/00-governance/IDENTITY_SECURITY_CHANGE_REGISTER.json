@@ -1,0 +1,62 @@
+{
+  "baseline_commit": "71fc3f1295a89ad26ca1108738a2f38bd8ea0e6e",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": ".github/workflows/verify.yml",
+      "sha256": "5a552899cf607ff6107b8771d0e8ce4e767a74b62efa367e91cfabbf93a7fc42"
+    },
+    {
+      "path": "audit/identity-security/2026-12-24/summary.json",
+      "sha256": "3b1276092a9588abf3510b3ccbea672f234a156db0cbf2ed00395be8aab83327"
+    },
+    {
+      "path": "audit/identity-security/2026-12-24/unit-tests.txt",
+      "sha256": "087077517ea4381e94cd183288998b6b80c97ef7a645e513f2f4fd7a1bf6cd23"
+    },
+    {
+      "path": "database/changes/202612200001_identity_security.sql",
+      "sha256": "b718445f78f981619ca6dd427d9954118299e1698406b680934abe56d695e464"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "sha256": "064c18639bfca67afe9fad8b8f7f288b53f7d596d6be2fd24808c19ab79b9742"
+    },
+    {
+      "path": "docs/07-operations/TOOLCHAIN_LOCK.md",
+      "sha256": "fecd772845a49f3f31f106bdb0307a4a7ed8a9d406b8eb46626890591a525953"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "sha256": "ae2fd9a875176d1b3e7f7901c6dc93923058d08031bd87ddeb57ab369884805f"
+    },
+    {
+      "path": "docs/09-delivery/IDENTITY_SECURITY_RESULT.md",
+      "sha256": "96e4f46a862dc3147e89f77669c5c8dc77e526d12c27ea3d118145ba32ca50c8"
+    },
+    {
+      "path": "scripts/security/ci.sh",
+      "sha256": "86e043c12455b91913de5196c696d7ca071115a1547c3b4830361908286e9317"
+    },
+    {
+      "path": "scripts/security/integration.mjs",
+      "sha256": "1f6c2012d9b54f6100cad6a7d6c957dbc6d37abccef43301ceb89736f06c3da2"
+    },
+    {
+      "path": "src/foundation/mfa-client.ts",
+      "sha256": "abff6b0f367c39eb8ddf23216e418a902c9b02ec2954a8e984042ac231d65460"
+    },
+    {
+      "path": "src/foundation/security-boundary.ts",
+      "sha256": "9d23c71fd946ac56efaa67092e7513bc2a07268d32bc6c8aedfb7696da9578d8"
+    },
+    {
+      "path": "tests/foundation/mfa-client.test.ts",
+      "sha256": "3288c665d69396bdbafcec3cf8e3655a956d9298958f48036e9ceeec0af1bee0"
+    },
+    {
+      "path": "tests/foundation/security-boundary.test.ts",
+      "sha256": "729b00b24bff96bfc9c189d61d0e58f71b894dc4c417aa9b881e08dc88edb726"
+    }
+  ]
+}
