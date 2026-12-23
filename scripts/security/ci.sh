@@ -13,7 +13,7 @@ project_id = "lms-security-ci"
 [api]
 enabled = true
 port = 54321
-schemas = ["api"]
+schemas = ["public"]
 extra_search_path = ["extensions"]
 [db]
 port = 54322
@@ -38,6 +38,7 @@ for original in sources/legacy-foundation/original/lms-db-v2/supabase/migrations
  docker exec -i "$SECURITY_CI_CONTAINER" psql -U postgres -d postgres -v ON_ERROR_STOP=1 < "$original" > /dev/null
 done
 docker exec -i "$SECURITY_CI_CONTAINER" psql -U postgres -d postgres -v ON_ERROR_STOP=1 < database/changes/202612200001_identity_security.sql > /dev/null
-docker exec "$SECURITY_CI_CONTAINER" psql -U postgres -d postgres -c "notify pgrst, 'reload schema'" >/dev/null
+docker exec "$SECURITY_CI_CONTAINER" psql -U postgres -d postgres -c "alter role authenticator set pgrst.db_schemas = 'api'; notify pgrst, 'reload config'; notify pgrst, 'reload schema'" >/dev/null
+sleep 2
 node scripts/security/integration.mjs
 docker inspect "$SECURITY_CI_CONTAINER" --format '{{.Config.Image}} {{.Image}}'
