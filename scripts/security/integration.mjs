@@ -1,3 +1,4 @@
+import { createMfaClient } from '../../src/foundation/mfa-client.ts';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { randomUUID, createHmac } from 'node:crypto';
@@ -38,9 +39,10 @@ try {
  const [a,b] = users;
  phase = 'STUDENT_CONTEXT'; assert.equal((await rpc('security_context', a.token)).data.allowed, true); pass(phase);
  phase = 'MFA_ENROLL';
- const factor = await call('/auth/v1/factors', a.token, { factor_type: 'totp', friendly_name: 'Synthetic CI' }); assert.equal(factor.status, 200);
- const challenge = await call(`/auth/v1/factors/${factor.data.id}/challenge`, a.token, {}); assert.equal(challenge.status, 200);
- const verified = await call(`/auth/v1/factors/${factor.data.id}/verify`, a.token, { challenge_id: challenge.data.id, code: totp(factor.data.totp.secret) }); assert.equal(verified.status, 200);
+ const mfa = createMfaClient(origin, config.ANON_KEY);
+ const factor = {data: await mfa.enroll(a.token)};
+ const challenge = {data: await mfa.challenge(a.token, factor.data.id)};
+ const verified = {data: await mfa.verify(a.token, factor.data.id, challenge.data.id, totp(factor.data.totp.secret))};
  const strong = verified.data.access_token; pass(phase);
  const program=randomUUID(), own=randomUUID(), foreign=randomUUID(), sa=randomUUID(), sb=randomUUID();
  const course=randomUUID(), otherCourse=randomUUID(), version=randomUUID(), otherVersion=randomUUID();
