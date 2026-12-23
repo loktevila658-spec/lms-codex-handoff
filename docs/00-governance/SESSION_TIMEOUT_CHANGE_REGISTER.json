@@ -1,0 +1,50 @@
+{
+  "baseline_commit": "cbbcd2f38aa5f19fbac0a17c109e8ac2b4482a52",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "audit/identity-security/2026-12-24/session-timeouts/summary.json",
+      "sha256": "8345faf53d559f7a873767c564060f18390aa59bbbff8e1ef69b49d0110ca53e"
+    },
+    {
+      "path": "audit/identity-security/2026-12-24/session-timeouts/unit-tests.txt",
+      "sha256": "b0ef3973ea61c269a6cc5c4130c2c896114d7e17c48036334ff42438c875108f"
+    },
+    {
+      "path": "database/changes/202612240001_session_timeouts.sql",
+      "sha256": "98becfebae84557e09aae2b721fcd0e7353ad6fc244a1a917db257f14eb36c94"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "sha256": "fe212c52570bf8bfd352b72d4e9e82355f0bd6a747e9aa322dd6c212eff892bc"
+    },
+    {
+      "path": "docs/02-architecture/adr/ADR-004.md",
+      "sha256": "69324d2b8ea2885df45b6c8c220ab28884116d1220cb7c3ba302f28dd0e67cd0"
+    },
+    {
+      "path": "docs/04-security/IDENTITY_AUTH_SECURITY.md",
+      "sha256": "eeb4a1fb9038b3b1eee384c9da7545bcd1e9d4da4f55490f3c66099476072982"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "sha256": "253ef0845da99412ca26e314a832aa49ecc0dc13aae3c0f7fc2732ef0251bd09"
+    },
+    {
+      "path": "docs/09-delivery/IDENTITY_SECURITY_RESULT.md",
+      "sha256": "d2a518601a854aa5d918ae732652e84fa08759e7dedc38568734f0a2cc01876a"
+    },
+    {
+      "path": "docs/09-delivery/SESSION_TIMEOUT_RESULT.md",
+      "sha256": "f358c8fb7ed8bed4503ea699f47bb415047d0d99a26fa67c7bae1e7e06e08a92"
+    },
+    {
+      "path": "scripts/security/ci.sh",
+      "sha256": "119c770fd3ad219ce302fc48c1a0bd685ef7c289c31d78fe06253265a003bdd3"
+    },
+    {
+      "path": "scripts/security/integration.mjs",
+      "sha256": "aa9aa40ee4efda1050d8d0278bcec4ccfb6866a04446678879a7b9fc3c7453eb"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "FAIL",
+  "cases": [
+    {
+      "id": "LOGIN_A",
+      "outcome": "PASS",
+      "status": 200
+    },
+    {
+      "id": "IDENTITY_A",
+      "outcome": "PASS",
+      "status": 200
+    },
+    {
+      "id": "LOGIN_B",
+      "outcome": "PASS",
+      "status": 200
+    },
+    {
+      "id": "IDENTITY_B",
+      "outcome": "PASS",
+      "status": 200
+    },
+    {
+      "id": "WRONG_PASSWORD",
+      "outcome": "FAIL",
+      "reason": "AUTH01_CHECK_FAILED"
+    }
+  ],
+  "cleanup": [
+    {
+      "label": "A",
+      "outcome": "PASS",
+      "status": 204
+    },
+    {
+      "label": "B",
+      "outcome": "PASS",
+      "status": 204
+    }
+  ]
+}

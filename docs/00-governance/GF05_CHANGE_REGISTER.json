@@ -1,0 +1,96 @@
+{
+  "kind": "PRE_CI_LOCAL_CHECKS",
+  "cycle": "GF05",
+  "date": "2026-12-08",
+  "baseline_commit": "3861c01edaac9b4e0a9f3706e4d49e6697c753a9",
+  "dependency": "GF04 draft PR3 unmerged; PR base feat/gf04-read-service",
+  "local_unit_tests": {
+    "tests": 48,
+    "pass": 48,
+    "fail": 0,
+    "new_GF05_tests": 11,
+    "runner": "existing Node24.15.0"
+  },
+  "original114paths": "PRESERVED",
+  "protected_payload_count": 125,
+  "protected_payload_bytes": "UNCHANGED",
+  "provider_health": "Auth200/GoTruev2.199.0; gateway404 REACHABLE; isolated test ownership PENDING",
+  "CI": "NOT_RUN_AT_COMMIT_PREPARATION; exact runs tracked separately",
+  "Q14_Q17": "OPEN",
+  "NOT_RUN": [
+    "local server/DB/Docker/Supabase",
+    "local dependency install/typecheck",
+    "SQL/migrations/candidates",
+    "authenticated RPC/SQL/Auth JWT/MFA/session/RLS/security/G1",
+    "UI/production/deploy"
+  ],
+  "scope": "dormant HTTP adapter; limited live gateway/Auth health only; no RPC/SQL/authenticated-user checks",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "README.md",
+      "change": "MODIFIED",
+      "sha256": "d339871bfde6ecbfad3a78c9303bee16266e35bdf77ed0a02f44a80dcd51f9ae"
+    },
+    {
+      "path": "audit/gf05/2026-12-08/provider-health.json",
+      "change": "ADDED",
+      "sha256": "9397ec497b65980a661f422179c311ac9a97c0503c2ea8e1ad7824d5b8f1eb39"
+    },
+    {
+      "path": "audit/gf05/2026-12-08/summary.json",
+      "change": "ADDED",
+      "sha256": "0781e6dded5d75a7f7f06a4eba7456ca4907d80673ee5656a86e03fe256f539f"
+    },
+    {
+      "path": "audit/gf05/2026-12-08/unit-tests.tap",
+      "change": "ADDED",
+      "sha256": "22c4b3357ef198cda5b557da70faddccbbe73a7d8c9ca350741b87435276f17c"
+    },
+    {
+      "path": "docs/00-governance/CHANGELOG.md",
+      "change": "MODIFIED",
+      "sha256": "e4a4e293061e0f4195fadb8d167b1a2cd4635e13862925844e1b30cb35353977"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "change": "MODIFIED",
+      "sha256": "7879b6342b9bc9c53d8a8ae089e983f5fa0f9073e0df8ce5d7c70193b67c5ed2"
+    },
+    {
+      "path": "docs/05-backend/BASELINE_TARGET_CONTRACT.md",
+      "change": "MODIFIED",
+      "sha256": "f7af1b26b3c09cfa6c53f05d7217bc0e4b9bdab36ade8539000f90dd932e413c"
+    },
+    {
+      "path": "docs/07-operations/HOSTING_HANDOFF.md",
+      "change": "MODIFIED",
+      "sha256": "7ea5d958e094534e4ccab91e52931ee1d282a5f3132dcbf436078a5888b29462"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "change": "MODIFIED",
+      "sha256": "a88281afed8f73c8260cf7a41769b75605f7a59edfd883dad62d8477f00973c3"
+    },
+    {
+      "path": "docs/09-delivery/GF05_SUPABASE_READ_ADAPTER.md",
+      "change": "ADDED",
+      "sha256": "8a105969a01964da72c0204d1577c7bfaed73aedc050ffdd964ee7bbf6c164f8"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_INTAKE.md",
+      "change": "ADDED",
+      "sha256": "8a703adbd387d8768a707c0c48487a204bb052310b6796f44a2c98921dc5354a"
+    },
+    {
+      "path": "src/foundation/supabase-read-port.ts",
+      "change": "ADDED",
+      "sha256": "f6edf0c0803805734b41e21368c0c11d7a34660229af0c7b9f23c3415eed5d82"
+    },
+    {
+      "path": "tests/foundation/supabase-read-port.test.ts",
+      "change": "ADDED",
+      "sha256": "62bf219757cecd133750145b88e77d91c17d80cf22235cb065c8673a6ca454fc"
+    }
+  ]
+}

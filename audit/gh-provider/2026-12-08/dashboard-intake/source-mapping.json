@@ -1,0 +1,45 @@
+{
+  "status": "HASH_VERIFIED_NOT_EXECUTED",
+  "files": [
+    {
+      "order": 1,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000100_foundation.sql",
+      "bytes": 600,
+      "sha256": "75bdbbb4653d185beee95cbe54952761276c3df61422497155111855ff95fbd9",
+      "runtime": "NOT_RUN",
+      "target": "existing source path; no active migration copy created"
+    },
+    {
+      "order": 2,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000200_identity.sql",
+      "bytes": 2868,
+      "sha256": "19eeac4282ede13a51731f372d42ced90d86ac3952f61783f484f5aca7315125",
+      "runtime": "NOT_RUN",
+      "target": "existing source path; no active migration copy created"
+    },
+    {
+      "order": 3,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000300_academic_content.sql",
+      "bytes": 9573,
+      "sha256": "7725ccd9361bdc5b060b8f7e439aafab0adf28bd110426326a27404daf7d6c47",
+      "runtime": "NOT_RUN",
+      "target": "existing source path; no active migration copy created"
+    },
+    {
+      "order": 4,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000400_delivery.sql",
+      "bytes": 2834,
+      "sha256": "6f14fd48f4639880b46e830198a301930ebb65f956f2ababb8201604b116dd10",
+      "runtime": "NOT_RUN",
+      "target": "existing source path; no active migration copy created"
+    },
+    {
+      "order": 5,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000500_security_api.sql",
+      "bytes": 5459,
+      "sha256": "fa9c5dc649e5e16d3c99e47b9dab13154fe0bf6fb06fc4b789563636ee6f4a85",
+      "runtime": "NOT_RUN",
+      "target": "existing source path; no active migration copy created"
+    }
+  ]
+}

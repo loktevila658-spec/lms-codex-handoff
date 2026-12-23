@@ -1,0 +1,22 @@
+{
+  "baseline_commit": "dbe04f49562016b9299ecf62a0ac1723e0698bdf",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "scripts/auth01/provider-login.mjs",
+      "sha256": "d3e1dec3a48843c8628c147a081a9160662c828d0f6d542ea03a8d5547864eb8"
+    },
+    {
+      "path": "docs/09-delivery/AUTH01_PROVIDER_LOGIN_TASK.md",
+      "sha256": "6a26badaf369c94372d6123e3588ad7c910771a0612b760733d875b60bbecbbc"
+    },
+    {
+      "path": "docs/09-delivery/AUTH01_RUNNER_RESULT.md",
+      "sha256": "628a8b1716d4098469810424762adaaa7ee6f5df1542348e8a34923cb1714166"
+    },
+    {
+      "path": "audit/auth01/2026-12-20/runner-ci/summary.json",
+      "sha256": "b2f9bd81062ec3037711f2c682ce92875ba444754ea08f62308d9906d4269719"
+    }
+  ]
+}

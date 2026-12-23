@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-24",
+  "status": "SESSION_POLICY_CI_PASS_LIMITED_SCOPE",
+  "approval": "Owner explicitly confirmed staff12h/30min and learner30d/24h",
+  "commit": "447c13cb438c673a623ae823814286cc4ecfb738",
+  "run": 51453752024,
+  "integration": [
+    {
+      "id": "UNPROFILED_PROVIDER_USER",
+      "outcome": "PASS"
+    },
+    {
+      "id": "STUDENT_CONTEXT",
+      "outcome": "PASS"
+    },
+    {
+      "id": "MFA_VERIFY",
+      "outcome": "PASS"
+    },
+    {
+      "id": "STUDENT_OWN_FOREIGN",
+      "outcome": "PASS"
+    },
+    {
+      "id": "TEACHER_SCOPES",
+      "outcome": "PASS"
+    },
+    {
+      "id": "METHODOLOGIST_SCOPES",
+      "outcome": "PASS"
+    },
+    {
+      "id": "ROLES_AAL",
+      "outcome": "PASS"
+    },
+    {
+      "id": "SESSION_TIME_BOUNDARIES",
+      "outcome": "PASS"
+    },
+    {
+      "id": "STAFF_IDLE_NO_REVIVAL",
+      "outcome": "PASS"
+    },
+    {
+      "id": "LEARNER_IDLE_NO_REVIVAL",
+      "outcome": "PASS"
+    },
+    {
+      "id": "SUSPENSION_OLD_TOKEN",
+      "outcome": "PASS"
+    },
+    {
+      "id": "REVOKE_OLD_TOKEN",
+      "outcome": "PASS"
+    },
+    {
+      "id": "AUDIT_AND_CLOSED_TABLES",
+      "outcome": "PASS"
+    }
+  ],
+  "pure_tests": 63,
+  "typecheck": "PASS",
+  "absolute_boundaries": "DB immutable predicate with fixed timestamps; no wall-clock30day wait",
+  "idle_runtime": "Real provider JWT plus backdated private activity fixture, concurrent staff requests both denied, no touch after denial",
+  "auth_internal_writes": false,
+  "not_run": [
+    "hosted application",
+    "mounted SSR routes",
+    "clock/store outage suite",
+    "MFA recovery",
+    "provider failed-login ingestion"
+  ],
+  "still_open": [
+    "Q07",
+    "G1",
+    "remaining security findings"
+  ],
+  "mac_infrastructure": "NOT_RUN"
+}

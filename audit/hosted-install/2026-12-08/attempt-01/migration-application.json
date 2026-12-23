@@ -1,0 +1,69 @@
+{
+  "channel": "Dashboard SQL Editor, test project/main/Primary database/postgres",
+  "sources": "original files unmodified; no active migration copies",
+  "status": "PARTIAL_BLOCKED_DASHBOARD_ACCESS",
+  "files": [
+    {
+      "order": 1,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000100_foundation.sql",
+      "bytes": 600,
+      "sha256": "75bdbbb4653d185beee95cbe54952761276c3df61422497155111855ff95fbd9",
+      "runtime": "NOT_RUN",
+      "status": "APPLIED_UI_SUCCESS",
+      "run_clicks": 1,
+      "editor_copy_back_sha256": "75bdbbb4653d185beee95cbe54952761276c3df61422497155111855ff95fbd9",
+      "source_bytes_preserved": true,
+      "observation": "Verified exact600byte source; one Run; UI Success. No rows returned. Source COMMIT included."
+    },
+    {
+      "order": 2,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000200_identity.sql",
+      "bytes": 2868,
+      "sha256": "19eeac4282ede13a51731f372d42ced90d86ac3952f61783f484f5aca7315125",
+      "runtime": "NOT_RUN",
+      "status": "RUN_REQUESTED_UI_CONFIRMATION_SHOWN_EXECUTION_UNCONFIRMED",
+      "run_clicks": 1,
+      "editor_copy_back_sha256": "19eeac4282ede13a51731f372d42ced90d86ac3952f61783f484f5aca7315125",
+      "source_bytes_preserved": true,
+      "observation": "Verified exact2868byte source; one Run opened Potential issue detected / tables without RLS. Attempt to select Run without RLS failed with stale node; next state was organization page. No SQL completion/commit observed. No retries."
+    },
+    {
+      "order": 3,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000300_academic_content.sql",
+      "bytes": 9573,
+      "sha256": "7725ccd9361bdc5b060b8f7e439aafab0adf28bd110426326a27404daf7d6c47",
+      "runtime": "NOT_RUN",
+      "status": "NOT_RUN",
+      "run_clicks": 0,
+      "editor_copy_back_sha256": null,
+      "source_bytes_preserved": true,
+      "observation": "No paste/Run; original source hash checked locally only."
+    },
+    {
+      "order": 4,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000400_delivery.sql",
+      "bytes": 2834,
+      "sha256": "6f14fd48f4639880b46e830198a301930ebb65f956f2ababb8201604b116dd10",
+      "runtime": "NOT_RUN",
+      "status": "NOT_RUN",
+      "run_clicks": 0,
+      "editor_copy_back_sha256": null,
+      "source_bytes_preserved": true,
+      "observation": "No paste/Run; original source hash checked locally only."
+    },
+    {
+      "order": 5,
+      "path": "sources/legacy-foundation/original/lms-db-v2/supabase/migrations/20261205000500_security_api.sql",
+      "bytes": 5459,
+      "sha256": "fa9c5dc649e5e16d3c99e47b9dab13154fe0bf6fb06fc4b789563636ee6f4a85",
+      "runtime": "NOT_RUN",
+      "status": "NOT_RUN",
+      "run_clicks": 0,
+      "editor_copy_back_sha256": null,
+      "source_bytes_preserved": true,
+      "observation": "No paste/Run; original source hash checked locally only."
+    }
+  ],
+  "warning_context": "Original002 creates tables before original005 enables RLS; original001 closes internal schema usage and automatic table exposure was saved OFF. UI Run and enable RLS would alter source and was not chosen. Run without RLS click did not complete; no confirmation replay after access loss.",
+  "recovery": "No reset/drop/replay001. Reconcile actual catalog after restoring Dashboard access; determine002 committed state before continuing remaining authorized files. Each file has its own BEGIN/COMMIT."
+}

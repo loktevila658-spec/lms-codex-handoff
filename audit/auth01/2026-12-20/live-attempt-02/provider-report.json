@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "id": "LOGIN_A",
+      "outcome": "PASS",
+      "status": 200
+    },
+    {
+      "id": "IDENTITY_A",
+      "outcome": "PASS",
+      "status": 200
+    },
+    {
+      "id": "LOGIN_B",
+      "outcome": "PASS",
+      "status": 200
+    },
+    {
+      "id": "IDENTITY_B",
+      "outcome": "PASS",
+      "status": 200
+    },
+    {
+      "id": "WRONG_PASSWORD",
+      "outcome": "PASS",
+      "status": 400,
+      "errorCode": "invalid_credentials",
+      "format": "LEGACY"
+    },
+    {
+      "id": "MISSING_BEARER",
+      "outcome": "PASS",
+      "status": 401,
+      "errorCode": "no_authorization",
+      "format": "LEGACY"
+    },
+    {
+      "id": "MALFORMED_BEARER",
+      "outcome": "PASS",
+      "status": 403,
+      "errorCode": "bad_jwt",
+      "format": "LEGACY"
+    }
+  ],
+  "cleanup": [
+    {
+      "label": "A",
+      "outcome": "PASS",
+      "status": 204
+    },
+    {
+      "label": "B",
+      "outcome": "PASS",
+      "status": 204
+    }
+  ]
+}

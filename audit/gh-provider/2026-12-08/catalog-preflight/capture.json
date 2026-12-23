@@ -1,0 +1,24 @@
+{
+  "method": "SQL Editor result export; one CSV row with JSON catalog cell",
+  "raw_export_sha256": "57a7e4dc719b30d01a30e47e22446d83cb3884a465e13ba51590484d5490697f",
+  "raw_export_bytes": 14989,
+  "decoded_json_sha256": "bcfccd4c4b28ad7b68f49b67c762ddec83b0e81214b971e5688df2620cb167fd",
+  "decoded_sections": {
+    "roles": 6,
+    "runtime": 1,
+    "schemas": 8,
+    "functions": 1,
+    "relations": 0,
+    "extensions": 5,
+    "default_acl": 24,
+    "event_triggers": 7
+  },
+  "normalization": "JSON indentation and key order as exported; no fields added/removed",
+  "execution_scope": "metadata only; one BEGIN READ ONLY transaction ending ROLLBACK; no schema/user/settings changes",
+  "source_query_reference": "../dashboard-intake/catalog-preflight.NOT_RUN.sql",
+  "adaptation": "Same eight SELECT projections/filters/orderings combined as one jsonb_build_object row for UI capture; no added catalog fields/function bodies",
+  "UI_row_limit": 100,
+  "result_rows": 1,
+  "editor_save": "NOT_USED; unsaved query; server audit/query history may record execution",
+  "sensitive_data": "Only internal DB roles/ACL/schema/extension metadata; no user/Auth rows/keys/emails/account ref"
+}

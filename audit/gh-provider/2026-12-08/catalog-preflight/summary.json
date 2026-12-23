@@ -1,0 +1,65 @@
+{
+  "cycle": "GH-PROVIDER-b read-only catalog preflight",
+  "date": "2026-12-08",
+  "owner_approval": "User continued immediately after explicit request to execute prepared read-only SQL; migrations/settings excluded",
+  "status": "METADATA_PREFLIGHT_PASS_WITH_BEHAVIOR_LIMITS",
+  "executions": 1,
+  "execution_channel": "Supabase Dashboard SQL Editor / Primary database / Run as postgres",
+  "query_sha256": "610774267a60e27ea6800f937cd2a61adab5f1ad08735c39a36d2fa8d33c3f84",
+  "input_verification": "editor copied back byte-for-byte before Run;2999chars; single JSON row packaging of original8SELECTs",
+  "runtime": {
+    "session_role": "postgres",
+    "executor_role": "postgres",
+    "server_version": "17.12",
+    "transaction_read_only": "on"
+  },
+  "section_counts": {
+    "roles": 6,
+    "runtime": 1,
+    "schemas": 8,
+    "functions": 1,
+    "relations": 0,
+    "extensions": 5,
+    "default_acl": 24,
+    "event_triggers": 7
+  },
+  "LMS_schemas": "NONE among returned schemas",
+  "application_public_relations": "NONE within queried r/p/v/m/f/S relation kinds",
+  "schema_filter_limit": "NOT LIKE 'pg_%' excludes all pg-prefixed names including UI-visible pgbouncer;8SQL schemas vs9UI schemas is explained, not drift",
+  "postgres_role": "NOSUPERUSER/BYPASSRLS/CREATEDB/CREATEROLE/LOGIN",
+  "existing_helper": {
+    "name": "public.rls_auto_enable()",
+    "owner": "postgres",
+    "security_definer": true,
+    "search_path": "pg_catalog",
+    "acl_includes_PUBLIC_EXECUTE": true,
+    "definition": "NOT_READ"
+  },
+  "event_hook": {
+    "name": "ensure_rls",
+    "state": "O (enabled in origin/local mode)",
+    "event": "ddl_command_end",
+    "tags": [
+      "CREATE TABLE",
+      "CREATE TABLE AS",
+      "SELECT INTO"
+    ],
+    "function": "public.rls_auto_enable",
+    "behavior": "NOT_EXECUTED/definition NOT_READ"
+  },
+  "ACL_observation": "24explicit default ACL entries; postgres additions in public/storage grant client roles privileges; these schema-specific entries do not prove grants in future LMS schemas",
+  "transaction_end": "terminal ROLLBACK in verified batch; UI returned one successful row; no separate session-state query",
+  "DDL_DML_settings": "NOT_RUN",
+  "remote_business_state_changes": "NONE; platform may record SQL execution history",
+  "old_evidence": "PRESERVED",
+  "Q14_Q17_G1_security": "OPEN",
+  "NOT_RUN": [
+    "function bodies/ensure_rls behavior",
+    "role membership expansion/effective inherited privilege matrix",
+    "live anon/authenticated RPC/JWT/MFA/session/RLS/security/G1",
+    "original migrations/structure.sql/seed/candidates/auth shim",
+    "settings/default ACL changes/role changes/API exposure/users",
+    "production/deploy/local server infrastructure"
+  ],
+  "next": "Concrete conditional baseline task prepared; owner/settings/install approval still required"
+}

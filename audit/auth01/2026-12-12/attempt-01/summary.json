@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "status": "OWNER_APPROVED_AWAITING_MANUAL_PASSWORD_ENTRY",
+  "owner_scope": "Create exactly2synthetic Auth accounts; test password login/invalid inputs; no mail/LMS roles/API publication",
+  "project": "Exact owner-confirmed endpoint matched; concrete identifiers omitted",
+  "observed_form": {
+    "path": "Auth/Users/Add user/Create new user",
+    "auto_confirm": true,
+    "notice": "A confirmation email will not be sent when creating a user via this form.",
+    "password_entry": "NOT_PERFORMED by agent",
+    "create_user_submit": "NOT_PERFORMED"
+  },
+  "user_list": "No users rows, estimated10counter; unchanged after Refresh; actual account count UNKNOWN, no no-users claim",
+  "prepared_A": "lms-auth01-a-20261212@tests.invalid",
+  "planned_B": "lms-auth01-b-20261212@tests.invalid",
+  "NOT_RUN": [
+    "user creation",
+    "provider acceptance of .invalid",
+    "password login/negative tests/server identity verification/sign-out",
+    "Actions credentials/runner setup",
+    "SQL/LMS roles/RPC/API publication/G1/MFA/session/RLS/security"
+  ],
+  "old_evidence": "PRESERVED",
+  "secrets_recorded": false
+}

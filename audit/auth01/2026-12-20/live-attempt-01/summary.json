@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-20",
+  "runner_commit": "257336068888c2b661b8ce78c35da5d76338f083",
+  "workflow_run": 50553524644,
+  "status": "PARTIAL_FAIL_NOT_AUTH_PROVIDER_LOGIN_PASS",
+  "successful_cases": [
+    "LOGIN_A_HTTP_200",
+    "IDENTITY_A_HTTP_200_PINNED_UID",
+    "LOGIN_B_HTTP_200",
+    "IDENTITY_B_HTTP_200_PINNED_UID"
+  ],
+  "failed_case": {
+    "id": "WRONG_PASSWORD",
+    "classification": "CHECK_FAILED_CAUSE_UNDETERMINED",
+    "http_status": "NOT_RECORDED",
+    "note": "Could be provider/transport/response parsing/denial classification; report does not distinguish. Do not infer invalid-password acceptance or provider vulnerability."
+  },
+  "not_run": [
+    "MISSING_BEARER",
+    "MALFORMED_BEARER",
+    "MFA",
+    "refresh/expiry/revocation lifecycle",
+    "LMS RPC",
+    "own/foreign LMS RLS",
+    "G1"
+  ],
+  "cleanup": {
+    "A": "PASS_HTTP_204_LOCAL_SCOPE",
+    "B": "PASS_HTTP_204_LOCAL_SCOPE",
+    "immediate_access_jwt_revocation": "NOT_PROVEN"
+  },
+  "retries": 0,
+  "accounts_deleted": false,
+  "supabase_password_changes": false,
+  "github_ci": {
+    "unit_tests": 53,
+    "typecheck": "PASS",
+    "push_run": 50553518360,
+    "pr_run": 50553522473
+  },
+  "secrets": "Only GitHub Actions secrets; no values in evidence",
+  "next": "Prepare safe status/allowlisted error-code diagnostics; investigate failure before separately scoped new live attempt",
+  "open": [
+    "G1",
+    "security findings",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17"
+  ]
+}

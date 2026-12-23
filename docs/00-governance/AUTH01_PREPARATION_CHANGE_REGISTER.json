@@ -1,0 +1,25 @@
+{
+  "baseline_commit": "0eac686cc604972175301035f2cb7373ad4c23af",
+  "protected_files_unchanged": 145,
+  "relative_links_checked": 37,
+  "runtime": "NOT_RUN",
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "audit/auth01/2026-12-12/summary.json",
+      "sha256": "77af483d6c1a4dcddc3fdad1648deefd81484a30bbecab31f23f5d02c5902b11"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "sha256": "e87020f6bf8f83dfddde72f56d0005e38064e198858edb2be50e0ea50b27e879"
+    },
+    {
+      "path": "docs/09-delivery/AUTH01_PROVIDER_LOGIN_TASK.md",
+      "sha256": "0a64f12afe445d573aa5578cbb503cd219bc8c9f41c17d2eb6c4ca98072f2df5"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "sha256": "082d6395e640ad204b14297d6fdb395e5a4d907b9f1e12df538c0e39c640731f"
+    }
+  ]
+}

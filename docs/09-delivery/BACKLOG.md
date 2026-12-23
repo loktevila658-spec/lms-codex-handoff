@@ -13,7 +13,9 @@
 | GF02 | IMPLEMENTED: [actual RPC typed contracts/guards](GF02_RPC_CONTRACTS.md);15unit PASS, CI outcome отдельно; no executor/provider |
 | GF03 | IMPLEMENTED: [read-only DTO projections](GF03_READ_DTOS.md);26unit PASS, CI separately; stacked on GF02, no merge/provider |
 | GF04 | IMPLEMENTED: [provider-neutral read service](GF04_READ_SERVICE.md);37unit PASS, CI separately; no provider/Auth adapter |
-| GH-PROVIDER | NOT_STARTED: выбрать isolated hosting test environment и пройти исходные DB/Auth/security gates; no local server infrastructure |
+| GF05 | IMPLEMENTED: [Supabase read adapter](GF05_SUPABASE_READ_ADAPTER.md);48unit PASS, CI separately; RPC integration NOT_RUN |
+| GH-PROVIDER | [Baseline installed/catalog PASS](GH_PROVIDER_INSTALL_RESULT.md); real Auth/JWT/MFA/session/G1 OPEN |
+| AUTH01-a | [Provider login verified](AUTH01_ERROR_COMPATIBILITY.md):7cases+cleanup PASS, limited scope |
 
 ## Текущее состояние и следующий готовый цикл
 
@@ -273,3 +275,15 @@
 ## Порядок новых M2 подзадач (после G2, не выполнять сейчас)
 
 B15-a1 — field/FK/state contract Participation/Attempt и Q15; a2 — transactional start с limit/concurrent-active denial. B15-b1 — official Submission snapshot и Q16; b2 — file bindings/context и retry. B15-c1 — Result/feedback/rubric bounds; c2 — GradeRevision same-participation/reason. B15-d1 — publish/visibility; d2 — GradebookEntry selection с chosen grading_policy/Q17; d3 — learner/teacher UI. Все после соответствующих migrations/security tests, без code runner. Automation implementation по canonical source, а не historical system.outbox.
+
+Current hosted baseline: [001–005 installed/catalog checks PASS](GH_PROVIDER_INSTALL_RESULT.md), API/Auth integration NOT_STARTED. G1/F11 остаются OPEN; прежние install NOT_APPROVED строки отражают исторические подготовительные циклы.
+
+AUTH01-a2026-12-20: accounts A/B OBSERVED, [manual runner prepared](AUTH01_PROVIDER_LOGIN_TASK.md),52pure tests PASS. Protected credentials/manual dispatch pending; real provider login NOT_RUN. AUTH01-b и G1 ещё OPEN.
+
+AUTH01-a actual2026-12-20: [PARTIAL/FAIL](AUTH01_LIVE_RESULT.md). A/B real login+identity PASS, cleanup PASS; negative wrong-password criterion failed/unknown cause, remaining negative cases NOT_RUN. Next: safe diagnostics and failure investigation before another live attempt; AUTH01-b/G1 blocked by incomplete Auth acceptance.
+
+AUTH01-a final2026-12-20: [provider-login DONE](AUTH01_ERROR_COMPATIBILITY.md),7actual Auth cases и2local sign-outs PASS;56pure tests/typecheck PASS. Previous attempt01 FAIL retained; runner legacy-error compatibility corrected. Следующий отдельный этап AUTH01-b — минимальные synthetic LMS fixtures + restricted RPC exposure plan. Не выполнять автоматически; G1/MFA/session lifecycle/security/Q14–Q17 OPEN.
+
+Identity & Security2026-12-24: [IMPLEMENTED_CI_VERIFIED / MODULE_PARTIAL](IDENTITY_SECURITY_RESULT.md),9provider/DB cases and63pure tests/typecheck PASS. SSR integration/audit ingestion/Q07/session policy remain; administrative cabinet NOT_READY. No hosted migration applied.
+
+Session timeouts2026-12-24: [OWNER_APPROVED / IMPLEMENTED_CI_PASS](SESSION_TIMEOUT_RESULT.md),13integration/63pure tests/typecheck PASS. Scope только сроки; Q07 recovery/last-admin OPEN, SSR/audit/hosted acceptance pending, административный кабинет пока NOT_READY.

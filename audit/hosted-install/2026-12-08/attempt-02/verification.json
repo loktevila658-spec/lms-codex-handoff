@@ -1,0 +1,191 @@
+{
+  "capture": "Transcribed from SQL Editor successful verification JSON cell; Download CSV initiated but file not available in inspected Downloads prefix; not presented as raw export",
+  "readonly": "on",
+  "tables": 26,
+  "columns": 162,
+  "constraints": 130,
+  "indexes": 55,
+  "triggers": 7,
+  "policies": 0,
+  "rls_enabled": 26,
+  "force_rls": 0,
+  "table_owners": [
+    "postgres"
+  ],
+  "client_table_privileges": 0,
+  "roles": 5,
+  "permissions": 8,
+  "role_permissions": 23,
+  "profile_auth_FK": 1,
+  "functions": [
+    {
+      "schema": "api",
+      "name": "enroll_student",
+      "args": "p_student uuid, p_group uuid",
+      "owner": "postgres",
+      "definer": true,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,authenticated=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": true
+    },
+    {
+      "schema": "api",
+      "name": "list_enrollments",
+      "args": "p_group uuid",
+      "owner": "postgres",
+      "definer": true,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,authenticated=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": true
+    },
+    {
+      "schema": "api",
+      "name": "my_course_runs",
+      "args": "",
+      "owner": "postgres",
+      "definer": true,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,authenticated=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": true
+    },
+    {
+      "schema": "api",
+      "name": "my_profile",
+      "args": "",
+      "owner": "postgres",
+      "definer": true,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,authenticated=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": true
+    },
+    {
+      "schema": "api",
+      "name": "publish_course",
+      "args": "p_version uuid",
+      "owner": "postgres",
+      "definer": true,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,authenticated=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": true
+    },
+    {
+      "schema": "private",
+      "name": "active_user",
+      "args": "",
+      "owner": "postgres",
+      "definer": true,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": false
+    },
+    {
+      "schema": "private",
+      "name": "course_permission",
+      "args": "p_permission text, p_course uuid",
+      "owner": "postgres",
+      "definer": true,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": false
+    },
+    {
+      "schema": "private",
+      "name": "global_permission",
+      "args": "p_permission text",
+      "owner": "postgres",
+      "definer": true,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": false
+    },
+    {
+      "schema": "private",
+      "name": "group_permission",
+      "args": "p_permission text, p_group uuid",
+      "owner": "postgres",
+      "definer": true,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": false
+    },
+    {
+      "schema": "private",
+      "name": "guard_content_child",
+      "args": "",
+      "owner": "postgres",
+      "definer": false,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": false
+    },
+    {
+      "schema": "private",
+      "name": "guard_run",
+      "args": "",
+      "owner": "postgres",
+      "definer": false,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": false
+    },
+    {
+      "schema": "private",
+      "name": "guard_version",
+      "args": "",
+      "owner": "postgres",
+      "definer": false,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": false
+    },
+    {
+      "schema": "private",
+      "name": "touch",
+      "args": "",
+      "owner": "postgres",
+      "definer": false,
+      "search_path": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": false
+    }
+  ]
+}

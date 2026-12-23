@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-24",
+  "status": "IMPLEMENTED_CI_VERIFIED_PARTIAL_MODULE",
+  "commit": "a03deecbb2f27080b7ce25ec3678253595143fdd",
+  "ci_run": 51452220981,
+  "pure_tests": 63,
+  "typecheck": "PASS",
+  "real_provider_cases": [
+    {
+      "id": "STUDENT_CONTEXT",
+      "outcome": "PASS"
+    },
+    {
+      "id": "MFA_VERIFY",
+      "outcome": "PASS"
+    },
+    {
+      "id": "STUDENT_OWN_FOREIGN",
+      "outcome": "PASS"
+    },
+    {
+      "id": "TEACHER_SCOPES",
+      "outcome": "PASS"
+    },
+    {
+      "id": "METHODOLOGIST_SCOPES",
+      "outcome": "PASS"
+    },
+    {
+      "id": "ROLES_AAL",
+      "outcome": "PASS"
+    },
+    {
+      "id": "SUSPENSION_OLD_TOKEN",
+      "outcome": "PASS"
+    },
+    {
+      "id": "REVOKE_OLD_TOKEN",
+      "outcome": "PASS"
+    },
+    {
+      "id": "AUDIT_AND_CLOSED_TABLES",
+      "outcome": "PASS"
+    }
+  ],
+  "cli": {
+    "version": "3.5.0",
+    "linux_archive_sha256": "bde26c74b368a8f564e931fd2094c1549405ed62e047e42238eb8e38a9fa869c"
+  },
+  "postgres": {
+    "image": "public.ecr.aws/supabase/postgres:17.12.0.006",
+    "image_id": "sha256:cf266688908652a830fdfa3937d7a42777a34643f0432525976ff5ea2b1c20c1"
+  },
+  "environment": "EPHEMERAL_GITHUB_RUNNER_ONLY",
+  "mac_servers": "NOT_RUN",
+  "hosted_test_project_changes": "NOT_RUN",
+  "not_complete": [
+    "mounted Next.js pages/API integration",
+    "MFA recovery and Q07 last-admin policy",
+    "approved idle/absolute session policy",
+    "provider failed-login log ingestion and completeness",
+    "comprehensive CRUD and all 63 target tables access matrix"
+  ],
+  "still_open": [
+    "G1",
+    "F02 hosted acceptance",
+    "F03 idle/absolute/lifecycle",
+    "F13 provisioning/log ingestion",
+    "Q07",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17"
+  ],
+  "cleanup": "Project-scoped supabase stop trap executed; stop result not separately asserted. GitHub runner disposable. No Mac resources created."
+}

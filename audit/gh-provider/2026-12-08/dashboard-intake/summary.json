@@ -1,0 +1,148 @@
+{
+  "cycle": "GH-PROVIDER-a resumed dashboard intake",
+  "date": "2026-12-08",
+  "timezone": "Europe/Moscow",
+  "method": "read-only Supabase Dashboard controls; no SQL editor execution/API data reads",
+  "identity": "exact endpoint/project reference matched user-supplied test project; concrete identifiers omitted from public repo",
+  "owner_authorization": "test-only without working data; read-only settings/structure",
+  "status": "READ_ONLY_DASHBOARD_INVENTORY_COMPLETED_WITH_CATALOG_LIMITS",
+  "observations": [
+    {
+      "surface": "Project Overview",
+      "facts": {
+        "branch": "main",
+        "status": "Healthy",
+        "region": "eu-west-1 / West EU (Ireland)",
+        "compute": "Nano",
+        "github_repository": "No repository connected",
+        "last_migration": "No migrations",
+        "last_backup": "No backups",
+        "branches": "No branches"
+      }
+    },
+    {
+      "surface": "Table Editor schema selector",
+      "schemas": [
+        "auth",
+        "extensions",
+        "graphql",
+        "graphql_public",
+        "pgbouncer",
+        "public",
+        "realtime",
+        "storage",
+        "vault"
+      ],
+      "limits": "UI-visible schema list; not a full SQL catalog or proof of zero rows in system schemas"
+    },
+    {
+      "surface": "Table Editor / public",
+      "tables_or_views": "No tables or views"
+    },
+    {
+      "surface": "Database Migrations",
+      "display": "Run your first migration; no recorded migrations shown",
+      "limits": "does not prove absence of all manual DDL"
+    },
+    {
+      "surface": "Settings / General / Service versions",
+      "versions": {
+        "Auth": "2.199.0",
+        "PostgREST": "17.1",
+        "Postgres": "17.12.0.002"
+      },
+      "limits": "UI-reported provisioned versions; not SELECT version()/runtime query, not image digests"
+    },
+    {
+      "surface": "Settings / Infrastructure",
+      "facts": {
+        "compute": "Nano",
+        "nano_selected": true,
+        "replicas": "No read replicas",
+        "scaling": "Only available on Pro Plan and above; Upgrade to Pro",
+        "plan": "Free-like infrastructure observed; organization subscription page NOT_INSPECTED"
+      },
+      "limits": "no paid resources created; billing not modified"
+    },
+    {
+      "surface": "Data API / Overview",
+      "enabled": true
+    },
+    {
+      "surface": "Data API / Settings",
+      "facts": {
+        "exposed_schemas": [
+          "graphql_public",
+          "public"
+        ],
+        "schema_count_display": "2 of 2 schemas exposed",
+        "exposed_tables": "No tables available",
+        "exposed_functions": [
+          "public.rls_auto_enable"
+        ],
+        "function_count_display": "1 of 1 functions exposed",
+        "automatically_expose_new_tables": true,
+        "extra_search_path": [
+          "public",
+          "extensions"
+        ],
+        "max_rows": 1000,
+        "pool_size": "unset/automatic UI field"
+      },
+      "limits": "no checkboxes/switches changed; Save remained disabled"
+    },
+    {
+      "surface": "Database / Settings",
+      "facts": {
+        "enforce_ssl_on_incoming_connections": false,
+        "network_restrictions": "database can be accessed by all IP addresses",
+        "pool_size": 15,
+        "max_client_connections": 200,
+        "log_connections": false,
+        "log_disconnections": false
+      },
+      "limits": "configuration observation, no plaintext connection or exploit attempted"
+    }
+  ],
+  "findings": [
+    {
+      "id": "HP01",
+      "status": "OPEN",
+      "fact": "LMS schemas/api not visible; public empty but existing public.rls_auto_enable is exposed; do not call target wholly blank or remove platform function"
+    },
+    {
+      "id": "HP02",
+      "status": "OPEN",
+      "fact": "Current exposed schemas and automatic table privileges differ from intended api-only/deny-by-default; review before schema writes"
+    },
+    {
+      "id": "HP03",
+      "status": "OPEN",
+      "fact": "Direct DB SSL enforcement off and IP restrictions absent; not proof of API TLS failure; policy review before external DB connections"
+    },
+    {
+      "id": "HP04",
+      "status": "OPEN",
+      "fact": "Migration owner/default ACL/event trigger behavior not established without catalog inspection; UI account Owner is not DB function owner"
+    },
+    {
+      "id": "HP05",
+      "status": "OPEN",
+      "fact": "Observed PostgREST17.1 differs from GF05 implementation reference docs16; actual wire compatibility NOT_RUN"
+    }
+  ],
+  "changed_remote_state": false,
+  "SQL": "NOT_RUN",
+  "new_unit_tests": "NOT_ADDED (documentation/read-only UI cycle)",
+  "previous_48_unit_tests": "not rerun locally; prior evidence preserved; CI separately",
+  "NOT_RUN": [
+    "full catalog/owners/grants/default ACL/event trigger definitions",
+    "Auth user records/JWT/MFA/session/RLS/security/G1",
+    "SQL/migrations/original structure.sql/seed/candidates/auth shim",
+    "real adapter RPC/table queries",
+    "DB direct connection/provisioning/production/deploy/local server infrastructure",
+    "organization billing/subscription details",
+    "container image digests/gateway version"
+  ],
+  "Q14_Q17": "OPEN"
+}

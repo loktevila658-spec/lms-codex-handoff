@@ -1,0 +1,50 @@
+{
+  "cycle": "GH-PROVIDER-a",
+  "date": "2026-12-08",
+  "baseline_commit": "58eb503b0acc85f41ed461204304351ff87a0208",
+  "owner_test_only_confirmation": "YES",
+  "owner_authorized_scope": "read-only settings and existing structure; no SQL/migrations/users",
+  "observed": "Supabase Dashboard redirected to Sign in; session unavailable",
+  "status": "BLOCKED_DASHBOARD_SIGN_IN",
+  "NOT_RUN": [
+    "Dashboard settings/catalog inspection",
+    "DB/PostgREST/gateway version identification",
+    "SQL/migrations/Auth user creation",
+    "JWT/MFA/session/RLS/security/G1",
+    "local server/DB/Docker/deploy/production"
+  ],
+  "prior_evidence": "PRESERVED; GF05 snapshot predates owner confirmation",
+  "Q14_Q17": "OPEN",
+  "protected_files_unchanged": 130,
+  "self_hash": "EXCLUDED",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b919029644e5a9adf2f4ae3a13e1177637b4c034ec2757ee4b54ed701436a840"
+    },
+    {
+      "path": "audit/gh-provider/2026-12-08/intake-summary.json",
+      "sha256": "3c0f294630e5585a50763eb40338016ad65522c123a123fd4816b9ed5a87ede6"
+    },
+    {
+      "path": "docs/00-governance/CHANGELOG.md",
+      "sha256": "f1caa368d9633903941fffa2ab0cdc4050611d625f6a2868cbb12bc6e9b128db"
+    },
+    {
+      "path": "docs/00-governance/HANDOFF_STATUS.md",
+      "sha256": "84b65dcdbf905f46a2d93dec6ce7890eb5f46ecf7efcc97deac671e8cd9cacdd"
+    },
+    {
+      "path": "docs/07-operations/HOSTING_HANDOFF.md",
+      "sha256": "cb984e0478fc6281a52a2b10e8ef3e27a65592544bb81f1587d4d3294a1e1a02"
+    },
+    {
+      "path": "docs/09-delivery/BACKLOG.md",
+      "sha256": "a62123d13af1da6f52834fb8ccb197793f3d53a39d40073ca1794e1947a361a2"
+    },
+    {
+      "path": "docs/09-delivery/GH_PROVIDER_INTAKE.md",
+      "sha256": "f1e2381f35a7ffaa0f906858e673aa0e6e9cea6dcb290c86a10e0a1658fbfe72"
+    }
+  ]
+}
