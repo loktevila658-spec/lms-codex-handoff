@@ -96,6 +96,13 @@ try {
  assert.equal(sql(`select last_seen_at<now()-interval '30 minutes' from private.session_activity where session_id='${sessionA}';`),'t');
  // Fixture repair only, not an application endpoint. Restore so unrelated tests can run.
  sql(`update private.session_activity set last_seen_at=now() where session_id='${sessionA}';`); pass(phase);
+ phase='LEARNER_IDLE_NO_REVIVAL';
+ assert.equal((await rpc('security_context',b.token)).data.allowed,true);
+ const sessionB=JSON.parse(Buffer.from(b.token.split('.')[1],'base64url').toString()).session_id;
+ sql(`update private.session_activity set last_seen_at=now()-interval '25 hours' where session_id='${sessionB}';`);
+ assert.equal((await rpc('security_context',b.token)).data.allowed,false);
+ assert.equal(sql(`select last_seen_at<now()-interval '24 hours' from private.session_activity where session_id='${sessionB}';`),'t');
+ sql(`update private.session_activity set last_seen_at=now() where session_id='${sessionB}';`); pass(phase);
  sql(`delete from identity.global_roles where user_id='${a.id}'; insert into identity.global_roles(user_id,role_code) values('${a.id}','super_admin');`);
  phase = 'SUSPENSION_OLD_TOKEN';
  assert.equal((await rpc('suspend_user', strong, { p_user: b.id })).status, 204);

@@ -8,7 +8,7 @@ alter table private.session_activity enable row level security;
 revoke all on private.session_activity from public,anon,authenticated;
 create function private.session_time_allowed(p_created timestamptz,p_seen timestamptz,p_staff boolean,p_now timestamptz)
  returns boolean language sql immutable set search_path='' as $$
- select coalesce(p_created<=p_now and p_seen<=p_now and
+ select coalesce(p_staff is not null and p_created<=p_now and p_seen<=p_now and
   p_created+(case when p_staff then interval '12 hours' else interval '30 days' end)>p_now and
   p_seen+(case when p_staff then interval '30 minutes' else interval '24 hours' end)>p_now,false)
 $$;
